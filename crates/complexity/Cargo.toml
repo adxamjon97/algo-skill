@@ -1,0 +1,9 @@
+[package]
+name = "complexity"
+description = "algo-skill stage 6: pairs of naive and optimal solutions, from O(n²) down to O(n log n), O(n), O(log n), O(1) per query"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }

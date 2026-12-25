@@ -1,0 +1,10 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+matmul,rust,blocked64,2048,884974128,19.413,8.106e-7,O(1),3
+matmul,c,blocked64,2048,692161326,24.821,8.144e-7,O(1),3
+matmul,rust,recursive,2048,1245990288,13.788,8.106e-7,O(log n) стек,3
+matmul,rust,packed_6x16,2048,140017823,122.698,2.905e-7,KC·(MC+NC) ≈ 3.1 MiB,3
+matmul,rust,packed_threads,2048,72762392,236.109,2.905e-7,3.1 MiB × потоки,6
+matmul,rust,strassen,2048,208841332,82.263,1.171e-6,≈ 5n²/4 на уровень,3
+matmul,rust,matrixmultiply,2048,143371328,119.828,2.905e-7,буферы упаковки,3
+verify,rust,freivalds_1,2048,1969681,0,3.150e-7,3n f64,21
+verify,rust,freivalds_10,2048,21370393,0,3.629e-7,3n f64,19

@@ -1,0 +1,12 @@
+[package]
+name = "search"
+description = "algo-skill stage 1: searching a sorted array (linear, binary, branchless, Eytzinger, interpolation) in Rust and C"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+
+[build-dependencies]
+cc = "1"

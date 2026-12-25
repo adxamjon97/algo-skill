@@ -1,0 +1,7 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+matmul,rust,packed_6x16,4096,1147795410,119.742,2.980e-7,KC·(MC+NC) ≈ 3.1 MiB,3
+matmul,rust,packed_threads,4096,599996560,229.066,2.980e-7,3.1 MiB × потоки,3
+matmul,rust,strassen,4096,1300955784,105.645,2.331e-6,≈ 5n²/4 на уровень,3
+matmul,rust,matrixmultiply,4096,1186595730,115.826,2.980e-7,буферы упаковки,3
+verify,rust,freivalds_1,4096,23578722,0,2.826e-7,3n f64,17
+verify,rust,freivalds_10,4096,220058916,0,3.333e-7,3n f64,3

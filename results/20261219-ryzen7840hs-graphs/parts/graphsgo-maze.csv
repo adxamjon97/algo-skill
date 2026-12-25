@@ -1,0 +1,4 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,go,astar,maze,1024,35698352.6,148953.2,0,1.0000,12 B/cell + heap,3
+graphs,go,astar,maze,256,928826.1,5227.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,maze,64,297758.5,808.5,0,1.0000,12 B/cell + heap,15

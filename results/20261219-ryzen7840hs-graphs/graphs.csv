@@ -1,0 +1,82 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,rust,bfs,city,64,33372.6,1377.4,106,1.0271,16 B/cell + queue,15
+graphs,rust,dijkstra,city,64,55564.9,1366.1,113,1.0000,16 B/cell + heap,15
+graphs,rust,astar,city,64,7961.2,186.8,278,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,city,64,2862.9,71.2,156,1.1954,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,city,64,37698.8,828.4,150,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,city,64,3922.4,14.9,28,1.0000,16 B/cell + small heap,15
+graphs,c,astar,city,64,11206.6,186.8,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,city,256,519721.8,22680.5,397,1.0247,16 B/cell + queue,15
+graphs,rust,dijkstra,city,256,937827.9,22222.4,403,1.0000,16 B/cell + heap,15
+graphs,rust,astar,city,256,345642.1,4823.1,10641,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,city,256,104636.9,1290.7,936,1.1250,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,city,256,761281.8,15394.1,576,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,city,256,80315.6,63.1,68,1.0000,16 B/cell + small heap,15
+graphs,c,astar,city,256,488704.2,4823.1,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,city,1024,7371864.7,250783.1,1939,1.1132,16 B/cell + queue,4
+graphs,rust,dijkstra,city,1024,28911912.6,244038.4,2024,1.0000,16 B/cell + heap,3
+graphs,rust,astar,city,1024,2588500.4,27883.6,50389,1.0000,16 B/cell + heap,10
+graphs,rust,weighted_astar_e2,city,1024,730185.9,5455.4,3544,1.1863,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,city,1024,26452011.6,159166.5,2144,1.0000,32 B/cell + 2 heaps,3
+graphs,rust,jps,city,1024,1642661.9,26.4,58,1.0000,16 B/cell + small heap,15
+graphs,c,astar,city,1024,3985341.2,27883.6,0,1.0000,12 B/cell + heap,7
+graphs,rust,bfs,maze,64,32763.9,981.2,22,1.0000,16 B/cell + queue,15
+graphs,rust,dijkstra,maze,64,44793.4,982.1,24,1.0000,16 B/cell + heap,15
+graphs,rust,astar,maze,64,39994.4,808.5,25,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,maze,64,28833.5,639.1,22,1.0657,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,maze,64,32966.2,682.2,31,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,maze,64,12630.6,256.2,20,1.0000,16 B/cell + small heap,15
+graphs,c,astar,maze,64,47321.2,808.5,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,maze,256,484034.8,10856.4,120,1.0000,16 B/cell + queue,15
+graphs,rust,dijkstra,maze,256,515321.6,10854.9,120,1.0000,16 B/cell + heap,15
+graphs,rust,astar,maze,256,255191.2,5227.2,129,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,maze,256,116132.2,2000.8,89,1.0070,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,maze,256,425691.6,5021.2,147,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,maze,256,174471.6,1668.2,110,1.0000,16 B/cell + small heap,15
+graphs,c,astar,maze,256,438887.1,5227.2,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,maze,1024,13828177.5,262377.9,551,1.0008,16 B/cell + queue,3
+graphs,rust,dijkstra,maze,1024,33691773.7,262296.0,536,1.0000,16 B/cell + heap,3
+graphs,rust,astar,maze,1024,10130187.1,148953.2,532,1.0000,16 B/cell + heap,3
+graphs,rust,weighted_astar_e2,maze,1024,4193780.4,63788.9,585,1.0416,16 B/cell + heap,6
+graphs,rust,bidir_dijkstra,maze,1024,11798838.4,138219.2,653,1.0000,32 B/cell + 2 heaps,3
+graphs,rust,jps,maze,1024,11295450.4,47790.0,464,1.0000,16 B/cell + small heap,3
+graphs,c,astar,maze,1024,28357031.9,148953.2,0,1.0000,12 B/cell + heap,3
+graphs,rust,bfs,open,64,42434.6,1656.2,153,1.0890,16 B/cell + queue,15
+graphs,rust,dijkstra,open,64,68201.1,1621.0,157,1.0000,16 B/cell + heap,15
+graphs,rust,astar,open,64,3448.9,93.4,300,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,open,64,1263.6,31.1,122,1.1096,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,open,64,44308.1,954.2,198,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,open,64,3690.7,40.5,108,1.0000,16 B/cell + small heap,15
+graphs,c,astar,open,64,3001.2,93.4,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,open,256,747817.8,26654.2,654,1.0490,16 B/cell + queue,15
+graphs,rust,dijkstra,open,256,1198566.4,25408.7,688,1.0000,16 B/cell + heap,15
+graphs,rust,astar,open,256,67036.4,1017.5,2490,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,open,256,5656.9,121.2,532,1.1016,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,open,256,739559.1,14105.1,728,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,open,256,72862.9,469.6,824,1.0000,16 B/cell + small heap,15
+graphs,c,astar,open,256,83702.0,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,open,1024,15135554.2,415758.0,2726,1.0403,16 B/cell + queue,3
+graphs,rust,dijkstra,open,1024,28052255.1,416739.7,2625,1.0000,16 B/cell + heap,3
+graphs,rust,astar,open,1024,1177177.5,15269.2,15170,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,open,1024,30816.6,459.4,2047,1.0697,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,open,1024,18787287.2,255589.1,3525,1.0000,32 B/cell + 2 heaps,3
+graphs,rust,jps,open,1024,1537215.3,8469.8,5126,1.0000,16 B/cell + small heap,15
+graphs,c,astar,open,1024,1537803.9,15269.2,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,terrain,64,209697.1,1501.4,157,1.7012,16 B/cell + queue,15
+graphs,rust,dijkstra,terrain,64,234807.9,1539.2,353,1.0000,16 B/cell + heap,15
+graphs,rust,astar,terrain,64,98703.9,556.7,349,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,terrain,64,27048.2,146.1,366,1.1782,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,terrain,64,139806.0,802.5,415,1.0000,32 B/cell + 2 heaps,15
+graphs,c,astar,terrain,64,120417.1,556.7,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,terrain,256,3223826.6,34220.0,858,1.6548,16 B/cell + queue,9
+graphs,rust,dijkstra,terrain,256,5446472.1,32468.0,1633,1.0000,16 B/cell + heap,5
+graphs,rust,astar,terrain,256,2303397.6,12830.9,1864,1.0000,16 B/cell + heap,11
+graphs,rust,weighted_astar_e2,terrain,256,657991.8,2851.2,2442,1.2104,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,terrain,256,3195999.4,16442.3,1338,1.0000,32 B/cell + 2 heaps,8
+graphs,c,astar,terrain,256,3187147.4,12830.9,0,1.0000,12 B/cell + heap,8
+graphs,rust,bfs,terrain,1024,41100706.3,462637.1,3000,1.9529,16 B/cell + queue,3
+graphs,rust,dijkstra,terrain,1024,75448486.8,394978.2,5136,1.0000,16 B/cell + heap,3
+graphs,rust,astar,terrain,1024,9784177.4,124819.3,7874,1.0000,16 B/cell + heap,3
+graphs,rust,weighted_astar_e2,terrain,1024,3069957.9,32494.9,19708,1.2827,16 B/cell + heap,9
+graphs,rust,bidir_dijkstra,terrain,1024,17051119.3,207067.8,5528,1.0000,32 B/cell + 2 heaps,3
+graphs,c,astar,terrain,1024,13644928.8,124819.3,0,1.0000,12 B/cell + heap,3

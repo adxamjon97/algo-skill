@@ -1,0 +1,208 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>algo-skill: 20261221-ryzen7840hs-c</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:24px auto;padding:0 16px;color:#111}
+h2{margin-top:40px;border-bottom:2px solid #e5e7eb}h3{margin-bottom:4px}small{color:#6b7280;font-weight:400}
+table{border-collapse:collapse;margin:8px 0 24px;font-size:13px}td,th{border:1px solid #e5e7eb;padding:3px 8px;text-align:left}
+th{background:#f9fafb}.ok{background:#dcfce7}.warn{background:#fef9c3}.bad{background:#fee2e2}
+.chart{width:100%;height:auto;background:#fff}.grid{stroke:#eef0f3}.ax{font-size:11px;fill:#6b7280}.ct{font-size:13px;font-weight:600}
+.lg{font-size:11px;fill:#111}pre{background:#f3f4f6;padding:8px;font-size:12px}code{font-size:12px}</style></head><body><h1>algo-skill — результаты</h1><p>Прогон: <code>20261221-ryzen7840hs-c</code></p><pre></pre><h2>4. Графы: поиск пути</h2><p>Сетка с 8 направлениями, срезать углы запрещено. Прямой шаг 10·цена, диагональ 14·цена. Цена/оптимум: 1.000 = найден кратчайший путь.</p><h3>открытое поле (10% препятствий) <small>(open)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: open">
+<text x="64" y="18" class="ct">graphs: open</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">1</text>
+<line x1="64" x2="630" y1="337.6" y2="337.6" class="grid"/><text x="58" y="341.6" class="ax" text-anchor="end">3.16</text>
+<line x1="64" x2="630" y1="299.1" y2="299.1" class="grid"/><text x="58" y="303.1" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="260.7" y2="260.7" class="grid"/><text x="58" y="264.7" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="222.2" y2="222.2" class="grid"/><text x="58" y="226.2" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="183.8" y2="183.8" class="grid"/><text x="58" y="187.8" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="145.3" y2="145.3" class="grid"/><text x="58" y="149.3" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="106.9" y2="106.9" class="grid"/><text x="58" y="110.9" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="68.4" y2="68.4" class="grid"/><text x="58" y="72.4" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">сторона карты (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">мкс/запрос (log)</text>
+<path d="M64.0,341.1 L347.0,228.7 L630.0,134.1" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,345.0 L347.0,232.6 L630.0,137.1" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>c/astar_local</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">c/astar_local</text>
+<path d="M64.0,344.2 L347.0,240.8 L630.0,146.0" fill="none" stroke="#16a34a" stroke-width="1.1" opacity="0.45"><title>c/astar_local_bu</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="1.5"/><text x="667" y="72" class="lg">c/astar_local_bu</text>
+<path d="M64.0,348.9 L347.0,244.2 L630.0,149.9" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>c/astar_padded</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">c/astar_padded</text>
+<path d="M64.0,338.3 L347.0,227.4 L630.0,131.8" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">go/astar</text>
+<path d="M64.0,335.4 L347.0,234.8 L630.0,139.3" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>go/astar_bu</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">go/astar_bu</text>
+<path d="M64.0,337.8 L347.0,236.3 L630.0,141.8" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>go/astar_padded</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">go/astar_padded</text>
+<path d="M64.0,336.1 L347.0,236.7 L630.0,142.8" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,339.0 L347.0,238.3 L630.0,143.2" fill="none" stroke="#ea580c" stroke-width="1.1" opacity="0.45"><title>rust/astar_fast</title></path>
+<line x1="642" x2="662" y1="158" y2="158" stroke="#ea580c" stroke-width="1.5"/><text x="667" y="162" class="lg">rust/astar_fast</text>
+<path d="M64.0,341.4 L347.0,238.3 L630.0,144.7" fill="none" stroke="#4f46e5" stroke-width="1.1" opacity="0.45"><title>rust/astar_packed</title></path>
+<line x1="642" x2="662" y1="173" y2="173" stroke="#4f46e5" stroke-width="1.5"/><text x="667" y="177" class="lg">rust/astar_packed</text>
+<path d="M64.0,346.2 L347.0,241.6 L630.0,147.2" fill="none" stroke="#0d9488" stroke-width="1.1" opacity="0.45"><title>rust/astar_padded</title></path>
+<line x1="642" x2="662" y1="188" y2="188" stroke="#0d9488" stroke-width="1.5"/><text x="667" y="192" class="lg">rust/astar_padded</text>
+<path d="M64.0,252.8 L347.0,156.3 L630.0,57.1" fill="none" stroke="#b91c1c" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="203" y2="203" stroke="#b91c1c" stroke-width="1.5"/><text x="667" y="207" class="lg">rust/bfs</text>
+<path d="M64.0,250.0 L347.0,156.5 L630.0,49.5" fill="none" stroke="#a16207" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="218" y2="218" stroke="#a16207" stroke-width="1.5"/><text x="667" y="222" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,236.8 L347.0,140.6 L630.0,37.4" fill="none" stroke="#9333ea" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="233" y2="233" stroke="#9333ea" stroke-width="1.5"/><text x="667" y="237" class="lg">rust/dijkstra</text>
+<path d="M64.0,332.1 L347.0,233.4 L630.0,134.9" fill="none" stroke="#0284c7" stroke-width="1.1" opacity="0.45"><title>rust/jps</title></path>
+<line x1="642" x2="662" y1="248" y2="248" stroke="#0284c7" stroke-width="1.5"/><text x="667" y="252" class="lg">rust/jps</text>
+<path d="M64.0,369.2 L347.0,321.3 L630.0,261.8" fill="none" stroke="#15803d" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="263" y2="263" stroke="#15803d" stroke-width="3"/><text x="667" y="267" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>Карта 1024×1024, 16 запросов:</p><table><tr><th>алгоритм</th><th>мкс/запрос</th><th>относительно A*</th><th>раскрыто узлов</th><th>пик очереди</th><th>цена / оптимум</th><th>память</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>30.5</td><td>×0.03</td><td>459</td><td>2047</td><td class="warn">1.070</td><td>16 B/cell + heap</td></tr><tr><td><code>c/astar_padded</code></td><td>870.9</td><td>×0.81</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>rust/astar_padded</code></td><td>946.8</td><td>×0.88</td><td>15269</td><td>15170</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>c/astar_local_bu</code></td><td>979.5</td><td>×0.91</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/astar_packed</code></td><td>1019.5</td><td>×0.94</td><td>15269</td><td>15170</td><td class="ok">1.000</td><td>8 B/cell + heap</td></tr><tr><td><code>rust/astar_fast</code></td><td>1067.2</td><td>×0.99</td><td>15269</td><td>15170</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>1079.8</td><td>×1.00</td><td>15269</td><td>15170</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>go/astar_padded</code></td><td>1110.5</td><td>×1.03</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>go/astar_bu</code></td><td>1198.7</td><td>×1.11</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar_local</code></td><td>1279.8</td><td>×1.19</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/jps</code></td><td>1366.6</td><td>×1.27</td><td>8470</td><td>5126</td><td class="ok">1.000</td><td>16 B/cell + small heap</td></tr><tr><td><code>c/astar</code></td><td>1398.9</td><td>×1.30</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>1498.0</td><td>×1.39</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bfs</code></td><td>14034.4</td><td>×13.00</td><td>415758</td><td>2726</td><td class="warn">1.040</td><td>16 B/cell + queue</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>17645.3</td><td>×16.34</td><td>255589</td><td>3525</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/dijkstra</code></td><td>25332.0</td><td>×23.46</td><td>416740</td><td>2625</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table>
+<h3>город (здания, 35% препятствий) <small>(city)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: city">
+<text x="64" y="18" class="ct">graphs: city</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">1</text>
+<line x1="64" x2="630" y1="337.6" y2="337.6" class="grid"/><text x="58" y="341.6" class="ax" text-anchor="end">3.16</text>
+<line x1="64" x2="630" y1="299.1" y2="299.1" class="grid"/><text x="58" y="303.1" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="260.7" y2="260.7" class="grid"/><text x="58" y="264.7" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="222.2" y2="222.2" class="grid"/><text x="58" y="226.2" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="183.8" y2="183.8" class="grid"/><text x="58" y="187.8" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="145.3" y2="145.3" class="grid"/><text x="58" y="149.3" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="106.9" y2="106.9" class="grid"/><text x="58" y="110.9" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="68.4" y2="68.4" class="grid"/><text x="58" y="72.4" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">сторона карты (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">мкс/запрос (log)</text>
+<path d="M64.0,298.0 L347.0,172.9 L630.0,107.5" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,303.4 L347.0,175.9 L630.0,110.6" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>c/astar_local</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">c/astar_local</text>
+<path d="M64.0,318.0 L347.0,188.8 L630.0,122.8" fill="none" stroke="#16a34a" stroke-width="1.1" opacity="0.45"><title>c/astar_local_bu</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="1.5"/><text x="667" y="72" class="lg">c/astar_local_bu</text>
+<path d="M64.0,324.8 L347.0,192.7 L630.0,127.0" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>c/astar_padded</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">c/astar_padded</text>
+<path d="M64.0,293.8 L347.0,171.2 L630.0,105.7" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">go/astar</text>
+<path d="M64.0,309.2 L347.0,182.7 L630.0,115.7" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>go/astar_bu</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">go/astar_bu</text>
+<path d="M64.0,314.2 L347.0,185.2 L630.0,118.1" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>go/astar_padded</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">go/astar_padded</text>
+<path d="M64.0,309.8 L347.0,184.1 L630.0,119.0" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,313.3 L347.0,185.8 L630.0,118.8" fill="none" stroke="#ea580c" stroke-width="1.1" opacity="0.45"><title>rust/astar_fast</title></path>
+<line x1="642" x2="662" y1="158" y2="158" stroke="#ea580c" stroke-width="1.5"/><text x="667" y="162" class="lg">rust/astar_fast</text>
+<path d="M64.0,315.6 L347.0,187.6 L630.0,122.1" fill="none" stroke="#4f46e5" stroke-width="1.1" opacity="0.45"><title>rust/astar_packed</title></path>
+<line x1="642" x2="662" y1="173" y2="173" stroke="#4f46e5" stroke-width="1.5"/><text x="667" y="177" class="lg">rust/astar_packed</text>
+<path d="M64.0,322.9 L347.0,192.0 L630.0,125.5" fill="none" stroke="#0d9488" stroke-width="1.1" opacity="0.45"><title>rust/astar_padded</title></path>
+<line x1="642" x2="662" y1="188" y2="188" stroke="#0d9488" stroke-width="1.5"/><text x="667" y="192" class="lg">rust/astar_padded</text>
+<path d="M64.0,263.7 L347.0,170.9 L630.0,83.4" fill="none" stroke="#b91c1c" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="203" y2="203" stroke="#b91c1c" stroke-width="1.5"/><text x="667" y="207" class="lg">rust/bfs</text>
+<path d="M64.0,257.7 L347.0,159.0 L630.0,71.0" fill="none" stroke="#a16207" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="218" y2="218" stroke="#a16207" stroke-width="1.5"/><text x="667" y="222" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,246.6 L347.0,151.4 L630.0,62.2" fill="none" stroke="#9333ea" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="233" y2="233" stroke="#9333ea" stroke-width="1.5"/><text x="667" y="237" class="lg">rust/dijkstra</text>
+<path d="M64.0,333.4 L347.0,231.7 L630.0,168.0" fill="none" stroke="#0284c7" stroke-width="1.1" opacity="0.45"><title>rust/jps</title></path>
+<line x1="642" x2="662" y1="248" y2="248" stroke="#0284c7" stroke-width="1.5"/><text x="667" y="252" class="lg">rust/jps</text>
+<path d="M64.0,344.2 L347.0,224.9 L630.0,168.0" fill="none" stroke="#15803d" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="263" y2="263" stroke="#15803d" stroke-width="3"/><text x="667" y="267" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>Карта 1024×1024, 16 запросов:</p><table><tr><th>алгоритм</th><th>мкс/запрос</th><th>относительно A*</th><th>раскрыто узлов</th><th>пик очереди</th><th>цена / оптимум</th><th>память</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>507.0</td><td>×0.23</td><td>5455</td><td>3544</td><td class="warn">1.186</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/jps</code></td><td>507.6</td><td>×0.23</td><td>26</td><td>58</td><td class="ok">1.000</td><td>16 B/cell + small heap</td></tr><tr><td><code>c/astar_padded</code></td><td>1731.2</td><td>×0.79</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>rust/astar_padded</code></td><td>1809.9</td><td>×0.82</td><td>27884</td><td>50389</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>c/astar_local_bu</code></td><td>1960.7</td><td>×0.89</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/astar_packed</code></td><td>2008.3</td><td>×0.91</td><td>27884</td><td>50389</td><td class="ok">1.000</td><td>8 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>2201.7</td><td>×1.00</td><td>27884</td><td>50389</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar_fast</code></td><td>2213.7</td><td>×1.01</td><td>27884</td><td>50389</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>go/astar_padded</code></td><td>2259.4</td><td>×1.03</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>go/astar_bu</code></td><td>2429.9</td><td>×1.10</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar_local</code></td><td>2827.7</td><td>×1.28</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar</code></td><td>3104.4</td><td>×1.41</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>3277.6</td><td>×1.49</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bfs</code></td><td>6398.3</td><td>×2.91</td><td>250783</td><td>1939</td><td class="warn">1.113</td><td>16 B/cell + queue</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>9275.9</td><td>×4.21</td><td>159166</td><td>2144</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/dijkstra</code></td><td>12071.2</td><td>×5.48</td><td>244038</td><td>2024</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table>
+<h3>лабиринт <small>(maze)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: maze">
+<text x="64" y="18" class="ct">graphs: maze</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="326.6" y2="326.6" class="grid"/><text x="58" y="330.6" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="277.1" y2="277.1" class="grid"/><text x="58" y="281.1" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="227.7" y2="227.7" class="grid"/><text x="58" y="231.7" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="178.3" y2="178.3" class="grid"/><text x="58" y="182.3" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="128.9" y2="128.9" class="grid"/><text x="58" y="132.9" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="79.4" y2="79.4" class="grid"/><text x="58" y="83.4" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">сторона карты (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">мкс/запрос (log)</text>
+<path d="M64.0,324.0 L347.0,234.7 L630.0,81.2" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,328.7 L347.0,239.3 L630.0,85.0" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>c/astar_local</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">c/astar_local</text>
+<path d="M64.0,333.9 L347.0,246.6 L630.0,94.4" fill="none" stroke="#16a34a" stroke-width="1.1" opacity="0.45"><title>c/astar_local_bu</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="1.5"/><text x="667" y="72" class="lg">c/astar_local_bu</text>
+<path d="M64.0,340.2 L347.0,254.2 L630.0,104.2" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>c/astar_padded</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">c/astar_padded</text>
+<path d="M64.0,321.3 L347.0,232.6 L630.0,78.4" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">go/astar</text>
+<path d="M64.0,325.7 L347.0,239.3 L630.0,85.9" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>go/astar_bu</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">go/astar_bu</text>
+<path d="M64.0,334.0 L347.0,247.4 L630.0,95.4" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>go/astar_padded</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">go/astar_padded</text>
+<path d="M64.0,327.5 L347.0,241.7 L630.0,89.4" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,329.6 L347.0,243.0 L630.0,88.4" fill="none" stroke="#ea580c" stroke-width="1.1" opacity="0.45"><title>rust/astar_fast</title></path>
+<line x1="642" x2="662" y1="158" y2="158" stroke="#ea580c" stroke-width="1.5"/><text x="667" y="162" class="lg">rust/astar_fast</text>
+<path d="M64.0,330.7 L347.0,244.7 L630.0,93.5" fill="none" stroke="#4f46e5" stroke-width="1.1" opacity="0.45"><title>rust/astar_packed</title></path>
+<line x1="642" x2="662" y1="173" y2="173" stroke="#4f46e5" stroke-width="1.5"/><text x="667" y="177" class="lg">rust/astar_packed</text>
+<path d="M64.0,339.3 L347.0,252.0 L630.0,100.5" fill="none" stroke="#0d9488" stroke-width="1.1" opacity="0.45"><title>rust/astar_padded</title></path>
+<line x1="642" x2="662" y1="188" y2="188" stroke="#0d9488" stroke-width="1.5"/><text x="667" y="192" class="lg">rust/astar_padded</text>
+<path d="M64.0,347.6 L347.0,228.6 L630.0,82.9" fill="none" stroke="#b91c1c" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="203" y2="203" stroke="#b91c1c" stroke-width="1.5"/><text x="667" y="207" class="lg">rust/bfs</text>
+<path d="M64.0,339.2 L347.0,244.4 L630.0,87.7" fill="none" stroke="#a16207" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="218" y2="218" stroke="#a16207" stroke-width="1.5"/><text x="667" y="222" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,326.2 L347.0,214.6 L630.0,64.5" fill="none" stroke="#9333ea" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="233" y2="233" stroke="#9333ea" stroke-width="1.5"/><text x="667" y="237" class="lg">rust/dijkstra</text>
+<path d="M64.0,373.6 L347.0,277.4 L630.0,126.9" fill="none" stroke="#0284c7" stroke-width="2.6" opacity="1"><title>rust/jps</title></path>
+<line x1="642" x2="662" y1="248" y2="248" stroke="#0284c7" stroke-width="3"/><text x="667" y="252" class="lg" font-weight="600">rust/jps</text>
+<path d="M64.0,342.8 L347.0,284.6 L630.0,126.7" fill="none" stroke="#15803d" stroke-width="1.1" opacity="0.45"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="263" y2="263" stroke="#15803d" stroke-width="1.5"/><text x="667" y="267" class="lg">rust/weighted_astar_e2</text>
+</svg>
+<p>Карта 1024×1024, 16 запросов:</p><table><tr><th>алгоритм</th><th>мкс/запрос</th><th>относительно A*</th><th>раскрыто узлов</th><th>пик очереди</th><th>цена / оптимум</th><th>память</th></tr><tr><td><code>rust/jps</code></td><td>3308.0</td><td>×0.42</td><td>47790</td><td>464</td><td class="ok">1.000</td><td>16 B/cell + small heap</td></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>3324.1</td><td>×0.42</td><td>63789</td><td>585</td><td class="warn">1.042</td><td>16 B/cell + heap</td></tr><tr><td><code>c/astar_padded</code></td><td>5617.9</td><td>×0.71</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>rust/astar_padded</code></td><td>6115.6</td><td>×0.77</td><td>148953</td><td>532</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>go/astar_padded</code></td><td>6892.9</td><td>×0.87</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>c/astar_local_bu</code></td><td>7050.9</td><td>×0.89</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/astar_packed</code></td><td>7200.2</td><td>×0.91</td><td>148953</td><td>532</td><td class="ok">1.000</td><td>8 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>7920.6</td><td>×1.00</td><td>148953</td><td>532</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar_fast</code></td><td>8106.5</td><td>×1.02</td><td>148953</td><td>532</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>8248.9</td><td>×1.04</td><td>138219</td><td>653</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>go/astar_bu</code></td><td>8600.1</td><td>×1.09</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar_local</code></td><td>8775.7</td><td>×1.11</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bfs</code></td><td>9216.3</td><td>×1.16</td><td>262378</td><td>551</td><td class="warn">1.001</td><td>16 B/cell + queue</td></tr><tr><td><code>c/astar</code></td><td>9596.4</td><td>×1.21</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>10244.7</td><td>×1.29</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/dijkstra</code></td><td>14151.1</td><td>×1.79</td><td>262296</td><td>536</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table>
+<h3>рельеф Перлина (цена 1..9, вода = препятствие) <small>(terrain)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: terrain">
+<text x="64" y="18" class="ct">graphs: terrain</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">3.16</text>
+<line x1="64" x2="630" y1="332.8" y2="332.8" class="grid"/><text x="58" y="336.8" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="289.5" y2="289.5" class="grid"/><text x="58" y="293.5" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="246.2" y2="246.2" class="grid"/><text x="58" y="250.2" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="203.0" y2="203.0" class="grid"/><text x="58" y="207.0" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="159.8" y2="159.8" class="grid"/><text x="58" y="163.8" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="116.5" y2="116.5" class="grid"/><text x="58" y="120.5" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="73.2" y2="73.2" class="grid"/><text x="58" y="77.2" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">сторона карты (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">мкс/запрос (log)</text>
+<path d="M64.0,279.3 L347.0,157.0 L630.0,66.0" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,285.1 L347.0,161.9 L630.0,70.3" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>c/astar_local</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">c/astar_local</text>
+<path d="M64.0,295.6 L347.0,173.6 L630.0,82.9" fill="none" stroke="#16a34a" stroke-width="1.1" opacity="0.45"><title>c/astar_local_bu</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="1.5"/><text x="667" y="72" class="lg">c/astar_local_bu</text>
+<path d="M64.0,302.0 L347.0,180.4 L630.0,91.1" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>c/astar_padded</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">c/astar_padded</text>
+<path d="M64.0,279.9 L347.0,156.7 L630.0,65.4" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">go/astar</text>
+<path d="M64.0,289.1 L347.0,166.4 L630.0,75.5" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>go/astar_bu</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">go/astar_bu</text>
+<path d="M64.0,293.0 L347.0,171.1 L630.0,82.0" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>go/astar_padded</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">go/astar_padded</text>
+<path d="M64.0,289.7 L347.0,168.4 L630.0,77.1" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,292.2 L347.0,169.6 L630.0,77.2" fill="none" stroke="#ea580c" stroke-width="1.1" opacity="0.45"><title>rust/astar_fast</title></path>
+<line x1="642" x2="662" y1="158" y2="158" stroke="#ea580c" stroke-width="1.5"/><text x="667" y="162" class="lg">rust/astar_fast</text>
+<path d="M64.0,287.1 L347.0,169.3 L630.0,81.8" fill="none" stroke="#4f46e5" stroke-width="1.1" opacity="0.45"><title>rust/astar_packed</title></path>
+<line x1="642" x2="662" y1="173" y2="173" stroke="#4f46e5" stroke-width="1.5"/><text x="667" y="177" class="lg">rust/astar_packed</text>
+<path d="M64.0,293.8 L347.0,174.8 L630.0,87.1" fill="none" stroke="#0d9488" stroke-width="1.1" opacity="0.45"><title>rust/astar_padded</title></path>
+<line x1="642" x2="662" y1="188" y2="188" stroke="#0d9488" stroke-width="1.5"/><text x="667" y="192" class="lg">rust/astar_padded</text>
+<path d="M64.0,289.2 L347.0,173.1 L630.0,63.4" fill="none" stroke="#b91c1c" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="203" y2="203" stroke="#b91c1c" stroke-width="1.5"/><text x="667" y="207" class="lg">rust/bfs</text>
+<path d="M64.0,276.0 L347.0,161.7 L630.0,57.6" fill="none" stroke="#a16207" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="218" y2="218" stroke="#a16207" stroke-width="1.5"/><text x="667" y="222" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,256.7 L347.0,139.7 L630.0,36.5" fill="none" stroke="#9333ea" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="233" y2="233" stroke="#9333ea" stroke-width="1.5"/><text x="667" y="237" class="lg">rust/dijkstra</text>
+<path d="M64.0,349.8 L347.0,217.0 L630.0,121.7" fill="none" stroke="#0284c7" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="248" y2="248" stroke="#0284c7" stroke-width="3"/><text x="667" y="252" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>Карта 1024×1024, 16 запросов:</p><table><tr><th>алгоритм</th><th>мкс/запрос</th><th>относительно A*</th><th>раскрыто узлов</th><th>пик очереди</th><th>цена / оптимум</th><th>память</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>2753.6</td><td>×0.31</td><td>32495</td><td>19708</td><td class="warn">1.283</td><td>16 B/cell + heap</td></tr><tr><td><code>c/astar_padded</code></td><td>6215.8</td><td>×0.69</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>rust/astar_padded</code></td><td>6919.7</td><td>×0.77</td><td>124819</td><td>7874</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>c/astar_local_bu</code></td><td>7730.3</td><td>×0.86</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>go/astar_padded</code></td><td>7925.4</td><td>×0.88</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>8 B/cell + bordered map copy + heap</td></tr><tr><td><code>rust/astar_packed</code></td><td>7973.7</td><td>×0.88</td><td>124819</td><td>7874</td><td class="ok">1.000</td><td>8 B/cell + heap</td></tr><tr><td><code>rust/astar_fast</code></td><td>9003.3</td><td>×1.00</td><td>124819</td><td>7874</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>9017.3</td><td>×1.00</td><td>124819</td><td>7874</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>go/astar_bu</code></td><td>9421.3</td><td>×1.04</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar_local</code></td><td>10803.6</td><td>×1.20</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar</code></td><td>12119.6</td><td>×1.34</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>12336.9</td><td>×1.37</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bfs</code></td><td>13010.9</td><td>×1.44</td><td>462637</td><td>3000</td><td class="warn">1.953</td><td>16 B/cell + queue</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>15182.7</td><td>×1.68</td><td>207068</td><td>5528</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/dijkstra</code></td><td>26615.7</td><td>×2.95</td><td>394978</td><td>5136</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table></body></html>

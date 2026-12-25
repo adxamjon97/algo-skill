@@ -1,0 +1,47 @@
+task,algo,case,n,ns,size,error
+fibonacci,loop,mod_p,1000,2926,O(n),517691607
+fibonacci,matrix_2x2,mod_p,1000,277.4,O(log n),517691607
+fibonacci,fast_doubling,mod_p,1000,131.8,O(log n),517691607
+fibonacci,loop,mod_p,1000000,4192428,O(n),918091266
+fibonacci,matrix_2x2,mod_p,1000000,569.4,O(log n),918091266
+fibonacci,fast_doubling,mod_p,1000000,266.4,O(log n),918091266
+fibonacci,matrix_2x2,mod_p,1000000000,828.1,O(log n),21
+fibonacci,fast_doubling,mod_p,1000000000,396.7,O(log n),21
+fibonacci,matrix_2x2,mod_p,1000000000000000000,1625.7,O(log n),209783453
+fibonacci,fast_doubling,mod_p,1000000000000000000,797.1,O(log n),209783453
+fibonacci,binet_f64,exact_up_to,70,19.1,O(1),0
+pow_mod,binary,p_1e9+7,64,399.4,94.0 mults,0
+pow_mod,window_4,p_1e9+7,64,412.5,79.9 mults,0
+pow_mod,montgomery,p_1e9+7,64,266.2,94.0 mults,0
+pow_mod,binary,mersenne61,64,531.1,94.0 mults,0
+pow_mod,window_4,mersenne61,64,525.4,79.9 mults,0
+pow_mod,montgomery,mersenne61,64,268.0,94.0 mults,0
+pow_mod,mersenne_shift,mersenne61,64,190.2,94.0 mults,0
+recurrence,matrix_power,k2,1000000000000000000,6842,O(k³ log n),219340459
+recurrence,kitamasa,k2,1000000000000000000,5015,O(k² log n),219340459
+recurrence,loop_n1e6,k2,1000000,13056781,O(n·k),777157217
+recurrence,matrix_power,k8,1000000000000000000,220252,O(k³ log n),201859967
+recurrence,kitamasa,k8,1000000000000000000,56110,O(k² log n),201859967
+recurrence,loop_n1e6,k8,1000000,37068083,O(n·k),99292287
+recurrence,matrix_power,k32,1000000000000000000,13998797,O(k³ log n),757894448
+recurrence,kitamasa,k32,1000000000000000000,862438,O(k² log n),757894448
+recurrence,loop_n1e6,k32,1000000,149155709,O(n·k),91935135
+recurrence,matrix_power,k128,1000000000000000000,883072464,O(k³ log n),965543773
+recurrence,kitamasa,k128,1000000000000000000,22101914,O(k² log n),965543773
+recurrence,loop_n1e6,k128,1000000,613249348,O(n·k),942615403
+recurrence_ntt,bostan_mori_ntt,k16,1000000000000000000,242821,O(k log k log n),755549750
+recurrence_ntt,bostan_mori_3primes_crt_mod1e9+7,k16,1000000000000000000,751598,O(k log k log n)·3,636524309
+recurrence_ntt,kitamasa,k16,1000000000000000000,229265,O(k² log n),755549750
+recurrence_ntt,bostan_mori_ntt,k64,1000000000000000000,1068505,O(k log k log n),505498512
+recurrence_ntt,bostan_mori_3primes_crt_mod1e9+7,k64,1000000000000000000,3785665,O(k log k log n)·3,927142815
+recurrence_ntt,kitamasa,k64,1000000000000000000,4195013,O(k² log n),505498512
+recurrence_ntt,bostan_mori_ntt,k256,1000000000000000000,5456196,O(k log k log n),841910256
+recurrence_ntt,bostan_mori_3primes_crt_mod1e9+7,k256,1000000000000000000,15525328,O(k log k log n)·3,195133379
+recurrence_ntt,kitamasa,k256,1000000000000000000,55957606,O(k² log n),841910256
+recurrence_ntt,bostan_mori_ntt,k1024,1000000000000000000,23385890,O(k log k log n),584894535
+recurrence_ntt,bostan_mori_3primes_crt_mod1e9+7,k1024,1000000000000000000,70600310,O(k log k log n)·3,851879666
+recurrence_ntt,kitamasa,k1024,1000000000000000000,733032998,O(k² log n),584894535
+recurrence_ntt,bostan_mori_ntt,k4096,1000000000000000000,91852881,O(k log k log n),517682502
+recurrence_ntt,bostan_mori_3primes_crt_mod1e9+7,k4096,1000000000000000000,282401300,O(k log k log n)·3,63251611
+recurrence_ntt,bostan_mori_ntt,k16384,1000000000000000000,436577618,O(k log k log n),337122947
+recurrence_ntt,bostan_mori_3primes_crt_mod1e9+7,k16384,1000000000000000000,1276248508,O(k log k log n)·3,309857887

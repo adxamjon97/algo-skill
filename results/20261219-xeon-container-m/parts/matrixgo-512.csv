@@ -1,0 +1,5 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+matmul,go,naive_ijk,512,148211273,1.811,4.021e-07,O(1),3
+matmul,go,ikj,512,50708197,5.294,4.021e-07,O(1),8
+matmul,go,blocked64,512,75107422,3.574,4.021e-07,O(1),6
+matmul,go,blocked64_goroutines,512,27857034,9.636,4.021e-07,O(1),15

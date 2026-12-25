@@ -1,0 +1,15 @@
+[package]
+name = "numtheory"
+description = "Stage 11: number theory and big integers — gcd, primes (sieves, Miller–Rabin, Pollard), powers and addition chains, big-integer multiplication up to NTT, Montgomery, RSA for study"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+complexity = { path = "../complexity" }
+lab-core = { path = "../lab-core" }
+
+[dev-dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"

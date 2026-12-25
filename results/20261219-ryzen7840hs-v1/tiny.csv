@@ -1,0 +1,16 @@
+task,lang,algo,dist,n,ns_per_op,samples
+tiny,rust,insertion,random,3,10.9721,41
+tiny,rust,branchy_if,random,3,9.2671,41
+tiny,rust,network_minmax,random,3,0.8897,41
+tiny,asm,network_cmov,random,3,3.7332,41
+tiny,c,network_ternary,random,3,2.6723,41
+tiny,rust,std_sort_unstable,random,3,9.5499,41
+tiny,rust,insertion,random,4,20.8914,41
+tiny,rust,network_minmax,random,4,1.2553,41
+tiny,rust,std_sort_unstable,random,4,19.2133,41
+tiny,rust,insertion,random,5,28.4627,41
+tiny,rust,network_minmax,random,5,1.3996,41
+tiny,rust,std_sort_unstable,random,5,24.7862,41
+tiny,rust,insertion,random,8,48.1731,41
+tiny,rust,network_minmax,random,8,31.1276,41
+tiny,rust,std_sort_unstable,random,8,45.5014,41

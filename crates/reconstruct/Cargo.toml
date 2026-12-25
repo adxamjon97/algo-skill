@@ -1,0 +1,11 @@
+[package]
+name = "reconstruct"
+description = "Stage 8: rebuilding a function from its values — Boolean (truth table → SOP, Zhegalkin) and numeric (AAA, trigonometric, compressed sensing)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+numeric = { path = "../numeric" }
+linalg = { path = "../linalg" }

@@ -1,0 +1,6 @@
+lang,algo,extra_memory,stable
+go,insertion,O(1),true
+go,quicksort_cutoff16,O(log n) stack,false
+go,radix_lsd,O(n) + 16 KB,true
+go,slices_sort_pdq,O(log n),false
+go,sort_slice_reflect,O(log n) + closure,false

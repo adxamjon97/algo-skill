@@ -1,0 +1,108 @@
+task,algo,case,n,ns,size,error
+aaa,aaa_rational,exp_tol1e-6,4,4.9,12 params / fit 302 us,5.89e-7
+aaa,chebyshev_poly,exp_tol1e-6,8,11.5,8 params,2.20e-7
+aaa,aaa_rational,exp_tol1e-10,6,6.9,18 params / fit 403 us,4.85e-13
+aaa,chebyshev_poly,exp_tol1e-10,11,12.0,11 params,2.70e-11
+aaa,aaa_rational,runge_tol1e-6,3,3.9,9 params / fit 80 us,6.99e-15
+aaa,chebyshev_poly,runge_tol1e-6,73,72.5,73 params,5.02e-7
+aaa,aaa_rational,runge_tol1e-10,3,3.9,9 params / fit 78 us,6.99e-15
+aaa,chebyshev_poly,runge_tol1e-10,119,116.6,119 params,5.39e-11
+aaa,aaa_rational,tanh_20x_tol1e-6,12,15.9,36 params / fit 2245 us,4.93e-7
+aaa,chebyshev_poly,tanh_20x_tol1e-6,180,174.1,180 params,9.31e-7
+aaa,aaa_rational,tanh_20x_tol1e-10,16,19.7,48 params / fit 4301 us,6.76e-11
+aaa,chebyshev_poly,tanh_20x_tol1e-10,298,289.9,298 params,8.91e-11
+aaa,aaa_rational,abs_tol1e-6,34,42.3,102 params / fit 32364 us,7.81e-7
+aaa,chebyshev_poly,abs_tol1e-6,4096,3995.9,4096 params,2.44e-4
+aaa,aaa_rational,abs_tol1e-10,64,66.7,192 params / fit 221912 us,1.46e-8
+aaa,chebyshev_poly,abs_tol1e-10,4096,4009.6,4096 params,2.44e-4
+aaa,aaa_rational,sqrt_tol1e-6,16,19.9,48 params / fit 3326 us,7.57e-7
+aaa,chebyshev_poly,sqrt_tol1e-6,4096,3983.1,4096 params,1.21e-4
+aaa,aaa_rational,sqrt_tol1e-10,30,38.1,90 params / fit 17807 us,2.25e-10
+aaa,chebyshev_poly,sqrt_tol1e-10,4096,4012.0,4096 params,1.21e-4
+aaa,aaa_rational,log_1e-3_tol1e-6,9,10.6,27 params / fit 830 us,6.67e-6
+aaa,chebyshev_poly,log_1e-3_tol1e-6,243,239.4,243 params,6.48e-6
+aaa,aaa_rational,log_1e-3_tol1e-10,14,17.6,42 params / fit 2247 us,3.62e-10
+aaa,chebyshev_poly,log_1e-3_tol1e-10,450,438.4,450 params,3.46e-10
+bool_form,canonical_dnf,access_rule,8,0,186 terms/1488 literals,0
+bool_form,minimized_sop,access_rule,8,0,6 terms/15 literals,0
+bool_form,zhegalkin,access_rule,8,0,59 monomials,0
+bool_form,truth_table,access_rule,8,0,32 bytes,0
+bool_eval,nested_if,access_rule,8,4.737,-,0
+bool_eval,truth_table,access_rule,8,1.205,-,0
+bool_eval,minimized_sop,access_rule,8,5.915,-,0
+bool_eval,zhegalkin,access_rule,8,4.822,-,0
+bool_eval,canonical_dnf,access_rule,8,48.229,-,0
+bool_minimize,quine_mccluskey,random_d0.1,4,3627,8/8 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,4,3506,15/32 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,6,2836,32/60 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,6,34304,52/228 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,8,4208,90/128 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,8,394359,261/1128 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,10,49843,712/1130 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,10,15272905,1424/5130 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,12,711994,3057/4812 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,12,1002705932,6155/24276 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,14,41772149,14340/22792 literals,0
+zhegalkin,mobius_fast,random,10,47,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,10,36809,O(3ⁿ),0
+zhegalkin,mobius_fast,random,12,190,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,12,302227,O(3ⁿ),0
+zhegalkin,mobius_fast,random,14,962,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,14,2616093,O(3ⁿ),0
+zhegalkin,mobius_fast,random,16,4372,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,16,23179994,O(3ⁿ),0
+zhegalkin,mobius_fast,random,18,16922,O(n·2ⁿ/64),0
+zhegalkin,mobius_fast,random,20,79850,O(n·2ⁿ/64),0
+fibonacci,loop,mod_p,1000,2084,O(n),517691607
+fibonacci,matrix_2x2,mod_p,1000,195.7,O(log n),517691607
+fibonacci,fast_doubling,mod_p,1000,96.3,O(log n),517691607
+fibonacci,loop,mod_p,1000000,2009657,O(n),918091266
+fibonacci,matrix_2x2,mod_p,1000000,352.7,O(log n),918091266
+fibonacci,fast_doubling,mod_p,1000000,180.9,O(log n),918091266
+fibonacci,matrix_2x2,mod_p,1000000000,542.2,O(log n),21
+fibonacci,fast_doubling,mod_p,1000000000,282.5,O(log n),21
+fibonacci,matrix_2x2,mod_p,1000000000000000000,1071.4,O(log n),209783453
+fibonacci,fast_doubling,mod_p,1000000000000000000,575.2,O(log n),209783453
+fibonacci,binet_f64,exact_up_to,70,10.7,O(1),0
+pow_mod,binary,p_1e9+7,64,283.9,94.0 mults,0
+pow_mod,window_4,p_1e9+7,64,278.7,79.9 mults,0
+pow_mod,montgomery,p_1e9+7,64,187.8,94.0 mults,0
+pow_mod,binary,mersenne61,64,377.7,94.0 mults,0
+pow_mod,window_4,mersenne61,64,356.7,79.9 mults,0
+pow_mod,montgomery,mersenne61,64,187.5,94.0 mults,0
+pow_mod,mersenne_shift,mersenne61,64,131.0,94.0 mults,0
+recurrence,matrix_power,k2,1000000000000000000,3279,O(k³ log n),219340459
+recurrence,kitamasa,k2,1000000000000000000,2390,O(k² log n),219340459
+recurrence,loop_n1e6,k2,1000000,9406700,O(n·k),777157217
+recurrence,matrix_power,k8,1000000000000000000,113525,O(k³ log n),201859967
+recurrence,kitamasa,k8,1000000000000000000,33253,O(k² log n),201859967
+recurrence,loop_n1e6,k8,1000000,21947193,O(n·k),99292287
+recurrence,matrix_power,k32,1000000000000000000,7149793,O(k³ log n),757894448
+recurrence,kitamasa,k32,1000000000000000000,524350,O(k² log n),757894448
+recurrence,loop_n1e6,k32,1000000,72796947,O(n·k),91935135
+recurrence,matrix_power,k128,1000000000000000000,456783068,O(k³ log n),965543773
+recurrence,kitamasa,k128,1000000000000000000,8242188,O(k² log n),965543773
+recurrence,loop_n1e6,k128,1000000,280542916,O(n·k),942615403
+bandlimited,trig_interpolation,B20,41,0,41 samples,7.99e-15
+bandlimited,cubic_spline,B20,41,0,41 samples,1.21e-1
+bandlimited,trig_interpolation,B20,81,0,81 samples,1.80e-14
+bandlimited,cubic_spline,B20,81,0,81 samples,5.68e-3
+bandlimited,trig_interpolation,B20,161,0,161 samples,3.62e-14
+bandlimited,cubic_spline,B20,161,0,161 samples,2.80e-4
+bandlimited,trig_interpolation,B20,321,0,321 samples,8.97e-14
+bandlimited,cubic_spline,B20,321,0,321 samples,5.24e-5
+compressed_sensing,omp,k5,10,85066,10/256 samples,1.00
+compressed_sensing,omp,k5,15,111043,15/256 samples,0.97
+compressed_sensing,omp,k5,20,131219,20/256 samples,0.77
+compressed_sensing,omp,k5,30,176246,30/256 samples,0.20
+compressed_sensing,omp,k5,40,265061,40/256 samples,0.07
+compressed_sensing,omp,k10,20,179584,20/256 samples,1.00
+compressed_sensing,omp,k10,30,239957,30/256 samples,1.00
+compressed_sensing,omp,k10,40,301872,40/256 samples,0.80
+compressed_sensing,omp,k10,60,415427,60/256 samples,0.00
+compressed_sensing,omp,k10,80,560224,80/256 samples,0.00
+compressed_sensing,omp,k20,40,468914,40/256 samples,1.00
+compressed_sensing,omp,k20,60,660762,60/256 samples,1.00
+compressed_sensing,omp,k20,80,883323,80/256 samples,0.33
+compressed_sensing,omp,k20,120,1326806,120/256 samples,0.00
+compressed_sensing,omp,k20,160,1779634,160/256 samples,0.00

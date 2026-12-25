@@ -1,0 +1,10 @@
+postgres_copy,insert,1000000,849.609
+postgres_copy,index,1000000,216.015
+postgres_copy,point,1000000,506.426
+postgres_copy,n_plus_1,1000000,128.134
+postgres_copy,one_query,1000000,23.429
+postgres_copy,group_all,1000000,65.317
+postgres_copy,filter,1000000,22.399
+postgres_copy,file_mb,1000000,85.781
+postgres_copy,peak_rss_mb,1000000,NaN
+postgres_copy,client_rss_mb,1000000,18.145

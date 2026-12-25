@@ -1,0 +1,8 @@
+/target
+/go/sortlab/sortlab
+/dist
+/results/*/raw
+/results/*/maps
+__pycache__/
+*.pyc
+dbbench/target/

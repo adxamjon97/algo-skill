@@ -1,0 +1,9 @@
+clickhouse,insert,1000000,261.922
+clickhouse,index,1000000,56.633
+clickhouse,point,1000000,27067.953
+clickhouse,n_plus_1,1000000,4758.491
+clickhouse,one_query,1000000,44.273
+clickhouse,group_all,1000000,8.699
+clickhouse,filter,1000000,6.126
+clickhouse,file_mb,1000000,29.166
+clickhouse,peak_rss_mb,1000000,413.617

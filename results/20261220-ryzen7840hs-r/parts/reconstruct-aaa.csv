@@ -1,0 +1,25 @@
+task,algo,case,n,ns,size,error
+aaa,aaa_rational,exp_tol1e-6,4,4.9,12 params / fit 302 us,5.89e-7
+aaa,chebyshev_poly,exp_tol1e-6,8,11.5,8 params,2.20e-7
+aaa,aaa_rational,exp_tol1e-10,6,6.9,18 params / fit 403 us,4.85e-13
+aaa,chebyshev_poly,exp_tol1e-10,11,12.0,11 params,2.70e-11
+aaa,aaa_rational,runge_tol1e-6,3,3.9,9 params / fit 80 us,6.99e-15
+aaa,chebyshev_poly,runge_tol1e-6,73,72.5,73 params,5.02e-7
+aaa,aaa_rational,runge_tol1e-10,3,3.9,9 params / fit 78 us,6.99e-15
+aaa,chebyshev_poly,runge_tol1e-10,119,116.6,119 params,5.39e-11
+aaa,aaa_rational,tanh_20x_tol1e-6,12,15.9,36 params / fit 2245 us,4.93e-7
+aaa,chebyshev_poly,tanh_20x_tol1e-6,180,174.1,180 params,9.31e-7
+aaa,aaa_rational,tanh_20x_tol1e-10,16,19.7,48 params / fit 4301 us,6.76e-11
+aaa,chebyshev_poly,tanh_20x_tol1e-10,298,289.9,298 params,8.91e-11
+aaa,aaa_rational,abs_tol1e-6,34,42.3,102 params / fit 32364 us,7.81e-7
+aaa,chebyshev_poly,abs_tol1e-6,4096,3995.9,4096 params,2.44e-4
+aaa,aaa_rational,abs_tol1e-10,64,66.7,192 params / fit 221912 us,1.46e-8
+aaa,chebyshev_poly,abs_tol1e-10,4096,4009.6,4096 params,2.44e-4
+aaa,aaa_rational,sqrt_tol1e-6,16,19.9,48 params / fit 3326 us,7.57e-7
+aaa,chebyshev_poly,sqrt_tol1e-6,4096,3983.1,4096 params,1.21e-4
+aaa,aaa_rational,sqrt_tol1e-10,30,38.1,90 params / fit 17807 us,2.25e-10
+aaa,chebyshev_poly,sqrt_tol1e-10,4096,4012.0,4096 params,1.21e-4
+aaa,aaa_rational,log_1e-3_tol1e-6,9,10.6,27 params / fit 830 us,6.67e-6
+aaa,chebyshev_poly,log_1e-3_tol1e-6,243,239.4,243 params,6.48e-6
+aaa,aaa_rational,log_1e-3_tol1e-10,14,17.6,42 params / fit 2247 us,3.62e-10
+aaa,chebyshev_poly,log_1e-3_tol1e-10,450,438.4,450 params,3.46e-10

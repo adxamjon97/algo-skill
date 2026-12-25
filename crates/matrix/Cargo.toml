@@ -1,0 +1,13 @@
+[package]
+name = "matrix"
+description = "algo-skill stage 3: dense matrix multiplication (naive, loop order, blocked, cache-oblivious, packed AVX2/FMA microkernel, threads, Strassen) in Rust and C; Freivalds randomized check"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+matrixmultiply = { version = "0.3", default-features = false, features = ["std"] }
+
+[build-dependencies]
+cc = "1"

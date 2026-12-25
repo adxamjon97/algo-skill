@@ -1,0 +1,32 @@
+task,algo,x,ns,pick
+modpow,montgomery_window,64,2067.6,
+modpow,montgomery_window,128,8731.4,
+modpow,montgomery_window,256,35010.5,
+modpow,montgomery_window,512,99537.0,
+modpow,montgomery_window,1024,1242549.0,
+modpow,montgomery_window,2048,5272652.0,
+modpow,montgomery_window,4096,47266287.0,
+modpow,plain_division,64,4956.1,
+modpow,plain_division,128,41332.5,
+modpow,plain_division,256,78577.0,
+modpow,plain_division,512,298188.0,
+modpow,plain_division,1024,1614305.0,
+modpow,plain_division,2048,13436292.0,
+modpow,plain_division,4096,69223810.0,
+modpow,num_bigint,64,2296.2,
+modpow,num_bigint,128,12066.4,
+modpow,num_bigint,256,20318.0,
+modpow,num_bigint,512,139281.0,
+modpow,num_bigint,1024,667581.0,
+modpow,num_bigint,2048,5133781.0,
+modpow,num_bigint,4096,37519379.0,
+modpow,S,64,2067.6,montgomery_window
+modpow,S,128,8731.4,montgomery_window
+modpow,S,256,20318.0,num_bigint
+modpow,S,512,99537.0,montgomery_window
+modpow,S,1024,667581.0,num_bigint
+modpow,S,2048,5133781.0,num_bigint
+modpow,S,4096,37519379.0,num_bigint
+# modpow rule: if x < 166 {     montgomery_window(..) } else if x < 393 {     num_bigint(..) } else if x < 653 {     montgomery_window(..) } else {     num_bigint(..) } 
+# modpow latex: S(x) = \begin{cases} \text{montgomery\_window}(x), & x < 166 \\ \text{num\_bigint}(x), & 166 \le x < 393 \\ \text{montgomery\_window}(x), & 393 \le x < 653 \\ \text{num\_bigint}(x), & x \ge 653 \end{cases}
+# modpow regret: 1.000

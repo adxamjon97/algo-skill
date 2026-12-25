@@ -1,0 +1,7 @@
+ 11:16:39 up 5 days, 12:19,  1 user,  load average: 2,91, 12,69, 14,24
+cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics
+threads=16
+avx2=true
+avx512f=true
+lab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512
+ 11:21:14 up 5 days, 12:23,  1 user,  load average: 4,04, 7,59, 11,67

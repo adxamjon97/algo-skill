@@ -1,0 +1,26 @@
+task,algo,case,n,ns,size,error
+bdd,comparator_interleaved,16in,8,406422,25,0
+bdd,comparator_separated,16in,8,245761,512,0
+bdd,adder_top_bit_interleaved,16in,8,9618,45,0
+bdd,adder_top_bit_separated,16in,8,111178,513,0
+bdd,comparator_interleaved,24in,12,13395,37,0
+bdd,comparator_separated,24in,12,4154687,8192,0
+bdd,adder_top_bit_interleaved,24in,12,17343,69,0
+bdd,adder_top_bit_separated,24in,12,2256890,8193,0
+bdd,comparator_interleaved,32in,16,22973,49,0
+bdd,comparator_separated,32in,16,124969068,131072,0
+bdd,adder_top_bit_interleaved,32in,16,21189,93,0
+bdd,adder_top_bit_separated,32in,16,86049054,131073,0
+bdd,comparator_interleaved,64in,32,42740,97,0
+bdd,adder_top_bit_interleaved,64in,32,31699,189,0
+bdd,comparator_interleaved,128in,64,51356,193,0
+bdd,adder_top_bit_interleaved,128in,64,65493,381,0
+bdd,multiplier_mid_bit,8in,4,18675,71,0
+bdd,multiplier_mid_bit,12in,6,198763,571,0
+bdd,multiplier_mid_bit,16in,8,2822069,5271,0
+bdd,multiplier_mid_bit,20in,10,58082759,48679,0
+bdd,multiplier_mid_bit,22in,11,231774955,146959,0
+bdd_eval,bdd_walk,comparator,20,4.0,31 nodes,0
+bdd_eval,truth_table,comparator,20,0.6,131072 B,0
+bdd_eval,bdd_walk,comparator,64,4.1,97 nodes,0
+bdd_eval,truth_table,comparator,64,0,2^64 bits (impossible),0

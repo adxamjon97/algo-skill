@@ -1,0 +1,113 @@
+task,algo,case,n,ns,iters,error,mem,samples
+dense,lu,kappa14,100,87683,1,9.522e-16,n²,7
+dense,cholesky,kappa14,100,68383,1,6.502e-16,n²,7
+dense,cg,kappa14,100,50713,32,6.667e-9,4n,7
+dense,pcg_jacobi,kappa14,100,48957,31,9.995e-9,5n,7
+dense,gauss_seidel,kappa14,100,226544,44,1.603e-9,n,7
+dense,jacobi,kappa14,100,784353,0,1.846e64,2n,7
+dense,kaczmarz,kappa14,100,3145668,524,9.412e-9,2n,7
+dense,lu,kappa1300,100,89490,1,2.142e-14,n²,7
+dense,cholesky,kappa1300,100,74682,1,1.915e-14,n²,7
+dense,cg,kappa1300,100,246535,144,1.732e-9,4n,7
+dense,pcg_jacobi,kappa1300,100,224060,143,3.726e-9,5n,7
+dense,gauss_seidel,kappa1300,100,7980295,0,7.259e-7,n,7
+dense,jacobi,kappa1300,100,824146,0,3.601e86,2n,7
+dense,kaczmarz,kappa1300,100,11544468,0,3.339e-1,2n,7
+dense,lu,kappa14,300,3169016,1,1.725e-15,n²,7
+dense,cholesky,kappa14,300,2127917,1,1.114e-15,n²,7
+dense,cg,kappa14,300,745567,34,8.025e-9,4n,7
+dense,pcg_jacobi,kappa14,300,1061083,34,8.273e-9,5n,7
+dense,gauss_seidel,kappa14,300,1975086,40,1.633e-9,n,7
+dense,jacobi,kappa14,300,5097181,0,1.758e69,2n,7
+dense,kaczmarz,kappa14,300,28902728,520,9.502e-9,2n,7
+dense,lu,kappa1300,300,2077738,1,5.089e-14,n²,7
+dense,cholesky,kappa1300,300,1181191,1,3.702e-14,n²,7
+dense,cg,kappa1300,300,5502105,293,9.296e-9,4n,7
+dense,pcg_jacobi,kappa1300,300,6355370,291,8.796e-9,5n,7
+dense,gauss_seidel,kappa1300,300,65564835,0,4.488e-7,n,5
+dense,jacobi,kappa1300,300,5114372,0,4.785e91,2n,7
+dense,kaczmarz,kappa1300,300,109693480,0,4.147e-1,2n,1
+dense,lu,kappa14,1000,125740933,1,3.077e-15,n²,1
+dense,cholesky,kappa14,1000,76852627,1,1.870e-15,n²,4
+dense,cg,kappa14,1000,13113439,35,7.795e-9,4n,7
+dense,pcg_jacobi,kappa14,1000,13125409,35,7.980e-9,5n,7
+dense,gauss_seidel,kappa14,1000,23320426,40,2.845e-9,n,7
+dense,jacobi,kappa14,1000,109543671,0,2.496e70,2n,1
+dense,kaczmarz,kappa14,1000,396473294,516,9.139e-9,2n,1
+dense,lu,kappa1300,1000,136841952,1,8.158e-14,n²,1
+dense,cholesky,kappa1300,1000,101386771,1,5.748e-14,n²,1
+dense,cg,kappa1300,1000,138456517,333,9.856e-9,4n,1
+dense,pcg_jacobi,kappa1300,1000,136449803,333,9.006e-9,5n,1
+dense,gauss_seidel,kappa1300,1000,1047367177,0,5.312e-7,n,1
+dense,jacobi,kappa1300,1000,98600693,0,8.352e92,2n,4
+dense,kaczmarz,kappa1300,1000,1427871605,0,3.878e-1,2n,1
+inverse,newton_schulz,kappa14,100,7118027,16,1.376e-14,3n²,7
+inverse,gauss_jordan,kappa14,100,477692,1,1.336e-14,2n²,7
+inverse,newton_schulz,kappa1300,100,9067479,29,3.806e-13,3n²,7
+inverse,gauss_jordan,kappa1300,100,473220,1,4.004e-13,2n²,7
+inverse,newton_schulz,kappa14,300,189291956,17,4.201e-14,3n²,1
+inverse,gauss_jordan,kappa14,300,12326430,1,3.761e-14,2n²,7
+inverse,newton_schulz,kappa1300,300,336750705,30,1.008e-12,3n²,1
+inverse,gauss_jordan,kappa1300,300,12985899,1,1.048e-12,2n²,7
+inverse,newton_schulz,kappa14,600,2494606322,18,8.440e-14,3n²,1
+inverse,gauss_jordan,kappa14,600,138659338,1,7.579e-14,2n²,1
+inverse,newton_schulz,kappa1300,600,4357772208,31,1.991e-12,3n²,1
+inverse,gauss_jordan,kappa1300,600,149281551,1,2.060e-12,2n²,1
+orthogonalize,cubic,1024x256,262144,397809546,14,1.161e-15,m·n + 2n²,1
+orthogonalize,muon_quintic5,1024x256,262144,160890786,5,2.801e-1,m·n + 2n²,1
+poisson,jacobi,grid31,961,18002817,3772,9.918e-9,2n,7
+poisson,gauss_seidel,grid31,961,22213991,1888,9.819e-9,n,7
+poisson,sor_opt,grid31,961,1408512,120,9.531e-9,n,7
+poisson,cg,grid31,961,327514,95,8.955e-9,4n,7
+poisson,multigrid,grid31,961,123910,7,1.402e-9,≈ 2.7n,7
+poisson,jacobi,grid63,3969,308628862,15092,9.977e-9,2n,1
+poisson,gauss_seidel,grid63,3969,452412291,7548,9.950e-9,n,1
+poisson,sor_opt,grid63,3969,13465511,244,9.148e-9,n,7
+poisson,cg,grid63,3969,2846615,190,8.704e-9,4n,7
+poisson,multigrid,grid63,3969,557241,7,1.575e-9,≈ 2.7n,7
+poisson,jacobi,grid127,16129,5157449715,60352,9.993e-9,2n,1
+poisson,gauss_seidel,grid127,16129,7358415793,30176,9.998e-9,n,1
+poisson,sor_opt,grid127,16129,118229625,496,9.648e-9,n,1
+poisson,cg,grid127,16129,23293297,378,8.675e-9,4n,7
+poisson,multigrid,grid127,16129,2417611,7,1.630e-9,≈ 2.7n,7
+poisson,sor_opt,grid255,65025,1005129686,1008,9.723e-9,n,1
+poisson,cg,grid255,65025,230939154,733,9.971e-9,4n,1
+poisson,multigrid,grid255,65025,11260879,7,1.651e-9,≈ 2.7n,7
+poisson,sor_opt,grid511,261121,8547816157,2040,9.833e-9,n,1
+poisson,cg,grid511,261121,2447149996,1448,9.695e-9,4n,1
+poisson,multigrid,grid511,261121,56410698,7,1.655e-9,≈ 2.7n,6
+poisson,multigrid,grid1023,1046529,277206817,7,1.657e-9,≈ 2.7n,1
+rsvd,l10_q0,fast_decay,800000,7408453,0,1.487e0,2.2%,7
+rsvd,l10_q1,fast_decay,800000,13106809,1,1.087e0,2.2%,7
+rsvd,l10_q2,fast_decay,800000,19169202,2,1.037e0,2.2%,7
+rsvd,l20_q0,fast_decay,800000,13059245,0,2.149e0,4.5%,7
+rsvd,l20_q1,fast_decay,800000,24323633,1,1.088e0,4.5%,7
+rsvd,l20_q2,fast_decay,800000,37495447,2,1.040e0,4.5%,7
+rsvd,l50_q0,fast_decay,800000,35317988,0,3.322e0,11.2%,7
+rsvd,l50_q1,fast_decay,800000,74656359,1,1.150e0,11.2%,5
+rsvd,l50_q2,fast_decay,800000,85793276,2,1.046e0,11.2%,4
+rsvd,l10_q0,slow_decay,800000,7961445,0,1.193e0,2.2%,7
+rsvd,l10_q1,slow_decay,800000,12497653,1,1.025e0,2.2%,7
+rsvd,l10_q2,slow_decay,800000,17514267,2,1.009e0,2.2%,7
+rsvd,l20_q0,slow_decay,800000,12839162,0,1.245e0,4.5%,7
+rsvd,l20_q1,slow_decay,800000,23892588,1,1.037e0,4.5%,7
+rsvd,l20_q2,slow_decay,800000,34029589,2,1.011e0,4.5%,7
+rsvd,l50_q0,slow_decay,800000,30661412,0,1.278e0,11.2%,7
+rsvd,l50_q1,slow_decay,800000,60149936,1,1.051e0,11.2%,5
+rsvd,l50_q2,slow_decay,800000,89154710,2,1.020e0,11.2%,4
+count_distinct,hll_p10,x2_repeats,1000,6,0,1.753e-2,1024 B,7
+count_distinct,hll_p14,x2_repeats,1000,5,0,4.392e-3,16384 B,7
+count_distinct,hashset,x2_repeats,1000,37,0,0.000e0,18432 B,7
+count_distinct,hll_p10,x2_repeats,100000,4,0,2.040e-2,1024 B,7
+count_distinct,hll_p14,x2_repeats,100000,5,0,9.782e-3,16384 B,7
+count_distinct,hashset,x2_repeats,100000,22,0,0.000e0,1179648 B,7
+count_distinct,hll_p10,x2_repeats,1000000,3,0,3.614e-2,1024 B,7
+count_distinct,hll_p14,x2_repeats,1000000,3,0,1.095e-2,16384 B,7
+count_distinct,hashset,x2_repeats,1000000,72,0,0.000e0,18874368 B,1
+count_distinct,hll_p10,x2_repeats,10000000,3,0,1.596e-2,1024 B,6
+count_distinct,hll_p14,x2_repeats,10000000,3,0,5.708e-3,16384 B,6
+count_distinct,hashset,x2_repeats,10000000,115,0,0.000e0,150994944 B,1
+membership,bloom_4bit_k3,theory_0.1469,1000000,10,0,1.473e-1,500000 B,7
+membership,bloom_8bit_k6,theory_0.0216,1000000,19,0,2.148e-2,1000000 B,7
+membership,bloom_10bit_k7,theory_0.0082,1000000,23,0,8.152e-3,1250000 B,7
+membership,bloom_16bit_k11,theory_0.0005,1000000,53,0,4.560e-4,2000000 B,6

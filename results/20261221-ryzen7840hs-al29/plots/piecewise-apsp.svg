@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" font-family="DejaVu Sans, sans-serif" font-size="13">
+<rect width="960" height="560" fill="#ffffff"/>
+<rect x="90.0" y="60" width="640.0" height="430" fill="#E69F00" fill-opacity="0.10"/>
+<text x="410.0" y="78" text-anchor="middle" fill="#E69F00" font-weight="bold">floyd</text>
+<line x1="90" x2="730" y1="490.0" y2="490.0" stroke="#e5e5e5"/>
+<text x="82" y="494.0" text-anchor="end" fill="#555">10 нс</text>
+<line x1="90" x2="730" y1="436.2" y2="436.2" stroke="#e5e5e5"/>
+<text x="82" y="440.2" text-anchor="end" fill="#555">100 нс</text>
+<line x1="90" x2="730" y1="382.5" y2="382.5" stroke="#e5e5e5"/>
+<text x="82" y="386.5" text-anchor="end" fill="#555">1 мкс</text>
+<line x1="90" x2="730" y1="328.8" y2="328.8" stroke="#e5e5e5"/>
+<text x="82" y="332.8" text-anchor="end" fill="#555">10 мкс</text>
+<line x1="90" x2="730" y1="275.0" y2="275.0" stroke="#e5e5e5"/>
+<text x="82" y="279.0" text-anchor="end" fill="#555">100 мкс</text>
+<line x1="90" x2="730" y1="221.2" y2="221.2" stroke="#e5e5e5"/>
+<text x="82" y="225.2" text-anchor="end" fill="#555">1 мс</text>
+<line x1="90" x2="730" y1="167.5" y2="167.5" stroke="#e5e5e5"/>
+<text x="82" y="171.5" text-anchor="end" fill="#555">10 мс</text>
+<line x1="90" x2="730" y1="113.8" y2="113.8" stroke="#e5e5e5"/>
+<text x="82" y="117.8" text-anchor="end" fill="#555">100 мс</text>
+<line x1="90" x2="730" y1="60.0" y2="60.0" stroke="#e5e5e5"/>
+<text x="82" y="64.0" text-anchor="end" fill="#555">1 с</text>
+<line x1="90.0" x2="90.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="90.0" y="508" text-anchor="middle" fill="#555">4</text>
+<line x1="181.4" x2="181.4" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="181.4" y="508" text-anchor="middle" fill="#555">8</text>
+<line x1="272.9" x2="272.9" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="272.9" y="508" text-anchor="middle" fill="#555">16</text>
+<line x1="364.3" x2="364.3" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="364.3" y="508" text-anchor="middle" fill="#555">32</text>
+<line x1="455.7" x2="455.7" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="455.7" y="508" text-anchor="middle" fill="#555">64</text>
+<line x1="547.1" x2="547.1" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="547.1" y="508" text-anchor="middle" fill="#555">128</text>
+<line x1="638.6" x2="638.6" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="638.6" y="508" text-anchor="middle" fill="#555">256</text>
+<line x1="730.0" x2="730.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="730.0" y="508" text-anchor="middle" fill="#555">512</text>
+<polyline points="90.0,456.5 143.5,433.5 181.4,406.7 223.4,393.8 272.9,355.7 320.7,328.0 364.3,304.9 409.3,275.2 455.7,248.4 502.1,220.7 547.1,198.4 592.8,171.9 638.6,147.2 684.3,120.8 730.0,96.2" fill="none" stroke="#0072B2" stroke-width="1.8"/>
+<polyline points="90.0,458.2 143.5,446.9 181.4,426.9 223.4,412.7 272.9,376.2 320.7,349.2 364.3,325.3 409.3,300.4 455.7,263.2 502.1,237.2 547.1,213.3 592.8,192.4 638.6,170.5 684.3,147.5 730.0,126.8" fill="none" stroke="#E69F00" stroke-width="1.8"/>
+<polyline points="90.0,458.2 143.5,446.9 181.4,426.9 223.4,412.7 272.9,376.2 320.7,349.2 364.3,325.3 409.3,300.4 455.7,263.2 502.1,237.2 547.1,213.3 592.8,192.4 638.6,170.5 684.3,147.5 730.0,126.8" fill="none" stroke="#111" stroke-width="4" stroke-opacity="0.55"/>
+<rect x="90" y="60" width="640" height="430" fill="none" stroke="#999"/>
+<text x="90" y="38" font-size="17" font-weight="bold" fill="#111">Кратчайшие пути между всеми парами: V × Беллман–Форд или Флойд</text>
+<text x="410.0" y="538" text-anchor="middle" fill="#333">V (вершин), логарифмическая шкала</text>
+<text transform="translate(22,275.0) rotate(-90)" text-anchor="middle" fill="#333">время на вызов</text>
+<line x1="748" x2="776" y1="70" y2="70" stroke="#0072B2" stroke-width="2.5"/>
+<text x="784" y="74" fill="#222">v_bellman_ford</text>
+<line x1="748" x2="776" y1="94" y2="94" stroke="#E69F00" stroke-width="2.5"/>
+<text x="784" y="98" fill="#222">floyd</text>
+<line x1="748" x2="776" y1="118" y2="118" stroke="#111" stroke-width="4" stroke-opacity="0.55"/>
+<text x="784" y="122" fill="#222">S(x) = min</text>
+<text x="748" y="152" fill="#E69F00">floyd всегда</text>
+</svg>

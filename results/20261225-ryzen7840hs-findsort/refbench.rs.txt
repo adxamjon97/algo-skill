@@ -1,0 +1,14 @@
+use rayon::prelude::*; use std::time::Instant; use std::hint::black_box;
+fn best(mut f: impl FnMut()->f64)->f64{(0..7).map(|_|f()).fold(f64::MAX,f64::min)}
+fn t(f: impl FnOnce())->f64{let i=Instant::now();f();i.elapsed().as_secs_f64()*1e3}
+fn main(){
+ let th=std::thread::available_parallelism().unwrap().get(); println!("threads {th}");
+ for lg in [18,20,22,24]{ let n=1usize<<lg; let mut r=lab_core::rng::SplitMix64::new(1); let src:Vec<u32>=(0..n).map(|_|r.next_u32()).collect();
+  let c=|f:&dyn Fn(&mut [u32])|best(||{let mut b=src.clone();t(||{f(&mut b);black_box(&b);})});
+  println!("sort 2^{lg} ms: std {:.2} lab {:.2} rayon {:.2} merge {:.2} sample {:.2}",c(&|b|b.sort_unstable()),c(&|b|sorting::hybrid::lab_sort(b)),c(&|b|b.par_sort_unstable()),c(&|b|sorting::parallel::merge_sort(b,th)),c(&|b|sorting::parallel::sample_sort(b,th,1)));}
+ let text=lookup::field::sample(200_000,1); let gb=text.len() as f64/1e6;
+ for p in ["inn=999999999","zzzz","sum=99999999;"]{ let f=memchr::memmem::Finder::new(p);
+  println!("find {p}: GB/s std {:.1} memmem {:.1} ours {:.1}",gb/best(||t(||{black_box(text.find(p));})),gb/best(||t(||{black_box(f.find(text.as_bytes()));})),gb/best(||t(||{black_box(lookup::field::find_simd(&text,p,0));})));}
+ for d in [1000u32,1<<21]{ let mut r=lab_core::rng::SplitMix64::new(1); let k:Vec<u32>=(0..1<<22).map(|_|r.below(d)).collect();
+  println!("count d={d} ms: dashmap {:.1} sharded {:.1} local {:.1} part {:.1}",best(||t(||{let m=dashmap::DashMap::new();k.par_iter().for_each(|&x|*m.entry(x).or_insert(0u32)+=1);black_box(m.len());})),best(||t(||{black_box(lookup::group::sharded(&k,th));})),best(||t(||{black_box(lookup::group::local_merge(&k,th));})),best(||t(||{black_box(lookup::group::partitioned(&k,th));})));}
+}

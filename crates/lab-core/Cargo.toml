@@ -1,0 +1,6 @@
+[package]
+name = "lab-core"
+description = "algo-skill: deterministic data generators (incl. Perlin), timing harness, CSV output"
+edition.workspace = true
+version.workspace = true
+license.workspace = true

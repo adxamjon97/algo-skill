@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="35bdb0a4-b50c-41b1-876c-1f0d5959596c">
+  <name>AL31_N1_Http</name>
+  <synonym>
+    <key>ru</key>
+    <value>AL-31: замер N+1 через HTTP-сервис</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="33f543e5-e125-4a33-9fa0-7b3439729e63"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="03f5db2b-db3f-4537-933f-a4217d29eb74"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="f6d5b4b2-6477-4dd8-a470-c8ca25681cf1"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="a47adbe3-ec1e-4262-bfec-7a288b82b541"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="5b571715-2f71-481c-9ebe-d555781885d4"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="f2d1f6ff-90ec-4943-8382-2e60d122b8c3"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="07c68e4c-44e0-4d78-b77f-f38298a58048"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>al31_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.16</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <vendor>algo-skill</vendor>
+  <version>0.1.0</version>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
+  <languages uuid="81f41ef4-4b1d-4b57-b621-2c8b7d565948" extendedConfigurationObject="ed1506c0-ae10-45f0-b356-945bab8ed3fd">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <roles>Role.al31_Доступ</roles>
+  <httpServices>HTTPService.al31</httpServices>
+</mdclass:Configuration>

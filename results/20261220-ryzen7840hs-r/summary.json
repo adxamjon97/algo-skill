@@ -1,0 +1,4 @@
+{
+ "run": "20261220-ryzen7840hs-r",
+ "info": "cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics\nthreads=2\navx2=true\navx512f=true\nlab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512\n"
+}

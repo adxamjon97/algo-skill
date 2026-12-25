@@ -1,0 +1,21 @@
+[package]
+name = "dbbench"
+description = "Stage 14: embedded databases side by side — SQLite (C, via rusqlite), Turso (SQLite rewritten in Rust), DuckDB; PostgreSQL when a server is reachable. Kept out of the main workspace: DuckDB and SQLite are large C/C++ builds."
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace]
+
+[dependencies]
+rusqlite = { version = "0.44", features = ["bundled"] }
+duckdb = { version = "1.20001", features = ["bundled"] }
+turso = "0.8.4"
+tokio = { version = "1", features = ["rt", "macros"] }
+postgres = "0.19"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+debug = false

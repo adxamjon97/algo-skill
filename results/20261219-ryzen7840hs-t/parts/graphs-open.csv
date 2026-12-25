@@ -1,0 +1,28 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,rust,bfs,open,64,42397.6,1656.2,153,1.0890,16 B/cell + queue,15
+graphs,rust,dijkstra,open,64,66334.9,1621.0,157,1.0000,16 B/cell + heap,15
+graphs,rust,astar,open,64,4449.6,93.4,300,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,open,64,1435.8,31.1,122,1.1096,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,open,64,44448.3,954.2,198,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,open,64,4010.0,40.5,108,1.0000,16 B/cell + small heap,15
+graphs,c,astar,open,64,3619.9,93.4,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local,open,64,2912.4,93.4,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local_bu,open,64,3163.4,93.4,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,open,256,742455.2,26654.2,654,1.0490,16 B/cell + queue,15
+graphs,rust,dijkstra,open,256,1188841.9,25408.7,688,1.0000,16 B/cell + heap,15
+graphs,rust,astar,open,256,66989.9,1017.5,2490,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,open,256,6290.6,121.2,532,1.1016,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,open,256,789655.6,14105.1,728,1.0000,32 B/cell + 2 heaps,15
+graphs,rust,jps,open,256,72957.4,469.6,824,1.0000,16 B/cell + small heap,15
+graphs,c,astar,open,256,84210.9,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local,open,256,74484.6,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local_bu,open,256,58502.1,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,open,1024,17713682.9,415758.0,2726,1.0403,16 B/cell + queue,3
+graphs,rust,dijkstra,open,1024,31668417.0,416739.7,2625,1.0000,16 B/cell + heap,3
+graphs,rust,astar,open,1024,1237729.2,15269.2,15170,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,open,1024,35560.4,459.4,2047,1.0697,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,open,1024,22085633.8,255589.1,3525,1.0000,32 B/cell + 2 heaps,3
+graphs,rust,jps,open,1024,1559611.2,8469.8,5126,1.0000,16 B/cell + small heap,15
+graphs,c,astar,open,1024,1486941.9,15269.2,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local,open,1024,1367480.4,15269.2,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local_bu,open,1024,1052258.4,15269.2,0,1.0000,12 B/cell + heap,15

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" font-family="DejaVu Sans, sans-serif" font-size="13">
+<rect width="960" height="560" fill="#ffffff"/>
+<rect x="90.0" y="60" width="640.0" height="430" fill="#E69F00" fill-opacity="0.10"/>
+<text x="410.0" y="78" text-anchor="middle" fill="#E69F00" font-weight="bold">aho_corasick</text>
+<line x1="90" x2="730" y1="490.0" y2="490.0" stroke="#e5e5e5"/>
+<text x="82" y="494.0" text-anchor="end" fill="#555">1 мс</text>
+<line x1="90" x2="730" y1="346.7" y2="346.7" stroke="#e5e5e5"/>
+<text x="82" y="350.7" text-anchor="end" fill="#555">10 мс</text>
+<line x1="90" x2="730" y1="203.3" y2="203.3" stroke="#e5e5e5"/>
+<text x="82" y="207.3" text-anchor="end" fill="#555">100 мс</text>
+<line x1="90" x2="730" y1="60.0" y2="60.0" stroke="#e5e5e5"/>
+<text x="82" y="64.0" text-anchor="end" fill="#555">1 с</text>
+<line x1="90.0" x2="90.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="90.0" y="508" text-anchor="middle" fill="#555">1</text>
+<line x1="196.7" x2="196.7" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="196.7" y="508" text-anchor="middle" fill="#555">4</text>
+<line x1="303.3" x2="303.3" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="303.3" y="508" text-anchor="middle" fill="#555">16</text>
+<line x1="410.0" x2="410.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="410.0" y="508" text-anchor="middle" fill="#555">64</text>
+<line x1="516.7" x2="516.7" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="516.7" y="508" text-anchor="middle" fill="#555">256</text>
+<line x1="623.3" x2="623.3" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="623.3" y="508" text-anchor="middle" fill="#555">2^10</text>
+<line x1="730.0" x2="730.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="730.0" y="508" text-anchor="middle" fill="#555">2^12</text>
+<polyline points="90.0,442.3 143.3,415.5 174.5,395.7 196.7,360.1 227.9,345.4 250.0,329.2 274.5,305.7 303.3,289.6 331.3,266.0 356.7,243.4 382.9,222.0 410.0,195.5 437.1,176.4 463.3,151.7" fill="none" stroke="#0072B2" stroke-width="1.8"/>
+<polyline points="90.0,461.8 143.3,458.9 174.5,456.8 196.7,459.0 227.9,459.7 250.0,461.4 274.5,458.1 303.3,447.9 331.3,442.0 356.7,434.1 382.9,422.9 410.0,419.0 437.1,407.8 463.3,402.4 490.0,396.5 516.7,387.3 543.3,384.1 570.0,370.9 596.7,358.7 623.3,338.3 650.0,323.5 676.7,307.0 703.3,278.7 730.0,280.2" fill="none" stroke="#E69F00" stroke-width="1.8"/>
+<polyline points="90.0,461.8 143.3,458.9 174.5,456.8 196.7,459.0 227.9,459.7 250.0,461.4 274.5,458.1 303.3,447.9 331.3,442.0 356.7,434.1 382.9,422.9 410.0,419.0 437.1,407.8 463.3,402.4 490.0,396.5 516.7,387.3 543.3,384.1 570.0,370.9 596.7,358.7 623.3,338.3 650.0,323.5 676.7,307.0 703.3,278.7 730.0,280.2" fill="none" stroke="#111" stroke-width="4" stroke-opacity="0.55"/>
+<rect x="90" y="60" width="640" height="430" fill="none" stroke="#999"/>
+<text x="90" y="38" font-size="17" font-weight="bold" fill="#111">k образцов по 8 байт в 1 МБ: k проходов или Ахо–Корасик</text>
+<text x="410.0" y="538" text-anchor="middle" fill="#333">k (образцов), логарифмическая шкала</text>
+<text transform="translate(22,275.0) rotate(-90)" text-anchor="middle" fill="#333">время на вызов</text>
+<line x1="748" x2="776" y1="70" y2="70" stroke="#0072B2" stroke-width="2.5"/>
+<text x="784" y="74" fill="#222">k_scans_std</text>
+<line x1="748" x2="776" y1="94" y2="94" stroke="#E69F00" stroke-width="2.5"/>
+<text x="784" y="98" fill="#222">aho_corasick</text>
+<line x1="748" x2="776" y1="118" y2="118" stroke="#111" stroke-width="4" stroke-opacity="0.55"/>
+<text x="784" y="122" fill="#222">S(x) = min</text>
+<text x="748" y="152" fill="#E69F00">aho_corasick всегда</text>
+</svg>

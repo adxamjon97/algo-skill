@@ -1,0 +1,3 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+matmul,go,blocked64,2048,5612560296,3.061,8.144e-07,O(1),3
+matmul,go,blocked64_goroutines,2048,1751295323,9.810,8.144e-07,O(1),3

@@ -1,0 +1,8 @@
+[package]
+name = "closedform"
+description = "Stage 12: sums and products in closed form (Faulhaber, Gosper, telescoping) and guessing a formula from a sequence (finite differences, Berlekamp–Massey)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]

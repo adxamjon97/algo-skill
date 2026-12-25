@@ -1,0 +1,25 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,rust,bfs,terrain,64,32631.8,1501.4,157,1.7012,16 B/cell + queue,15
+graphs,rust,dijkstra,terrain,64,77147.8,1539.2,353,1.0000,16 B/cell + heap,15
+graphs,rust,astar,terrain,64,32127.7,556.7,349,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,terrain,64,8603.0,146.1,366,1.1782,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,terrain,64,47105.2,802.5,415,1.0000,32 B/cell + 2 heaps,15
+graphs,c,astar,terrain,64,42260.4,556.7,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local,terrain,64,37614.2,556.7,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local_bu,terrain,64,28014.4,556.7,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,terrain,256,756983.8,34220.0,858,1.6548,16 B/cell + queue,15
+graphs,rust,dijkstra,terrain,256,1754090.7,32468.0,1633,1.0000,16 B/cell + heap,15
+graphs,rust,astar,terrain,256,821248.6,12830.9,1864,1.0000,16 B/cell + heap,15
+graphs,rust,weighted_astar_e2,terrain,256,226571.5,2851.2,2442,1.2104,16 B/cell + heap,15
+graphs,rust,bidir_dijkstra,terrain,256,995725.6,16442.3,1338,1.0000,32 B/cell + 2 heaps,15
+graphs,c,astar,terrain,256,1114248.9,12830.9,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local,terrain,256,973951.6,12830.9,0,1.0000,12 B/cell + heap,15
+graphs,c,astar_local_bu,terrain,256,718759.6,12830.9,0,1.0000,12 B/cell + heap,15
+graphs,rust,bfs,terrain,1024,15695300.1,462637.1,3000,1.9529,16 B/cell + queue,3
+graphs,rust,dijkstra,terrain,1024,31586861.7,394978.2,5136,1.0000,16 B/cell + heap,3
+graphs,rust,astar,terrain,1024,10149034.6,124819.3,7874,1.0000,16 B/cell + heap,3
+graphs,rust,weighted_astar_e2,terrain,1024,3024397.8,32494.9,19708,1.2827,16 B/cell + heap,9
+graphs,rust,bidir_dijkstra,terrain,1024,17773875.8,207067.8,5528,1.0000,32 B/cell + 2 heaps,3
+graphs,c,astar,terrain,1024,13292621.9,124819.3,0,1.0000,12 B/cell + heap,3
+graphs,c,astar_local,terrain,1024,11772350.7,124819.3,0,1.0000,12 B/cell + heap,3
+graphs,c,astar_local_bu,terrain,1024,8846161.4,124819.3,0,1.0000,12 B/cell + heap,3

@@ -1,0 +1,106 @@
+task,algo,big_o,n,ns,unit,checksum
+range_sum,naive_scan,O(n) на запрос,1000,20.6,нс/запрос,-670052530599
+range_sum,prefix_sums,O(n) один раз + O(1) на запрос,1000,0.6,нс/запрос,-670052530599
+range_sum,prefix_sums_build,O(n),1000,521.0,нс,0
+range_min,naive_scan,O(n) на запрос,1000,118.8,нс/запрос,-96621796777
+range_min,sparse_table,O(n log n) один раз + O(1) на запрос,1000,1.4,нс/запрос,-96621796777
+range_min,sparse_table_build,O(n log n); 70 КиБ,1000,5110.0,нс,0
+two_sum,all_pairs,O(n²),1000,29716.0,нс,225
+two_sum,hash_map,O(n),1000,16521.0,нс,225
+two_sum,sort_two_pointers,O(n log n),1000,5680.0,нс,225
+window_max_k1000,rescan_window,O(n·k),1000,191.0,нс,999482
+window_max_k1000,monotonic_deque,O(n),1000,2234.0,нс,999482
+next_greater,scan_right,O(n²) в худшем,1000,122379.0,нс,-1000
+next_greater,monotonic_stack,O(n),1000,1293.0,нс,-1000
+max_subarray,all_starts,O(n²),1000,424957.0,нс,8294843
+inversions,all_pairs,O(n²),1000,23614.0,нс,258904
+max_subarray,kadane,O(n),1000,962.0,нс,8294843
+inversions,merge_sort,O(n log n),1000,15760.0,нс,258904
+convolution,direct,O(n²),1000,126377.0,нс,15359032
+convolution,fft,O(n log n),1000,63048.0,нс,15359032
+lis,dp_all_pairs,O(n²),1000,237275.0,нс,59
+lis,patience_binary_search,O(n log n),1000,11532.0,нс,59
+update_and_prefix,array_rescan,O(n) на запрос,1000,24.4,нс/операция,-5239319162
+update_and_prefix,fenwick,O(log n) на операцию,1000,14.7,нс/операция,-5239319162
+kth_ancestor,walk_up,O(глубина) на запрос,1000,509.1,нс/запрос,185336
+kth_ancestor,binary_lifting,O(log n) на запрос; 39 КиБ,1000,21.5,нс/запрос,185336
+kth_ancestor,binary_lifting_build,O(n log n),1000,4018.0,нс,0
+connectivity,bfs_per_query,O(n + m) на запрос,1000,1257.6,нс/операция,144
+connectivity,union_find,≈ O(1) на операцию,1000,3.9,нс/операция,144
+range_sum,naive_scan,O(n) на запрос,10000,144.1,нс/запрос,-36009092961
+range_sum,prefix_sums,O(n) один раз + O(1) на запрос,10000,1.4,нс/запрос,-36009092961
+range_sum,prefix_sums_build,O(n),10000,4669.0,нс,0
+range_min,naive_scan,O(n) на запрос,10000,1098.8,нс/запрос,-19836073117
+range_min,sparse_table,O(n log n) один раз + O(1) на запрос,10000,2.2,нс/запрос,-19836073117
+range_min,sparse_table_build,O(n log n); 965 КиБ,10000,74309.0,нс,0
+two_sum,all_pairs,O(n²),10000,2985796.0,нс,24041
+two_sum,hash_map,O(n),10000,157045.0,нс,24041
+two_sum,sort_two_pointers,O(n log n),10000,75632.0,нс,24041
+window_max_k1000,rescan_window,O(n·k),10000,1628061.0,нс,8984843361
+window_max_k1000,monotonic_deque,O(n),10000,44965.0,нс,8984843361
+next_greater,scan_right,O(n²) в худшем,10000,11120091.0,нс,-10000
+next_greater,monotonic_stack,O(n),10000,11692.0,нс,-10000
+max_subarray,all_starts,O(n²),10000,43323006.0,нс,55269024
+inversions,all_pairs,O(n²),10000,2760614.0,нс,24908910
+max_subarray,kadane,O(n),10000,8916.0,нс,55269024
+inversions,merge_sort,O(n log n),10000,507701.0,нс,24908910
+convolution,direct,O(n²),10000,15458112.0,нс,4095979320
+convolution,fft,O(n log n),10000,1296530.0,нс,4095979320
+lis,dp_all_pairs,O(n²),10000,46742665.0,нс,192
+lis,patience_binary_search,O(n log n),10000,107191.0,нс,192
+update_and_prefix,array_rescan,O(n) на запрос,10000,282.1,нс/операция,-233784187003
+update_and_prefix,fenwick,O(log n) на операцию,10000,17.2,нс/операция,-233784187003
+kth_ancestor,walk_up,O(глубина) на запрос,10000,5637.8,нс/запрос,238286
+kth_ancestor,binary_lifting,O(log n) на запрос; 546 КиБ,10000,32.0,нс/запрос,238286
+kth_ancestor,binary_lifting_build,O(n log n),10000,72376.0,нс,0
+connectivity,bfs_per_query,O(n + m) на запрос,10000,15638.7,нс/операция,1563
+connectivity,union_find,≈ O(1) на операцию,10000,6.9,нс/операция,1563
+range_sum,naive_scan,O(n) на запрос,100000,1751.1,нс/запрос,13915908342
+range_sum,prefix_sums,O(n) один раз + O(1) на запрос,100000,1.4,нс/запрос,13915908342
+range_sum,prefix_sums_build,O(n),100000,48781.0,нс,0
+range_min,naive_scan,O(n) на запрос,100000,11399.5,нс/запрос,-1997804632
+range_min,sparse_table,O(n log n) один раз + O(1) на запрос,100000,4.7,нс/запрос,-1997804632
+range_min,sparse_table_build,O(n log n); 12257 КиБ,100000,5795091.0,нс,0
+two_sum,hash_map,O(n),100000,1791017.0,нс,2398387
+two_sum,sort_two_pointers,O(n log n),100000,820047.0,нс,2398387
+window_max_k1000,rescan_window,O(n·k),100000,18670071.0,нс,98812785249
+window_max_k1000,monotonic_deque,O(n),100000,798546.0,нс,98812785249
+next_greater,monotonic_stack,O(n),100000,162464.0,нс,-100000
+max_subarray,kadane,O(n),100000,99026.0,нс,203578090
+inversions,merge_sort,O(n log n),100000,6412409.0,нс,2502012087
+convolution,fft,O(n log n),100000,12210264.0,нс,-673424196
+lis,patience_binary_search,O(n log n),100000,909595.0,нс,629
+update_and_prefix,fenwick,O(log n) на операцию,100000,44.0,нс/операция,1238712263466
+kth_ancestor,walk_up,O(глубина) на запрос,100000,54058.4,нс/запрос,64295
+kth_ancestor,binary_lifting,O(log n) на запрос; 6640 КиБ,100000,50.7,нс/запрос,64295
+kth_ancestor,binary_lifting_build,O(n log n),100000,892593.0,нс,0
+connectivity,union_find,≈ O(1) на операцию,100000,15.8,нс/операция,16224
+range_sum,naive_scan,O(n) на запрос,1000000,20915.7,нс/запрос,13452624553
+range_sum,prefix_sums,O(n) один раз + O(1) на запрос,1000000,7.4,нс/запрос,13452624553
+range_sum,prefix_sums_build,O(n),1000000,580267.0,нс,0
+two_sum,hash_map,O(n),1000000,24151785.0,нс,240188963
+two_sum,sort_two_pointers,O(n log n),1000000,7283621.0,нс,240188963
+window_max_k1000,rescan_window,O(n·k),1000000,177639243.0,нс,996976909121
+window_max_k1000,monotonic_deque,O(n),1000000,8727136.0,нс,996976909121
+next_greater,monotonic_stack,O(n),1000000,10462680.0,нс,-1000000
+max_subarray,kadane,O(n),1000000,870141.0,нс,622442253
+inversions,merge_sort,O(n log n),1000000,82319083.0,нс,249957946459
+convolution,fft,O(n log n),1000000,274949073.0,нс,3940654725
+lis,patience_binary_search,O(n log n),1000000,8632769.0,нс,1989
+update_and_prefix,fenwick,O(log n) на операцию,1000000,99.1,нс/операция,203825001048713
+kth_ancestor,walk_up,O(глубина) на запрос,1000000,568761.4,нс/запрос,43917
+kth_ancestor,binary_lifting,O(log n) на запрос; 78125 КиБ,1000000,285.2,нс/запрос,43917
+kth_ancestor,binary_lifting_build,O(n log n),1000000,61752117.0,нс,0
+connectivity,union_find,≈ O(1) на операцию,1000000,60.8,нс/операция,161609
+fibonacci_mod_p,iterate,O(n),1000,2344.0,нс,517691607
+fibonacci_mod_p,fast_doubling,O(log n),1000,30.0,нс,517691607
+power_mod_p,multiply_n_times,O(n),1000,3536.0,нс,56888193
+power_mod_p,binary_exponentiation,O(log n),1000,71.0,нс,56888193
+fibonacci_mod_p,iterate,O(n),1000000,2374370.0,нс,918091266
+fibonacci_mod_p,fast_doubling,O(log n),1000000,20.0,нс,918091266
+power_mod_p,multiply_n_times,O(n),1000000,4178401.0,нс,64935414
+power_mod_p,binary_exponentiation,O(log n),1000000,111.0,нс,64935414
+fibonacci_mod_p,iterate,O(n),100000000,239893992.0,нс,908460138
+fibonacci_mod_p,fast_doubling,O(log n),100000000,20.0,нс,908460138
+power_mod_p,multiply_n_times,O(n),100000000,421704422.0,нс,280212335
+power_mod_p,binary_exponentiation,O(log n),100000000,140.0,нс,280212335

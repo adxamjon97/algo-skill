@@ -1,0 +1,13 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,go,astar,city,1024,3795730.6,27883.6,0,1.0000,12 B/cell + heap,7
+graphs,go,astar,city,256,598404.9,4823.1,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,city,64,13350.6,186.8,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,maze,1024,35698352.6,148953.2,0,1.0000,12 B/cell + heap,3
+graphs,go,astar,maze,256,928826.1,5227.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,maze,64,297758.5,808.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,open,1024,1653916.1,15269.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,open,256,94184.1,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,open,64,3777.7,93.4,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,terrain,1024,13613539.9,124819.3,0,1.0000,12 B/cell + heap,3
+graphs,go,astar,terrain,256,1169076.7,12830.9,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,terrain,64,44928.6,556.7,0,1.0000,12 B/cell + heap,15

@@ -1,0 +1,5 @@
+cpu=Intel(R) Xeon(R) Processor @ 2.10GHz
+threads=4
+avx2=true
+avx512f=true
+lab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512

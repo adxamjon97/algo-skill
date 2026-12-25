@@ -1,0 +1,19 @@
+task,algo,x,ns,pick
+rsa,decrypt_plain,512,202399.0,
+rsa,decrypt_plain,1024,1342226.0,
+rsa,decrypt_plain,2048,4927815.0,
+rsa,decrypt_plain,3072,27322488.0,
+rsa,decrypt_plain,4096,69487183.0,
+rsa,decrypt_crt,512,80541.0,
+rsa,decrypt_crt,1024,443150.0,
+rsa,decrypt_crt,2048,1353246.0,
+rsa,decrypt_crt,3072,6127754.0,
+rsa,decrypt_crt,4096,15877598.0,
+rsa,S,512,80541.0,decrypt_crt
+rsa,S,1024,443150.0,decrypt_crt
+rsa,S,2048,1353246.0,decrypt_crt
+rsa,S,3072,6127754.0,decrypt_crt
+rsa,S,4096,15877598.0,decrypt_crt
+# rsa rule: decrypt_crt(..) 
+# rsa latex: S(x) = \begin{cases} \text{decrypt\_crt}(x), & \text{всегда} \end{cases}
+# rsa regret: 1.000

@@ -1,0 +1,15 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+strassen_cutoff,rust,strassen_cutoff_64_levels_6,4096,1759890235,78.095,9.825e-6,-,3
+strassen_cutoff,rust,winograd_cutoff_64_levels_6,4096,1260983990,108.993,4.281e-5,-,3
+strassen_cutoff,rust,strassen_cutoff_128_levels_5,4096,1496753511,91.825,6.684e-6,-,3
+strassen_cutoff,rust,winograd_cutoff_128_levels_5,4096,1067077197,128.799,2.803e-5,-,3
+strassen_cutoff,rust,strassen_cutoff_256_levels_4,4096,1352978998,101.582,4.628e-6,-,3
+strassen_cutoff,rust,winograd_cutoff_256_levels_4,4096,965522272,142.347,1.413e-5,-,3
+strassen_cutoff,rust,strassen_cutoff_512_levels_3,4096,1305041292,105.314,3.248e-6,-,3
+strassen_cutoff,rust,winograd_cutoff_512_levels_3,4096,980429201,140.182,7.517e-6,-,3
+strassen_cutoff,rust,strassen_cutoff_1024_levels_2,4096,1324374236,103.777,1.631e-6,-,3
+strassen_cutoff,rust,winograd_cutoff_1024_levels_2,4096,1031774242,133.206,2.848e-6,-,3
+strassen_cutoff,rust,strassen_cutoff_2048_levels_1,4096,1141259390,120.427,8.138e-7,-,3
+strassen_cutoff,rust,winograd_cutoff_2048_levels_1,4096,1038938389,132.288,1.083e-6,-,3
+strassen_cutoff,rust,strassen_cutoff_4096_levels_0,4096,1155846419,118.908,4.083e-7,-,3
+strassen_cutoff,rust,winograd_cutoff_4096_levels_0,4096,1133515046,121.250,4.083e-7,-,3

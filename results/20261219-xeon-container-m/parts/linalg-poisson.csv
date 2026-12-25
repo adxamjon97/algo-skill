@@ -1,0 +1,23 @@
+task,algo,case,n,ns,iters,error,mem,samples
+poisson,jacobi,grid31,961,18002817,3772,9.918e-9,2n,7
+poisson,gauss_seidel,grid31,961,22213991,1888,9.819e-9,n,7
+poisson,sor_opt,grid31,961,1408512,120,9.531e-9,n,7
+poisson,cg,grid31,961,327514,95,8.955e-9,4n,7
+poisson,multigrid,grid31,961,123910,7,1.402e-9,≈ 2.7n,7
+poisson,jacobi,grid63,3969,308628862,15092,9.977e-9,2n,1
+poisson,gauss_seidel,grid63,3969,452412291,7548,9.950e-9,n,1
+poisson,sor_opt,grid63,3969,13465511,244,9.148e-9,n,7
+poisson,cg,grid63,3969,2846615,190,8.704e-9,4n,7
+poisson,multigrid,grid63,3969,557241,7,1.575e-9,≈ 2.7n,7
+poisson,jacobi,grid127,16129,5157449715,60352,9.993e-9,2n,1
+poisson,gauss_seidel,grid127,16129,7358415793,30176,9.998e-9,n,1
+poisson,sor_opt,grid127,16129,118229625,496,9.648e-9,n,1
+poisson,cg,grid127,16129,23293297,378,8.675e-9,4n,7
+poisson,multigrid,grid127,16129,2417611,7,1.630e-9,≈ 2.7n,7
+poisson,sor_opt,grid255,65025,1005129686,1008,9.723e-9,n,1
+poisson,cg,grid255,65025,230939154,733,9.971e-9,4n,1
+poisson,multigrid,grid255,65025,11260879,7,1.651e-9,≈ 2.7n,7
+poisson,sor_opt,grid511,261121,8547816157,2040,9.833e-9,n,1
+poisson,cg,grid511,261121,2447149996,1448,9.695e-9,4n,1
+poisson,multigrid,grid511,261121,56410698,7,1.655e-9,≈ 2.7n,6
+poisson,multigrid,grid1023,1046529,277206817,7,1.657e-9,≈ 2.7n,1

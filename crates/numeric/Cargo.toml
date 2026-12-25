@@ -1,0 +1,9 @@
+[package]
+name = "numeric"
+description = "algo-skill stage 5: approximation (fast exp/tanh), interpolation (Runge, Chebyshev, splines, tables), extrapolation (Richardson, Romberg, Aitken, Wynn), optimization (golden, Brent, Newton, Adam, Nelder-Mead, ES), multi-dimensional integration (grid, MC, QMC, importance), high-dimensional geometry (JL, k-d tree)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }

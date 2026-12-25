@@ -1,0 +1,12 @@
+[package]
+name = "sorting"
+description = "algo-skill stage 1: sorting algorithms in Rust, C, C++ and x86-64 asm, plus a measured hybrid"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+
+[build-dependencies]
+cc = "1"

@@ -1,0 +1,28 @@
+task,algo,x,ns,pick
+gcd,euclid,8,7.8,
+gcd,euclid,16,16.9,
+gcd,euclid,24,28.3,
+gcd,euclid,32,50.7,
+gcd,euclid,40,60.4,
+gcd,euclid,48,78.3,
+gcd,euclid,56,96.4,
+gcd,euclid,64,110.1,
+gcd,binary_stein,8,6.4,
+gcd,binary_stein,16,11.4,
+gcd,binary_stein,24,21.8,
+gcd,binary_stein,32,30.2,
+gcd,binary_stein,40,36.0,
+gcd,binary_stein,48,44.7,
+gcd,binary_stein,56,49.8,
+gcd,binary_stein,64,56.6,
+gcd,S,8,6.4,binary_stein
+gcd,S,16,11.4,binary_stein
+gcd,S,24,21.8,binary_stein
+gcd,S,32,30.2,binary_stein
+gcd,S,40,36.0,binary_stein
+gcd,S,48,44.7,binary_stein
+gcd,S,56,49.8,binary_stein
+gcd,S,64,56.6,binary_stein
+# gcd rule: binary_stein(..) 
+# gcd latex: S(x) = \begin{cases} \text{binary\_stein}(x), & \text{всегда} \end{cases}
+# gcd regret: 1.000

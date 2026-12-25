@@ -1,0 +1,32 @@
+task,algo,x,ns,pick
+modpow,montgomery_window,64,3666.2,
+modpow,montgomery_window,128,8015.0,
+modpow,montgomery_window,256,27211.0,
+modpow,montgomery_window,512,173726.0,
+modpow,montgomery_window,1024,1542641.0,
+modpow,montgomery_window,2048,9078044.0,
+modpow,montgomery_window,4096,58716927.0,
+modpow,plain_division,64,7571.8,
+modpow,plain_division,128,35211.0,
+modpow,plain_division,256,101140.0,
+modpow,plain_division,512,481582.0,
+modpow,plain_division,1024,2367908.0,
+modpow,plain_division,2048,15281029.0,
+modpow,plain_division,4096,103859294.0,
+modpow,num_bigint,64,3547.9,
+modpow,num_bigint,128,10047.5,
+modpow,num_bigint,256,33693.0,
+modpow,num_bigint,512,161763.0,
+modpow,num_bigint,1024,1073643.0,
+modpow,num_bigint,2048,6953542.0,
+modpow,num_bigint,4096,50391915.0,
+modpow,S,64,3666.2,montgomery_window
+modpow,S,128,8015.0,montgomery_window
+modpow,S,256,27211.0,montgomery_window
+modpow,S,512,161763.0,num_bigint
+modpow,S,1024,1073643.0,num_bigint
+modpow,S,2048,6953542.0,num_bigint
+modpow,S,4096,50391915.0,num_bigint
+# modpow rule: if x < 430 {     montgomery_window(..) } else {     num_bigint(..) } 
+# modpow latex: S(x) = \begin{cases} \text{montgomery\_window}(x), & x < 430 \\ \text{num\_bigint}(x), & x \ge 430 \end{cases}
+# modpow regret: 1.033

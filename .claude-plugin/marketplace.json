@@ -1,0 +1,13 @@
+{
+  "name": "algo-skill",
+  "owner": {
+    "name": "algo-skill contributors"
+  },
+  "plugins": [
+    {
+      "name": "algo-skill",
+      "source": "./",
+      "description": "Algorithms by Big O and by measurement: rules for choosing, optimizing and reviewing code, with a measured knowledge base and a benchmark lab (Rust, C, C++, Go, asm)."
+    }
+  ]
+}

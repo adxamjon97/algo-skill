@@ -1,0 +1,10 @@
+[package]
+name = "classic"
+description = "Stage 13: classic algorithms from e-maxx / cp-algorithms that algo-skill lacked — string search (KMP, Z, Rabin–Karp), segment tree, MST, topological order, SCC and 2-SAT, DPLL, branch-and-bound knapsack"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+complexity = { path = "../complexity" }

@@ -1,0 +1,112 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+matmul,rust,ikj,1024,60619343,35.426,5.762e-7,O(1),7
+matmul,c,ikj,1024,57144651,37.580,5.786e-7,O(1),7
+matmul,rust,transposed,1024,94645566,22.690,2.102e-7,n²,5
+matmul,rust,blocked64,1024,111677888,19.229,5.762e-7,O(1),4
+matmul,c,blocked64,1024,81981671,26.195,5.786e-7,O(1),5
+matmul,rust,recursive,1024,168826196,12.720,5.762e-7,O(log n) стек,3
+matmul,rust,packed_6x16,1024,17526809,122.526,2.903e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,1024,15333017,140.056,2.903e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,1024,25698490,83.565,5.838e-7,≈ 5n²/4 на уровень,16
+matmul,rust,matrixmultiply,1024,17863580,120.216,2.903e-7,буферы упаковки,21
+verify,rust,freivalds_1,1024,437310,0,2.426e-7,3n f64,21
+verify,rust,freivalds_10,1024,4312873,0,3.310e-7,3n f64,21
+matmul,rust,naive_ijk,128,1819811,2.305,2.056e-7,O(1),21
+matmul,c,naive_ijk,128,1534777,2.733,2.056e-7,O(1),21
+matmul,rust,ikj,128,120967,34.673,2.045e-7,O(1),21
+matmul,c,ikj,128,113222,37.045,2.056e-7,O(1),21
+matmul,rust,transposed,128,164739,25.460,9.308e-8,n²,21
+matmul,rust,blocked64,128,182222,23.018,2.045e-7,O(1),21
+matmul,c,blocked64,128,134241,31.245,2.056e-7,O(1),21
+matmul,rust,recursive,128,255739,16.401,2.045e-7,O(log n) стек,21
+matmul,rust,packed_6x16,128,58329,71.908,2.045e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,128,58220,72.042,2.045e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,128,58079,72.217,2.045e-7,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,128,53841,77.902,2.045e-7,буферы упаковки,21
+verify,rust,freivalds_1,128,6402,0,2.194e-7,3n f64,21
+verify,rust,freivalds_10,128,62707,0,3.039e-7,3n f64,21
+matmul,rust,naive_ijk,16,2355,3.479,8.049e-8,O(1),21
+matmul,c,naive_ijk,16,1683,4.867,8.049e-8,O(1),21
+matmul,rust,ikj,16,762,10.751,7.044e-8,O(1),21
+matmul,c,ikj,16,441,18.576,8.049e-8,O(1),21
+matmul,rust,transposed,16,661,12.393,6.853e-8,n²,21
+matmul,rust,blocked64,16,1072,7.642,7.044e-8,O(1),21
+matmul,c,blocked64,16,500,16.384,8.049e-8,O(1),21
+matmul,rust,recursive,16,872,9.394,7.044e-8,O(log n) стек,21
+matmul,rust,packed_6x16,16,411,19.932,7.044e-8,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,16,420,19.505,7.044e-8,3.1 MiB × потоки,21
+matmul,rust,strassen,16,420,19.505,7.044e-8,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,16,241,33.992,7.044e-8,буферы упаковки,21
+verify,rust,freivalds_1,16,250,0,6.506e-8,3n f64,21
+verify,rust,freivalds_10,16,1523,0,1.005e-7,3n f64,21
+matmul,rust,blocked64,2048,884974128,19.413,8.106e-7,O(1),3
+matmul,c,blocked64,2048,692161326,24.821,8.144e-7,O(1),3
+matmul,rust,recursive,2048,1245990288,13.788,8.106e-7,O(log n) стек,3
+matmul,rust,packed_6x16,2048,140017823,122.698,2.905e-7,KC·(MC+NC) ≈ 3.1 MiB,3
+matmul,rust,packed_threads,2048,72762392,236.109,2.905e-7,3.1 MiB × потоки,6
+matmul,rust,strassen,2048,208841332,82.263,1.171e-6,≈ 5n²/4 на уровень,3
+matmul,rust,matrixmultiply,2048,143371328,119.828,2.905e-7,буферы упаковки,3
+verify,rust,freivalds_1,2048,1969681,0,3.150e-7,3n f64,21
+verify,rust,freivalds_10,2048,21370393,0,3.629e-7,3n f64,19
+matmul,rust,naive_ijk,256,12748804,2.632,2.920e-7,O(1),21
+matmul,c,naive_ijk,256,10992853,3.052,2.920e-7,O(1),21
+matmul,rust,ikj,256,855594,39.218,2.890e-7,O(1),21
+matmul,c,ikj,256,623548,53.812,2.920e-7,O(1),21
+matmul,rust,transposed,256,926506,36.216,1.183e-7,n²,21
+matmul,rust,blocked64,256,1266023,26.504,2.890e-7,O(1),21
+matmul,c,blocked64,256,924392,36.299,2.920e-7,O(1),21
+matmul,rust,recursive,256,1667876,20.118,2.890e-7,O(log n) стек,21
+matmul,rust,packed_6x16,256,255108,131.530,2.890e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,256,333315,100.669,2.890e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,256,257253,130.434,2.890e-7,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,256,264074,127.065,2.890e-7,буферы упаковки,21
+verify,rust,freivalds_1,256,19366,0,2.300e-7,3n f64,21
+verify,rust,freivalds_10,256,193844,0,3.948e-7,3n f64,21
+matmul,rust,naive_ijk,32,20859,3.142,1.124e-7,O(1),21
+matmul,c,naive_ijk,32,15169,4.320,1.124e-7,O(1),21
+matmul,rust,ikj,32,4067,16.114,1.057e-7,O(1),21
+matmul,c,ikj,32,2675,24.499,1.124e-7,O(1),21
+matmul,rust,transposed,32,3978,16.475,6.801e-8,n²,21
+matmul,rust,blocked64,32,4118,15.915,1.057e-7,O(1),21
+matmul,c,blocked64,32,2805,23.364,1.124e-7,O(1),21
+matmul,rust,recursive,32,4128,15.876,1.057e-7,O(log n) стек,21
+matmul,rust,packed_6x16,32,1803,36.348,1.057e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,32,1813,36.148,1.057e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,32,1934,33.886,1.057e-7,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,32,1112,58.935,1.057e-7,буферы упаковки,21
+verify,rust,freivalds_1,32,511,0,1.000e-7,3n f64,21
+verify,rust,freivalds_10,32,4087,0,1.521e-7,3n f64,21
+matmul,rust,packed_6x16,4096,1147795410,119.742,2.980e-7,KC·(MC+NC) ≈ 3.1 MiB,3
+matmul,rust,packed_threads,4096,599996560,229.066,2.980e-7,3.1 MiB × потоки,3
+matmul,rust,strassen,4096,1300955784,105.645,2.331e-6,≈ 5n²/4 на уровень,3
+matmul,rust,matrixmultiply,4096,1186595730,115.826,2.980e-7,буферы упаковки,3
+verify,rust,freivalds_1,4096,23578722,0,2.826e-7,3n f64,17
+verify,rust,freivalds_10,4096,220058916,0,3.333e-7,3n f64,3
+matmul,rust,naive_ijk,512,201351726,1.333,4.021e-7,O(1),3
+matmul,c,naive_ijk,512,277957852,0.966,4.021e-7,O(1),3
+matmul,rust,ikj,512,6363487,42.184,4.006e-7,O(1),21
+matmul,c,ikj,512,5710072,47.011,4.021e-7,O(1),21
+matmul,rust,transposed,512,9189573,29.211,1.535e-7,n²,21
+matmul,rust,blocked64,512,10773893,24.915,4.006e-7,O(1),21
+matmul,c,blocked64,512,8052071,33.337,4.021e-7,O(1),21
+matmul,rust,recursive,512,14849762,18.077,4.006e-7,O(log n) стек,21
+matmul,rust,packed_6x16,512,1954924,137.312,2.865e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,512,1311949,204.608,2.865e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,512,1949143,137.720,2.865e-7,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,512,2087642,128.583,2.865e-7,буферы упаковки,21
+verify,rust,freivalds_1,512,83747,0,2.806e-7,3n f64,21
+verify,rust,freivalds_10,512,842629,0,3.812e-7,3n f64,21
+matmul,rust,naive_ijk,64,179336,2.923,1.505e-7,O(1),21
+matmul,c,naive_ijk,64,149871,3.498,1.505e-7,O(1),21
+matmul,rust,ikj,64,19256,27.227,1.384e-7,O(1),21
+matmul,c,ikj,64,15078,34.772,1.505e-7,O(1),21
+matmul,rust,transposed,64,19216,27.284,7.885e-8,n²,21
+matmul,rust,blocked64,64,22131,23.690,1.384e-7,O(1),21
+matmul,c,blocked64,64,15539,33.740,1.505e-7,O(1),21
+matmul,rust,recursive,64,30888,16.974,1.384e-7,O(log n) стек,21
+matmul,rust,packed_6x16,64,9127,57.444,1.384e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,64,9208,56.938,1.384e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,64,9248,56.692,1.384e-7,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,64,7444,70.431,1.384e-7,буферы упаковки,21
+verify,rust,freivalds_1,64,1583,0,1.142e-7,3n f64,21
+verify,rust,freivalds_10,64,14768,0,2.662e-7,3n f64,21

@@ -1,0 +1,66 @@
+task,algo,case,n,ns,size,error
+bdd,comparator_interleaved,16in,8,406422,25,0
+bdd,comparator_separated,16in,8,245761,512,0
+bdd,adder_top_bit_interleaved,16in,8,9618,45,0
+bdd,adder_top_bit_separated,16in,8,111178,513,0
+bdd,comparator_interleaved,24in,12,13395,37,0
+bdd,comparator_separated,24in,12,4154687,8192,0
+bdd,adder_top_bit_interleaved,24in,12,17343,69,0
+bdd,adder_top_bit_separated,24in,12,2256890,8193,0
+bdd,comparator_interleaved,32in,16,22973,49,0
+bdd,comparator_separated,32in,16,124969068,131072,0
+bdd,adder_top_bit_interleaved,32in,16,21189,93,0
+bdd,adder_top_bit_separated,32in,16,86049054,131073,0
+bdd,comparator_interleaved,64in,32,42740,97,0
+bdd,adder_top_bit_interleaved,64in,32,31699,189,0
+bdd,comparator_interleaved,128in,64,51356,193,0
+bdd,adder_top_bit_interleaved,128in,64,65493,381,0
+bdd,multiplier_mid_bit,8in,4,18675,71,0
+bdd,multiplier_mid_bit,12in,6,198763,571,0
+bdd,multiplier_mid_bit,16in,8,2822069,5271,0
+bdd,multiplier_mid_bit,20in,10,58082759,48679,0
+bdd,multiplier_mid_bit,22in,11,231774955,146959,0
+bdd_eval,bdd_walk,comparator,20,4.0,31 nodes,0
+bdd_eval,truth_table,comparator,20,0.6,131072 B,0
+bdd_eval,bdd_walk,comparator,64,4.1,97 nodes,0
+bdd_eval,truth_table,comparator,64,0,2^64 bits (impossible),0
+fibonacci,loop,mod_p,1000,2695,O(n),517691607
+fibonacci,matrix_2x2,mod_p,1000,285.6,O(log n),517691607
+fibonacci,fast_doubling,mod_p,1000,133.9,O(log n),517691607
+fibonacci,loop,mod_p,1000000,2756717,O(n),918091266
+fibonacci,matrix_2x2,mod_p,1000000,480.9,O(log n),918091266
+fibonacci,fast_doubling,mod_p,1000000,244.8,O(log n),918091266
+fibonacci,matrix_2x2,mod_p,1000000000,773.1,O(log n),21
+fibonacci,fast_doubling,mod_p,1000000000,383.5,O(log n),21
+fibonacci,matrix_2x2,mod_p,1000000000000000000,1568.0,O(log n),209783453
+fibonacci,fast_doubling,mod_p,1000000000000000000,799.7,O(log n),209783453
+fibonacci,binet_f64,exact_up_to,70,18.5,O(1),0
+pow_mod,binary,p_1e9+7,64,397.9,94.0 mults,0
+pow_mod,window_4,p_1e9+7,64,415.1,79.9 mults,0
+pow_mod,montgomery,p_1e9+7,64,262.8,94.0 mults,0
+pow_mod,binary,mersenne61,64,509.7,94.0 mults,0
+pow_mod,window_4,mersenne61,64,499.7,79.9 mults,0
+pow_mod,montgomery,mersenne61,64,244.6,94.0 mults,0
+pow_mod,mersenne_shift,mersenne61,64,180.7,94.0 mults,0
+recurrence,matrix_power,k2,1000000000000000000,4677,O(k³ log n),219340459
+recurrence,kitamasa,k2,1000000000000000000,4310,O(k² log n),219340459
+recurrence,loop_n1e6,k2,1000000,12458751,O(n·k),777157217
+recurrence,matrix_power,k8,1000000000000000000,201060,O(k³ log n),201859967
+recurrence,kitamasa,k8,1000000000000000000,53293,O(k² log n),201859967
+recurrence,loop_n1e6,k8,1000000,35200854,O(n·k),99292287
+recurrence,matrix_power,k32,1000000000000000000,11279440,O(k³ log n),757894448
+recurrence,kitamasa,k32,1000000000000000000,773473,O(k² log n),757894448
+recurrence,loop_n1e6,k32,1000000,119443332,O(n·k),91935135
+recurrence,matrix_power,k128,1000000000000000000,665796653,O(k³ log n),965543773
+recurrence,kitamasa,k128,1000000000000000000,11790758,O(k² log n),965543773
+recurrence,loop_n1e6,k128,1000000,407999677,O(n·k),942615403
+recurrence_ntt,bostan_mori_ntt,k16,1000000000000000000,155102,O(k log k log n),755549750
+recurrence_ntt,kitamasa,k16,1000000000000000000,177056,O(k² log n),755549750
+recurrence_ntt,bostan_mori_ntt,k64,1000000000000000000,706969,O(k log k log n),505498512
+recurrence_ntt,kitamasa,k64,1000000000000000000,2757889,O(k² log n),505498512
+recurrence_ntt,bostan_mori_ntt,k256,1000000000000000000,3211649,O(k log k log n),841910256
+recurrence_ntt,kitamasa,k256,1000000000000000000,44773796,O(k² log n),841910256
+recurrence_ntt,bostan_mori_ntt,k1024,1000000000000000000,14011631,O(k log k log n),584894535
+recurrence_ntt,kitamasa,k1024,1000000000000000000,686538768,O(k² log n),584894535
+recurrence_ntt,bostan_mori_ntt,k4096,1000000000000000000,76874990,O(k log k log n),517682502
+recurrence_ntt,bostan_mori_ntt,k16384,1000000000000000000,350523225,O(k log k log n),337122947

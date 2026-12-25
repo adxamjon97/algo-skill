@@ -1,0 +1,15 @@
+task,algo,case,n,ns,iters,error,mem,samples
+inverse,newton_schulz,kappa14,100,3487727,16,1.376e-14,3n²,7
+inverse,gauss_jordan,kappa14,100,250469,1,1.336e-14,2n²,7
+inverse,newton_schulz,kappa1300,100,4786281,29,3.806e-13,3n²,7
+inverse,gauss_jordan,kappa1300,100,238537,1,4.004e-13,2n²,7
+inverse,newton_schulz,kappa14,300,88890038,17,4.201e-14,3n²,4
+inverse,gauss_jordan,kappa14,300,5892914,1,3.761e-14,2n²,7
+inverse,newton_schulz,kappa1300,300,157463820,30,1.008e-12,3n²,1
+inverse,gauss_jordan,kappa1300,300,7729808,1,1.048e-12,2n²,7
+inverse,newton_schulz,kappa14,600,782952868,18,8.440e-14,3n²,1
+inverse,gauss_jordan,kappa14,600,56249674,1,7.579e-14,2n²,6
+inverse,newton_schulz,kappa1300,600,1378887334,31,1.991e-12,3n²,1
+inverse,gauss_jordan,kappa1300,600,49204169,1,2.060e-12,2n²,7
+orthogonalize,cubic,1024x256,262144,179648680,14,1.161e-15,m·n + 2n²,1
+orthogonalize,muon_quintic5,1024x256,262144,77529116,5,2.801e-1,m·n + 2n²,4

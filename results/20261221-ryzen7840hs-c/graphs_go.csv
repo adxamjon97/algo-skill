@@ -1,0 +1,37 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,go,astar,city,1024,3277622.9,27883.6,0,1.0000,12 B/cell + heap,8
+graphs,go,astar,city,256,460561.3,4823.1,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,city,64,11723.9,186.8,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,city,1024,2429940.5,27883.6,0,1.0000,12 B/cell + heap,11
+graphs,go,astar_bu,city,256,327046.1,4823.1,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,city,64,7399.5,186.8,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_padded,city,1024,2259443.1,27883.6,0,1.0000,8 B/cell + bordered map copy + heap,12
+graphs,go,astar_padded,city,256,302862.0,4823.1,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,city,64,6356.3,186.8,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar,maze,1024,10244737.6,148953.2,0,1.0000,12 B/cell + heap,3
+graphs,go,astar,maze,256,281992.9,5227.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,maze,64,35728.8,808.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,maze,1024,8600080.9,148953.2,0,1.0000,12 B/cell + heap,3
+graphs,go,astar_bu,maze,256,241438.1,5227.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,maze,64,32234.2,808.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_padded,maze,1024,6892869.0,148953.2,0,1.0000,8 B/cell + bordered map copy + heap,4
+graphs,go,astar_padded,maze,256,199961.0,5227.2,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,maze,64,26587.3,808.5,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar,open,1024,1498033.9,15269.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,open,256,85678.1,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,open,64,3093.3,93.4,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,open,1024,1198721.1,15269.2,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,open,256,68643.0,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,open,64,3377.6,93.4,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_padded,open,1024,1110535.8,15269.2,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,open,256,65621.8,1017.5,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,open,64,3141.5,93.4,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar,terrain,1024,12336850.0,124819.3,0,1.0000,12 B/cell + heap,3
+graphs,go,astar,terrain,256,1084456.9,12830.9,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,terrain,64,40777.7,556.7,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,terrain,1024,9421347.6,124819.3,0,1.0000,12 B/cell + heap,3
+graphs,go,astar_bu,terrain,256,836966.8,12830.9,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,terrain,64,31938.6,556.7,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_padded,terrain,1024,7925405.4,124819.3,0,1.0000,8 B/cell + bordered map copy + heap,4
+graphs,go,astar_padded,terrain,256,738399.5,12830.9,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,terrain,64,28812.8,556.7,0,1.0000,8 B/cell + bordered map copy + heap,15

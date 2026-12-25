@@ -1,0 +1,62 @@
+{
+ "run": "20261219-ryzen7840hs-n",
+ "info": "cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics\nthreads=2\navx2=true\navx512f=true\nlab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512\n",
+ "complexity": {
+  "range_sum": {
+   "n": 1000000,
+   "speedup": 2826.445945945946
+  },
+  "range_min": {
+   "n": 100000,
+   "speedup": 2425.4255319148933
+  },
+  "two_sum": {
+   "n": 10000,
+   "speedup": 39.4779458430294
+  },
+  "window_max_k1000": {
+   "n": 1000000,
+   "speedup": 20.354815485859277
+  },
+  "next_greater": {
+   "n": 10000,
+   "speedup": 951.0854430379746
+  },
+  "max_subarray": {
+   "n": 10000,
+   "speedup": 4859.018169582772
+  },
+  "inversions": {
+   "n": 10000,
+   "speedup": 5.437479934055674
+  },
+  "convolution": {
+   "n": 10000,
+   "speedup": 11.92267976830463
+  },
+  "lis": {
+   "n": 10000,
+   "speedup": 436.0689330260936
+  },
+  "update_and_prefix": {
+   "n": 10000,
+   "speedup": 16.401162790697676
+  },
+  "kth_ancestor": {
+   "n": 1000000,
+   "speedup": 1994.2545582047687
+  },
+  "connectivity": {
+   "n": 10000,
+   "speedup": 2266.478260869565
+  },
+  "fibonacci_mod_p": {
+   "n": 100000000,
+   "speedup": 11994699.6
+  },
+  "power_mod_p": {
+   "n": 100000000,
+   "speedup": 3012174.442857143
+  }
+ }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><title>algo-skill: 20261219-ryzen7840hs-graphs</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:24px auto;padding:0 16px;color:#111}
+h2{margin-top:40px;border-bottom:2px solid #e5e7eb}h3{margin-bottom:4px}small{color:#6b7280;font-weight:400}
+table{border-collapse:collapse;margin:8px 0 24px;font-size:13px}td,th{border:1px solid #e5e7eb;padding:3px 8px;text-align:left}
+th{background:#f9fafb}.ok{background:#dcfce7}.warn{background:#fef9c3}.bad{background:#fee2e2}
+.chart{width:100%;height:auto;background:#fff}.grid{stroke:#eef0f3}.ax{font-size:11px;fill:#6b7280}.ct{font-size:13px;font-weight:600}
+.lg{font-size:11px;fill:#111}pre{background:#f3f4f6;padding:8px;font-size:12px}code{font-size:12px}</style></head><body><h1>algo-skill — natijalar</h1><p>Run: <code>20261219-ryzen7840hs-graphs</code></p><pre>cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics
+threads=2
+avx2=true
+avx512f=true
+lab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512
+</pre><h2>4. Graflar: yo'l topish</h2><p>8 yo'nalishli to'r, burchak kesish taqiqlangan. To'g'ri qadam 10·narx, diagonal 14·narx. Narx/optimal: 1.000 = eng qisqa yo'l topildi.</p><h3>ochiq maydon (10% to&#x27;siq) <small>(open)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: open">
+<text x="64" y="18" class="ct">graphs: open</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">1</text>
+<line x1="64" x2="630" y1="337.6" y2="337.6" class="grid"/><text x="58" y="341.6" class="ax" text-anchor="end">3.16</text>
+<line x1="64" x2="630" y1="299.1" y2="299.1" class="grid"/><text x="58" y="303.1" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="260.7" y2="260.7" class="grid"/><text x="58" y="264.7" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="222.2" y2="222.2" class="grid"/><text x="58" y="226.2" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="183.8" y2="183.8" class="grid"/><text x="58" y="187.8" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="145.3" y2="145.3" class="grid"/><text x="58" y="149.3" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="106.9" y2="106.9" class="grid"/><text x="58" y="110.9" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="68.4" y2="68.4" class="grid"/><text x="58" y="72.4" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">xarita tomoni (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">µs/so&#x27;rov (log)</text>
+<path d="M64.0,339.3 L347.0,228.2 L630.0,131.0" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,331.6 L347.0,224.2 L630.0,128.5" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">go/astar</text>
+<path d="M64.0,334.7 L347.0,235.6 L630.0,139.9" fill="none" stroke="#16a34a" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="3"/><text x="667" y="72" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,250.8 L347.0,155.0 L630.0,54.6" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">rust/bfs</text>
+<path d="M64.0,249.4 L347.0,155.4 L630.0,47.4" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,235.0 L347.0,139.3 L630.0,34.0" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">rust/dijkstra</text>
+<path d="M64.0,332.4 L347.0,232.8 L630.0,131.0" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>rust/jps</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">rust/jps</text>
+<path d="M64.0,368.2 L347.0,318.1 L630.0,261.5" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>1024×1024 xarita, 16 so'rov:</p><table><tr><th>algoritm</th><th>µs/so'rov</th><th>A* ga nisbatan</th><th>ochilgan tugun</th><th>navbat cho'qqisi</th><th>narx / optimal</th><th>xotira</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>30.8</td><td>×0.03</td><td>459</td><td>2047</td><td class="warn">1.070</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>1177.2</td><td>×1.00</td><td>15269</td><td>15170</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/jps</code></td><td>1537.2</td><td>×1.31</td><td>8470</td><td>5126</td><td class="ok">1.000</td><td>16 B/cell + small heap</td></tr><tr><td><code>c/astar</code></td><td>1537.8</td><td>×1.31</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>1653.9</td><td>×1.40</td><td>15269</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bfs</code></td><td>15135.6</td><td>×12.86</td><td>415758</td><td>2726</td><td class="warn">1.040</td><td>16 B/cell + queue</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>18787.3</td><td>×15.96</td><td>255589</td><td>3525</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/dijkstra</code></td><td>28052.3</td><td>×23.83</td><td>416740</td><td>2625</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table>
+<h3>shahar (binolar, 35% to&#x27;siq) <small>(city)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: city">
+<text x="64" y="18" class="ct">graphs: city</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">1</text>
+<line x1="64" x2="630" y1="337.6" y2="337.6" class="grid"/><text x="58" y="341.6" class="ax" text-anchor="end">3.16</text>
+<line x1="64" x2="630" y1="299.1" y2="299.1" class="grid"/><text x="58" y="303.1" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="260.7" y2="260.7" class="grid"/><text x="58" y="264.7" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="222.2" y2="222.2" class="grid"/><text x="58" y="226.2" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="183.8" y2="183.8" class="grid"/><text x="58" y="187.8" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="145.3" y2="145.3" class="grid"/><text x="58" y="149.3" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="106.9" y2="106.9" class="grid"/><text x="58" y="110.9" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="68.4" y2="68.4" class="grid"/><text x="58" y="72.4" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">xarita tomoni (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">µs/so&#x27;rov (log)</text>
+<path d="M64.0,295.3 L347.0,169.2 L630.0,99.2" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,289.5 L347.0,162.5 L630.0,100.8" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">go/astar</text>
+<path d="M64.0,306.7 L347.0,180.8 L630.0,113.6" fill="none" stroke="#16a34a" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="3"/><text x="667" y="72" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,258.9 L347.0,167.2 L630.0,78.6" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">rust/bfs</text>
+<path d="M64.0,254.8 L347.0,154.4 L630.0,36.0" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,241.8 L347.0,147.5 L630.0,33.0" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">rust/dijkstra</text>
+<path d="M64.0,330.4 L347.0,229.5 L630.0,128.8" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>rust/jps</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">rust/jps</text>
+<path d="M64.0,340.9 L347.0,220.7 L630.0,155.8" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>1024×1024 xarita, 16 so'rov:</p><table><tr><th>algoritm</th><th>µs/so'rov</th><th>A* ga nisbatan</th><th>ochilgan tugun</th><th>navbat cho'qqisi</th><th>narx / optimal</th><th>xotira</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>730.2</td><td>×0.28</td><td>5455</td><td>3544</td><td class="warn">1.186</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/jps</code></td><td>1642.7</td><td>×0.63</td><td>26</td><td>58</td><td class="ok">1.000</td><td>16 B/cell + small heap</td></tr><tr><td><code>rust/astar</code></td><td>2588.5</td><td>×1.00</td><td>27884</td><td>50389</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>3795.7</td><td>×1.47</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar</code></td><td>3985.3</td><td>×1.54</td><td>27884</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bfs</code></td><td>7371.9</td><td>×2.85</td><td>250783</td><td>1939</td><td class="warn">1.113</td><td>16 B/cell + queue</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>26452.0</td><td>×10.22</td><td>159166</td><td>2144</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/dijkstra</code></td><td>28911.9</td><td>×11.17</td><td>244038</td><td>2024</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table>
+<h3>labirint <small>(maze)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: maze">
+<text x="64" y="18" class="ct">graphs: maze</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="332.8" y2="332.8" class="grid"/><text x="58" y="336.8" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="289.5" y2="289.5" class="grid"/><text x="58" y="293.5" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="246.2" y2="246.2" class="grid"/><text x="58" y="250.2" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="203.0" y2="203.0" class="grid"/><text x="58" y="207.0" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="159.8" y2="159.8" class="grid"/><text x="58" y="163.8" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="116.5" y2="116.5" class="grid"/><text x="58" y="120.5" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="73.2" y2="73.2" class="grid"/><text x="58" y="77.2" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">1e+05</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">xarita tomoni (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">µs/so&#x27;rov (log)</text>
+<path d="M64.0,317.6 L347.0,233.9 L630.0,77.3" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,248.5 L347.0,205.8 L630.0,68.7" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">go/astar</text>
+<path d="M64.0,323.9 L347.0,254.3 L630.0,116.0" fill="none" stroke="#16a34a" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="3"/><text x="667" y="72" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,331.4 L347.0,230.3 L630.0,104.3" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">rust/bfs</text>
+<path d="M64.0,331.2 L347.0,235.1 L630.0,110.3" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,319.7 L347.0,227.9 L630.0,70.9" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">rust/dijkstra</text>
+<path d="M64.0,367.2 L347.0,268.6 L630.0,111.9" fill="none" stroke="#db2777" stroke-width="1.1" opacity="0.45"><title>rust/jps</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="1.5"/><text x="667" y="132" class="lg">rust/jps</text>
+<path d="M64.0,336.2 L347.0,283.9 L630.0,149.1" fill="none" stroke="#65a30d" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="143" y2="143" stroke="#65a30d" stroke-width="3"/><text x="667" y="147" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>1024×1024 xarita, 16 so'rov:</p><table><tr><th>algoritm</th><th>µs/so'rov</th><th>A* ga nisbatan</th><th>ochilgan tugun</th><th>navbat cho'qqisi</th><th>narx / optimal</th><th>xotira</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>4193.8</td><td>×0.41</td><td>63789</td><td>585</td><td class="warn">1.042</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>10130.2</td><td>×1.00</td><td>148953</td><td>532</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/jps</code></td><td>11295.5</td><td>×1.12</td><td>47790</td><td>464</td><td class="ok">1.000</td><td>16 B/cell + small heap</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>11798.8</td><td>×1.16</td><td>138219</td><td>653</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/bfs</code></td><td>13828.2</td><td>×1.37</td><td>262378</td><td>551</td><td class="warn">1.001</td><td>16 B/cell + queue</td></tr><tr><td><code>c/astar</code></td><td>28357.0</td><td>×2.80</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/dijkstra</code></td><td>33691.8</td><td>×3.33</td><td>262296</td><td>536</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>35698.4</td><td>×3.52</td><td>148953</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr></table>
+<h3>Perlin relyef (narx 1..9, suv = to&#x27;siq) <small>(terrain)</small></h3>
+<svg viewBox="0 0 860 420" class="chart" role="img" aria-label="graphs: terrain">
+<text x="64" y="18" class="ct">graphs: terrain</text>
+<line x1="64" x2="630" y1="376.0" y2="376.0" class="grid"/><text x="58" y="380.0" class="ax" text-anchor="end">10</text>
+<line x1="64" x2="630" y1="332.8" y2="332.8" class="grid"/><text x="58" y="336.8" class="ax" text-anchor="end">31.6</text>
+<line x1="64" x2="630" y1="289.5" y2="289.5" class="grid"/><text x="58" y="293.5" class="ax" text-anchor="end">100</text>
+<line x1="64" x2="630" y1="246.2" y2="246.2" class="grid"/><text x="58" y="250.2" class="ax" text-anchor="end">316</text>
+<line x1="64" x2="630" y1="203.0" y2="203.0" class="grid"/><text x="58" y="207.0" class="ax" text-anchor="end">1e+03</text>
+<line x1="64" x2="630" y1="159.8" y2="159.8" class="grid"/><text x="58" y="163.8" class="ax" text-anchor="end">3.16e+03</text>
+<line x1="64" x2="630" y1="116.5" y2="116.5" class="grid"/><text x="58" y="120.5" class="ax" text-anchor="end">1e+04</text>
+<line x1="64" x2="630" y1="73.2" y2="73.2" class="grid"/><text x="58" y="77.2" class="ax" text-anchor="end">3.16e+04</text>
+<line x1="64" x2="630" y1="30.0" y2="30.0" class="grid"/><text x="58" y="34.0" class="ax" text-anchor="end">1e+05</text>
+<line x1="64.0" x2="64.0" y1="30" y2="376" class="grid"/><text x="64.0" y="392" class="ax" text-anchor="middle">64</text>
+<line x1="347.0" x2="347.0" y1="30" y2="376" class="grid"/><text x="347.0" y="392" class="ax" text-anchor="middle">256</text>
+<line x1="630.0" x2="630.0" y1="30" y2="376" class="grid"/><text x="630.0" y="392" class="ax" text-anchor="middle">1K</text>
+<text x="347.0" y="414" class="ax" text-anchor="middle">xarita tomoni (log₂)</text>
+<text x="14" y="203.0" class="ax" transform="rotate(-90 14 203.0)" text-anchor="middle">µs/so&#x27;rov (log)</text>
+<path d="M64.0,282.5 L347.0,159.5 L630.0,104.8" fill="none" stroke="#2563eb" stroke-width="1.1" opacity="0.45"><title>c/astar</title></path>
+<line x1="642" x2="662" y1="38" y2="38" stroke="#2563eb" stroke-width="1.5"/><text x="667" y="42" class="lg">c/astar</text>
+<path d="M64.0,319.6 L347.0,197.1 L630.0,104.9" fill="none" stroke="#dc2626" stroke-width="1.1" opacity="0.45"><title>go/astar</title></path>
+<line x1="642" x2="662" y1="53" y2="53" stroke="#dc2626" stroke-width="1.5"/><text x="667" y="57" class="lg">go/astar</text>
+<path d="M64.0,290.0 L347.0,171.7 L630.0,117.3" fill="none" stroke="#16a34a" stroke-width="2.6" opacity="1"><title>rust/astar</title></path>
+<line x1="642" x2="662" y1="68" y2="68" stroke="#16a34a" stroke-width="3"/><text x="667" y="72" class="lg" font-weight="600">rust/astar</text>
+<path d="M64.0,261.7 L347.0,159.0 L630.0,63.4" fill="none" stroke="#d97706" stroke-width="1.1" opacity="0.45"><title>rust/bfs</title></path>
+<line x1="642" x2="662" y1="83" y2="83" stroke="#d97706" stroke-width="1.5"/><text x="667" y="87" class="lg">rust/bfs</text>
+<path d="M64.0,276.9 L347.0,159.4 L630.0,96.5" fill="none" stroke="#7c3aed" stroke-width="1.1" opacity="0.45"><title>rust/bidir_dijkstra</title></path>
+<line x1="642" x2="662" y1="98" y2="98" stroke="#7c3aed" stroke-width="1.5"/><text x="667" y="102" class="lg">rust/bidir_dijkstra</text>
+<path d="M64.0,257.4 L347.0,139.3 L630.0,40.6" fill="none" stroke="#0891b2" stroke-width="1.1" opacity="0.45"><title>rust/dijkstra</title></path>
+<line x1="642" x2="662" y1="113" y2="113" stroke="#0891b2" stroke-width="1.5"/><text x="667" y="117" class="lg">rust/dijkstra</text>
+<path d="M64.0,338.6 L347.0,218.7 L630.0,160.9" fill="none" stroke="#db2777" stroke-width="2.6" opacity="1"><title>rust/weighted_astar_e2</title></path>
+<line x1="642" x2="662" y1="128" y2="128" stroke="#db2777" stroke-width="3"/><text x="667" y="132" class="lg" font-weight="600">rust/weighted_astar_e2</text>
+</svg>
+<p>1024×1024 xarita, 16 so'rov:</p><table><tr><th>algoritm</th><th>µs/so'rov</th><th>A* ga nisbatan</th><th>ochilgan tugun</th><th>navbat cho'qqisi</th><th>narx / optimal</th><th>xotira</th></tr><tr><td><code>rust/weighted_astar_e2</code></td><td>3070.0</td><td>×0.31</td><td>32495</td><td>19708</td><td class="warn">1.283</td><td>16 B/cell + heap</td></tr><tr><td><code>rust/astar</code></td><td>9784.2</td><td>×1.00</td><td>124819</td><td>7874</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr><tr><td><code>go/astar</code></td><td>13613.5</td><td>×1.39</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>c/astar</code></td><td>13644.9</td><td>×1.39</td><td>124819</td><td>0</td><td class="ok">1.000</td><td>12 B/cell + heap</td></tr><tr><td><code>rust/bidir_dijkstra</code></td><td>17051.1</td><td>×1.74</td><td>207068</td><td>5528</td><td class="ok">1.000</td><td>32 B/cell + 2 heaps</td></tr><tr><td><code>rust/bfs</code></td><td>41100.7</td><td>×4.20</td><td>462637</td><td>3000</td><td class="warn">1.953</td><td>16 B/cell + queue</td></tr><tr><td><code>rust/dijkstra</code></td><td>75448.5</td><td>×7.71</td><td>394978</td><td>5136</td><td class="ok">1.000</td><td>16 B/cell + heap</td></tr></table>
+<h2>5. Qayta rejalashtirish: D* Lite va A*</h2><p>Yo'l topilgach, uning o'rtasiga 3×3 to'siq qo'yiladi va yo'l qayta hisoblanadi (3 marta). D* Lite oldingi qidiruvni ta'mirlaydi, A* noldan boshlaydi.</p><table><tr><th>xarita</th><th>o'lcham</th><th>usul</th><th>µs</th><th>ochilgan tugun</th></tr><tr><td>ochiq maydon (10% to&#x27;siq)</td><td>256</td><td><code>dstar_lite_initial</code></td><td>844.3</td><td>3240</td></tr><tr><td>ochiq maydon (10% to&#x27;siq)</td><td>256</td><td><code>dstar_lite_replan</code></td><td>134.7</td><td>575</td></tr><tr><td>ochiq maydon (10% to&#x27;siq)</td><td>256</td><td><code>astar_from_scratch</code></td><td>223.9</td><td>3090</td></tr><tr><td>ochiq maydon (10% to&#x27;siq)</td><td>1024</td><td><code>dstar_lite_initial</code></td><td>13096.6</td><td>34027</td></tr><tr><td>ochiq maydon (10% to&#x27;siq)</td><td>1024</td><td><code>dstar_lite_replan</code></td><td>575.3</td><td>2372</td></tr><tr><td>ochiq maydon (10% to&#x27;siq)</td><td>1024</td><td><code>astar_from_scratch</code></td><td>1804.1</td><td>20238</td></tr><tr><td>shahar (binolar, 35% to&#x27;siq)</td><td>256</td><td><code>dstar_lite_initial</code></td><td>652.4</td><td>5028</td></tr><tr><td>shahar (binolar, 35% to&#x27;siq)</td><td>256</td><td><code>dstar_lite_replan</code></td><td>172.8</td><td>763</td></tr><tr><td>shahar (binolar, 35% to&#x27;siq)</td><td>256</td><td><code>astar_from_scratch</code></td><td>266.6</td><td>4344</td></tr><tr><td>shahar (binolar, 35% to&#x27;siq)</td><td>1024</td><td><code>dstar_lite_initial</code></td><td>16795.1</td><td>63480</td></tr><tr><td>shahar (binolar, 35% to&#x27;siq)</td><td>1024</td><td><code>dstar_lite_replan</code></td><td>323.0</td><td>1168</td></tr><tr><td>shahar (binolar, 35% to&#x27;siq)</td><td>1024</td><td><code>astar_from_scratch</code></td><td>3405.4</td><td>40122</td></tr><tr><td>labirint</td><td>256</td><td><code>dstar_lite_initial</code></td><td>1226.7</td><td>14879</td></tr><tr><td>labirint</td><td>256</td><td><code>dstar_lite_replan</code></td><td>714.9</td><td>5162</td></tr><tr><td>labirint</td><td>256</td><td><code>astar_from_scratch</code></td><td>833.6</td><td>16522</td></tr><tr><td>labirint</td><td>1024</td><td><code>dstar_lite_initial</code></td><td>45025.0</td><td>211419</td></tr><tr><td>labirint</td><td>1024</td><td><code>dstar_lite_replan</code></td><td>12875.9</td><td>53296</td></tr><tr><td>labirint</td><td>1024</td><td><code>astar_from_scratch</code></td><td>25371.3</td><td>260676</td></tr><tr><td>Perlin relyef (narx 1..9, suv = to&#x27;siq)</td><td>256</td><td><code>dstar_lite_initial</code></td><td>7330.4</td><td>24583</td></tr><tr><td>Perlin relyef (narx 1..9, suv = to&#x27;siq)</td><td>256</td><td><code>dstar_lite_replan</code></td><td>3669.5</td><td>7428</td></tr><tr><td>Perlin relyef (narx 1..9, suv = to&#x27;siq)</td><td>256</td><td><code>astar_from_scratch</code></td><td>3305.2</td><td>22383</td></tr><tr><td>Perlin relyef (narx 1..9, suv = to&#x27;siq)</td><td>1024</td><td><code>dstar_lite_initial</code></td><td>88343.7</td><td>299932</td></tr><tr><td>Perlin relyef (narx 1..9, suv = to&#x27;siq)</td><td>1024</td><td><code>dstar_lite_replan</code></td><td>29963.4</td><td>72709</td></tr><tr><td>Perlin relyef (narx 1..9, suv = to&#x27;siq)</td><td>1024</td><td><code>astar_from_scratch</code></td><td>37609.6</td><td>322750</td></tr></table></body></html>

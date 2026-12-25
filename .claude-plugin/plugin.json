@@ -1,0 +1,13 @@
+{
+  "name": "algo-skill",
+  "version": "1.0.0",
+  "description": "Algorithms by Big O and by measurement: rules for choosing, optimizing and reviewing code, with a measured knowledge base and a benchmark lab (Rust, C, C++, Go, asm).",
+  "license": "MIT",
+  "keywords": [
+    "algorithms",
+    "big-o",
+    "performance",
+    "benchmarks",
+    "code-review"
+  ]
+}

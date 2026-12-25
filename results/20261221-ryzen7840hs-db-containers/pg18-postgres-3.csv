@@ -1,0 +1,10 @@
+postgres,insert,1000000,46265.348
+postgres,index,1000000,213.738
+postgres,point,1000000,366.699
+postgres,n_plus_1,1000000,111.096
+postgres,one_query,1000000,27.293
+postgres,group_all,1000000,92.225
+postgres,filter,1000000,24.418
+postgres,file_mb,1000000,85.719
+postgres,peak_rss_mb,1000000,NaN
+postgres,client_rss_mb,1000000,11.250

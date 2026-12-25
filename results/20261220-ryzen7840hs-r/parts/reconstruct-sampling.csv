@@ -1,0 +1,24 @@
+task,algo,case,n,ns,size,error
+bandlimited,trig_interpolation,B20,41,0,41 samples,7.99e-15
+bandlimited,cubic_spline,B20,41,0,41 samples,1.21e-1
+bandlimited,trig_interpolation,B20,81,0,81 samples,1.80e-14
+bandlimited,cubic_spline,B20,81,0,81 samples,5.68e-3
+bandlimited,trig_interpolation,B20,161,0,161 samples,3.62e-14
+bandlimited,cubic_spline,B20,161,0,161 samples,2.80e-4
+bandlimited,trig_interpolation,B20,321,0,321 samples,8.97e-14
+bandlimited,cubic_spline,B20,321,0,321 samples,5.24e-5
+compressed_sensing,omp,k5,10,85066,10/256 samples,1.00
+compressed_sensing,omp,k5,15,111043,15/256 samples,0.97
+compressed_sensing,omp,k5,20,131219,20/256 samples,0.77
+compressed_sensing,omp,k5,30,176246,30/256 samples,0.20
+compressed_sensing,omp,k5,40,265061,40/256 samples,0.07
+compressed_sensing,omp,k10,20,179584,20/256 samples,1.00
+compressed_sensing,omp,k10,30,239957,30/256 samples,1.00
+compressed_sensing,omp,k10,40,301872,40/256 samples,0.80
+compressed_sensing,omp,k10,60,415427,60/256 samples,0.00
+compressed_sensing,omp,k10,80,560224,80/256 samples,0.00
+compressed_sensing,omp,k20,40,468914,40/256 samples,1.00
+compressed_sensing,omp,k20,60,660762,60/256 samples,1.00
+compressed_sensing,omp,k20,80,883323,80/256 samples,0.33
+compressed_sensing,omp,k20,120,1326806,120/256 samples,0.00
+compressed_sensing,omp,k20,160,1779634,160/256 samples,0.00

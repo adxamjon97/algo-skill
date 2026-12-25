@@ -1,0 +1,13 @@
+task,algo,case,n,ns,evals,error,mem,samples
+approx,std_exp,exp,65536,1.998,0,5.945e-8,0,1
+approx,minimax5,exp,65536,0.323,0,3.696e-7,0,1
+approx,minimax4,exp,65536,0.304,0,2.843e-6,0,1
+approx,minimax3,exp,65536,0.240,0,7.504e-5,0,1
+approx,schraudolph,exp,65536,0.255,0,3.940e-2,0,1
+approx,taylor10_no_reduction,exp,65536,0.538,0,3.321e41,0,1
+approx,std_tanh,tanh,65536,17.781,0,9.228e-8,0,1
+approx,via_fast_exp,tanh,65536,0.304,0,1.913e-7,0,1
+approx,pade,tanh,65536,0.251,0,9.612e-5,0,1
+approx,table_linear_257,tanh,65536,2.216,0,5.875e-4,1028 B,1
+approx,table_linear_4097,tanh,65536,2.090,0,2.864e-6,16388 B,1
+approx,table_hermite_257,tanh,65536,4.736,0,1.179e-6,2056 B,1

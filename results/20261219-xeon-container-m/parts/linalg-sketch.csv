@@ -1,0 +1,17 @@
+task,algo,case,n,ns,iters,error,mem,samples
+count_distinct,hll_p10,x2_repeats,1000,6,0,1.753e-2,1024 B,7
+count_distinct,hll_p14,x2_repeats,1000,5,0,4.392e-3,16384 B,7
+count_distinct,hashset,x2_repeats,1000,37,0,0.000e0,18432 B,7
+count_distinct,hll_p10,x2_repeats,100000,4,0,2.040e-2,1024 B,7
+count_distinct,hll_p14,x2_repeats,100000,5,0,9.782e-3,16384 B,7
+count_distinct,hashset,x2_repeats,100000,22,0,0.000e0,1179648 B,7
+count_distinct,hll_p10,x2_repeats,1000000,3,0,3.614e-2,1024 B,7
+count_distinct,hll_p14,x2_repeats,1000000,3,0,1.095e-2,16384 B,7
+count_distinct,hashset,x2_repeats,1000000,72,0,0.000e0,18874368 B,1
+count_distinct,hll_p10,x2_repeats,10000000,3,0,1.596e-2,1024 B,6
+count_distinct,hll_p14,x2_repeats,10000000,3,0,5.708e-3,16384 B,6
+count_distinct,hashset,x2_repeats,10000000,115,0,0.000e0,150994944 B,1
+membership,bloom_4bit_k3,theory_0.1469,1000000,10,0,1.473e-1,500000 B,7
+membership,bloom_8bit_k6,theory_0.0216,1000000,19,0,2.148e-2,1000000 B,7
+membership,bloom_10bit_k7,theory_0.0082,1000000,23,0,8.152e-3,1250000 B,7
+membership,bloom_16bit_k11,theory_0.0005,1000000,53,0,4.560e-4,2000000 B,6

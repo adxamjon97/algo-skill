@@ -1,0 +1,911 @@
+{
+ "run": "20261219-ryzen7840hs",
+ "info": "cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics\nthreads=2\navx2=true\navx512f=true\nlab_hybrid SMALL_N=24 RADIX_MIN_N=2048\n",
+ "sort": {
+  "random": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/std_sort_stable"
+    },
+    {
+     "from_n": 16,
+     "best": "cpp/std_sort"
+    },
+    {
+     "from_n": 24,
+     "best": "rust/std_sort_unstable"
+    },
+    {
+     "from_n": 96,
+     "best": "rust/lab_hybrid"
+    },
+    {
+     "from_n": 512,
+     "best": "go/radix_lsd"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 4.526
+    },
+    "16": {
+     "algo": "cpp/std_sort",
+     "sort_ns": 7.8247
+    },
+    "24": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.9558
+    },
+    "32": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 3.3602
+    },
+    "48": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 3.5404
+    },
+    "64": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 5.055
+    },
+    "96": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 5.2855
+    },
+    "128": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 5.7392
+    },
+    "256": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 5.3142
+    },
+    "512": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 4.626
+    },
+    "1024": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 4.7783
+    },
+    "2048": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 4.0426
+    },
+    "4096": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 3.6684
+    },
+    "8192": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 3.9399
+    },
+    "16384": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 3.7476
+    },
+    "65536": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 3.5088
+    },
+    "262144": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 3.6801
+    },
+    "1048576": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 4.0647
+    },
+    "4194304": {
+     "algo": "go/radix_lsd",
+     "sort_ns": 4.8302
+    }
+   }
+  },
+  "sorted": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/std_sort_stable"
+    },
+    {
+     "from_n": 4096,
+     "best": "rust/std_sort_unstable"
+    },
+    {
+     "from_n": 4194304,
+     "best": "rust/lab_hybrid"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.5406
+    },
+    "16": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.414
+    },
+    "24": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.5542
+    },
+    "32": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.462
+    },
+    "48": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.3924
+    },
+    "64": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.4482
+    },
+    "96": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.3682
+    },
+    "128": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.3275
+    },
+    "256": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.3247
+    },
+    "512": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.2645
+    },
+    "1024": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.2522
+    },
+    "2048": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.3003
+    },
+    "4096": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2703
+    },
+    "8192": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.211
+    },
+    "16384": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2293
+    },
+    "65536": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2778
+    },
+    "262144": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 0.2194
+    },
+    "1048576": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 0.2413
+    },
+    "4194304": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 0.2189
+    }
+   }
+  },
+  "reversed": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/std_sort_unstable"
+    },
+    {
+     "from_n": 256,
+     "best": "rust/lab_hybrid"
+    },
+    {
+     "from_n": 2048,
+     "best": "rust/std_sort_unstable"
+    },
+    {
+     "from_n": 65536,
+     "best": "go/slices_sort_pdq"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 1.1655
+    },
+    "16": {
+     "algo": "go/slices_sort_pdq",
+     "sort_ns": 2.1207
+    },
+    "24": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.3174
+    },
+    "32": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2883
+    },
+    "48": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2675
+    },
+    "64": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2522
+    },
+    "96": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2959
+    },
+    "128": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.274
+    },
+    "256": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 0.2749
+    },
+    "512": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 0.2385
+    },
+    "1024": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2281
+    },
+    "2048": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2269
+    },
+    "4096": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2318
+    },
+    "8192": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.2379
+    },
+    "16384": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 0.233
+    },
+    "65536": {
+     "algo": "go/slices_sort_pdq",
+     "sort_ns": 0.6179
+    },
+    "262144": {
+     "algo": "go/slices_sort_pdq",
+     "sort_ns": 0.7052
+    },
+    "1048576": {
+     "algo": "go/slices_sort_pdq",
+     "sort_ns": 0.6649
+    },
+    "4194304": {
+     "algo": "go/slices_sort_pdq",
+     "sort_ns": 0.7078
+    }
+   }
+  },
+  "nearly_sorted": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/std_sort_stable"
+    },
+    {
+     "from_n": 16,
+     "best": "rust/quicksort_cutoff16"
+    },
+    {
+     "from_n": 24,
+     "best": "c/insertion"
+    },
+    {
+     "from_n": 2048,
+     "best": "rust/quicksort_cutoff16"
+    },
+    {
+     "from_n": 4096,
+     "best": "c/radix_lsd"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 0.7983
+    },
+    "16": {
+     "algo": "rust/quicksort_cutoff16",
+     "sort_ns": 0.7222
+    },
+    "24": {
+     "algo": "c/insertion",
+     "sort_ns": 0.9003
+    },
+    "32": {
+     "algo": "c/insertion",
+     "sort_ns": 0.869
+    },
+    "48": {
+     "algo": "c/insertion",
+     "sort_ns": 0.9029
+    },
+    "64": {
+     "algo": "c/insertion",
+     "sort_ns": 1.0142
+    },
+    "96": {
+     "algo": "c/insertion",
+     "sort_ns": 1.0289
+    },
+    "128": {
+     "algo": "c/insertion",
+     "sort_ns": 1.008
+    },
+    "256": {
+     "algo": "c/insertion",
+     "sort_ns": 1.2948
+    },
+    "512": {
+     "algo": "c/insertion",
+     "sort_ns": 1.8079
+    },
+    "1024": {
+     "algo": "rust/quicksort_cutoff16",
+     "sort_ns": 2.5169
+    },
+    "2048": {
+     "algo": "rust/quicksort_cutoff16",
+     "sort_ns": 2.8982
+    },
+    "4096": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.1211
+    },
+    "8192": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.2712
+    },
+    "16384": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.2351
+    },
+    "65536": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.2873
+    },
+    "262144": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.6794
+    },
+    "1048576": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.7423
+    },
+    "4194304": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 4.6154
+    }
+   }
+  },
+  "few_unique": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/std_sort_stable"
+    },
+    {
+     "from_n": 16,
+     "best": "cpp/std_sort"
+    },
+    {
+     "from_n": 24,
+     "best": "rust/std_sort_unstable"
+    },
+    {
+     "from_n": 1024,
+     "best": "rust/std_sort_stable"
+    },
+    {
+     "from_n": 4194304,
+     "best": "rust/std_sort_unstable"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 1.6428
+    },
+    "16": {
+     "algo": "cpp/std_sort",
+     "sort_ns": 4.9113
+    },
+    "24": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.0365
+    },
+    "32": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 1.962
+    },
+    "48": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.2485
+    },
+    "64": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 2.5655
+    },
+    "96": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.7921
+    },
+    "128": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.9386
+    },
+    "256": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 3.1229
+    },
+    "512": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 3.0731
+    },
+    "1024": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.2784
+    },
+    "2048": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.3989
+    },
+    "4096": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.069
+    },
+    "8192": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.0635
+    },
+    "16384": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.0504
+    },
+    "65536": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.0505
+    },
+    "262144": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.1382
+    },
+    "1048576": {
+     "algo": "rust/std_sort_stable",
+     "sort_ns": 2.1179
+    },
+    "4194304": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.1587
+    }
+   }
+  },
+  "perlin": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "cpp/std_sort"
+    },
+    {
+     "from_n": 24,
+     "best": "rust/std_sort_unstable"
+    },
+    {
+     "from_n": 32,
+     "best": "rust/lab_hybrid"
+    },
+    {
+     "from_n": 512,
+     "best": "c/radix_lsd"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "cpp/std_sort",
+     "sort_ns": 2.2595
+    },
+    "16": {
+     "algo": "cpp/std_sort",
+     "sort_ns": 5.1161
+    },
+    "24": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 1.9766
+    },
+    "32": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 1.9749
+    },
+    "48": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.1971
+    },
+    "64": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 2.5579
+    },
+    "96": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 2.8129
+    },
+    "128": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 3.0196
+    },
+    "256": {
+     "algo": "rust/std_sort_unstable",
+     "sort_ns": 4.3426
+    },
+    "512": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.5721
+    },
+    "1024": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.3541
+    },
+    "2048": {
+     "algo": "rust/radix_lsd",
+     "sort_ns": 3.3232
+    },
+    "4096": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.2593
+    },
+    "8192": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.2486
+    },
+    "16384": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.3498
+    },
+    "65536": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.196
+    },
+    "262144": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 3.5393
+    },
+    "1048576": {
+     "algo": "rust/lab_hybrid",
+     "sort_ns": 3.9272
+    },
+    "4194304": {
+     "algo": "c/radix_lsd",
+     "sort_ns": 5.7219
+    }
+   }
+  }
+ },
+ "tiny": [
+  {
+   "key": "rust/insertion",
+   "n": 3,
+   "ns_per_op": 10.9721
+  },
+  {
+   "key": "rust/branchy_if",
+   "n": 3,
+   "ns_per_op": 9.2671
+  },
+  {
+   "key": "rust/network_minmax",
+   "n": 3,
+   "ns_per_op": 0.8897
+  },
+  {
+   "key": "asm/network_cmov",
+   "n": 3,
+   "ns_per_op": 3.7332
+  },
+  {
+   "key": "c/network_ternary",
+   "n": 3,
+   "ns_per_op": 2.6723
+  },
+  {
+   "key": "rust/std_sort_unstable",
+   "n": 3,
+   "ns_per_op": 9.5499
+  },
+  {
+   "key": "rust/insertion",
+   "n": 4,
+   "ns_per_op": 20.8914
+  },
+  {
+   "key": "rust/network_minmax",
+   "n": 4,
+   "ns_per_op": 1.2553
+  },
+  {
+   "key": "rust/std_sort_unstable",
+   "n": 4,
+   "ns_per_op": 19.2133
+  },
+  {
+   "key": "rust/insertion",
+   "n": 5,
+   "ns_per_op": 28.4627
+  },
+  {
+   "key": "rust/network_minmax",
+   "n": 5,
+   "ns_per_op": 1.3996
+  },
+  {
+   "key": "rust/std_sort_unstable",
+   "n": 5,
+   "ns_per_op": 24.7862
+  },
+  {
+   "key": "rust/insertion",
+   "n": 8,
+   "ns_per_op": 48.1731
+  },
+  {
+   "key": "rust/network_minmax",
+   "n": 8,
+   "ns_per_op": 31.1276
+  },
+  {
+   "key": "rust/std_sort_unstable",
+   "n": 8,
+   "ns_per_op": 45.5014
+  }
+ ],
+ "search": {
+  "random": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/linear_simd"
+    },
+    {
+     "from_n": 32,
+     "best": "rust/std_binary"
+    },
+    {
+     "from_n": 16384,
+     "best": "rust/interpolation"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/linear_simd",
+     "search_ns": 2.3065
+    },
+    "16": {
+     "algo": "rust/linear_simd",
+     "search_ns": 3.1296
+    },
+    "32": {
+     "algo": "rust/std_binary",
+     "search_ns": 3.6947
+    },
+    "64": {
+     "algo": "rust/std_binary",
+     "search_ns": 4.678
+    },
+    "128": {
+     "algo": "rust/std_binary",
+     "search_ns": 5.1697
+    },
+    "256": {
+     "algo": "rust/std_binary",
+     "search_ns": 5.934
+    },
+    "1024": {
+     "algo": "rust/interpolation",
+     "search_ns": 6.9221
+    },
+    "4096": {
+     "algo": "rust/std_binary",
+     "search_ns": 8.8937
+    },
+    "16384": {
+     "algo": "rust/interpolation",
+     "search_ns": 9.7816
+    },
+    "65536": {
+     "algo": "rust/interpolation",
+     "search_ns": 10.8284
+    },
+    "262144": {
+     "algo": "rust/interpolation",
+     "search_ns": 17.4192
+    },
+    "1048576": {
+     "algo": "rust/interpolation",
+     "search_ns": 28.7551
+    },
+    "4194304": {
+     "algo": "rust/interpolation",
+     "search_ns": 34.1021
+    },
+    "16777216": {
+     "algo": "rust/interpolation",
+     "search_ns": 104.3424
+    }
+   }
+  },
+  "few_unique": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/linear_simd"
+    },
+    {
+     "from_n": 32,
+     "best": "rust/std_binary"
+    },
+    {
+     "from_n": 65536,
+     "best": "rust/branchless"
+    },
+    {
+     "from_n": 1048576,
+     "best": "go/sort_search_closure"
+    },
+    {
+     "from_n": 16777216,
+     "best": "rust/branchless"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/linear_simd",
+     "search_ns": 2.4032
+    },
+    "16": {
+     "algo": "rust/std_binary",
+     "search_ns": 3.0195
+    },
+    "32": {
+     "algo": "rust/std_binary",
+     "search_ns": 3.7496
+    },
+    "64": {
+     "algo": "rust/std_binary",
+     "search_ns": 4.5336
+    },
+    "128": {
+     "algo": "rust/std_binary",
+     "search_ns": 5.3494
+    },
+    "256": {
+     "algo": "rust/std_binary",
+     "search_ns": 6.1615
+    },
+    "1024": {
+     "algo": "rust/std_binary",
+     "search_ns": 7.8517
+    },
+    "4096": {
+     "algo": "rust/std_binary",
+     "search_ns": 9.5614
+    },
+    "16384": {
+     "algo": "rust/std_binary",
+     "search_ns": 14.1416
+    },
+    "65536": {
+     "algo": "rust/branchless",
+     "search_ns": 18.4354
+    },
+    "262144": {
+     "algo": "rust/branchless",
+     "search_ns": 23.2688
+    },
+    "1048576": {
+     "algo": "go/sort_search_closure",
+     "search_ns": 29.0205
+    },
+    "4194304": {
+     "algo": "go/sort_search_closure",
+     "search_ns": 33.1017
+    },
+    "16777216": {
+     "algo": "rust/branchless",
+     "search_ns": 46.0667
+    }
+   }
+  },
+  "perlin": {
+   "crossovers": [
+    {
+     "from_n": 8,
+     "best": "rust/linear_simd"
+    },
+    {
+     "from_n": 32,
+     "best": "rust/std_binary"
+    },
+    {
+     "from_n": 262144,
+     "best": "rust/eytzinger_prefetch"
+    }
+   ],
+   "best": {
+    "8": {
+     "algo": "rust/linear_simd",
+     "search_ns": 2.2797
+    },
+    "16": {
+     "algo": "rust/linear_simd",
+     "search_ns": 3.0563
+    },
+    "32": {
+     "algo": "rust/std_binary",
+     "search_ns": 3.8647
+    },
+    "64": {
+     "algo": "rust/std_binary",
+     "search_ns": 4.7562
+    },
+    "128": {
+     "algo": "rust/std_binary",
+     "search_ns": 5.2405
+    },
+    "256": {
+     "algo": "rust/std_binary",
+     "search_ns": 6.2385
+    },
+    "1024": {
+     "algo": "rust/std_binary",
+     "search_ns": 7.9421
+    },
+    "4096": {
+     "algo": "rust/std_binary",
+     "search_ns": 9.351
+    },
+    "16384": {
+     "algo": "rust/std_binary",
+     "search_ns": 14.144
+    },
+    "65536": {
+     "algo": "rust/std_binary",
+     "search_ns": 22.1864
+    },
+    "262144": {
+     "algo": "rust/eytzinger_prefetch",
+     "search_ns": 32.8203
+    },
+    "1048576": {
+     "algo": "rust/eytzinger_prefetch",
+     "search_ns": 38.7727
+    },
+    "4194304": {
+     "algo": "rust/eytzinger_prefetch",
+     "search_ns": 55.4885
+    },
+    "16777216": {
+     "algo": "rust/eytzinger_prefetch",
+     "search_ns": 68.6115
+    }
+   }
+  }
+ }
+}

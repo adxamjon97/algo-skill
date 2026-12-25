@@ -1,0 +1,16 @@
+lang,algo,extra_memory,stable
+rust,insertion,O(1),true
+rust,quicksort_pure,O(log n) stack,false
+rust,quicksort_cutoff16,O(log n) stack,false
+rust,heapsort,O(1),false
+rust,mergesort,O(n),true
+rust,radix_lsd,O(n) + 8 KB,true
+rust,std_sort_unstable,O(log n),false
+rust,std_sort_stable,O(n/2)..O(n),true
+rust,lab_hybrid,O(n) when radix, else O(log n),false
+c,insertion,O(1),true
+c,quicksort_cutoff16,O(log n) stack,false
+c,radix_lsd,O(n) + 8 KB,true
+c,libc_qsort,glibc-dependent,false
+cpp,std_sort,O(log n),false
+cpp,std_stable_sort,O(n),true

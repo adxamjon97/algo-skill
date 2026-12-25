@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["crates/lab-core", "crates/sorting", "crates/search", "crates/graphs", "crates/matrix", "crates/linalg", "crates/numeric", "crates/complexity", "crates/autotune", "crates/reconstruct", "crates/numtheory", "crates/closedform", "crates/classic", "crates/lookup", "crates/lab"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false

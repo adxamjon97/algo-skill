@@ -1,0 +1,16 @@
+name: Bug / Ошибка / Xato
+description: A wrong rule, a wrong number or a failing test
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Any language. Name the rule (for example O10), the note in kb/ or the test.
+    validations: { required: true }
+  - type: textarea
+    id: proof
+    attributes:
+      label: How to check it
+      description: A command, a measurement with the processor it was made on, or a source.
+    validations: { required: true }

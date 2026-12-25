@@ -1,0 +1,5 @@
+cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics
+threads=2
+avx2=true
+avx512f=true
+lab_hybrid SMALL_N=24 RADIX_MIN_N=2048

@@ -1,0 +1,9 @@
+[package]
+name = "lookup"
+description = "Stage 16: finding a record by key — randomised search trees (treap, random root), hash maps, parallel group-by, SIMD field search in text"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }

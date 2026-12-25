@@ -1,0 +1,9 @@
+[package]
+name = "linalg"
+description = "algo-skill stage 4: Ax=b (LU, Cholesky, Jacobi, Gauss-Seidel, SOR, CG, Kaczmarz, multigrid), Newton-Schulz inverse, randomized SVD, probabilistic sketches (HyperLogLog, Bloom)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }

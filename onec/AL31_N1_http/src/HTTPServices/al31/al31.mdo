@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d68d6e01-5220-4a07-ad79-a0e23af1b798">
+  <name>al31</name>
+  <synonym>
+    <key>ru</key>
+    <value>AL-31: замер N+1</value>
+  </synonym>
+  <rootURL>al31</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="77a7310a-6fa1-43f9-aeb7-3a10755f7f93">
+    <name>Run</name>
+    <template>/run</template>
+    <methods uuid="baeaef36-812b-43c0-b7f3-ba603d664418">
+      <name>Run_GET</name>
+      <handler>Run</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

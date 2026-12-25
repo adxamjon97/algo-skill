@@ -1,0 +1,15 @@
+task,lang,algo,n,ns,gflops,rel_err,mem,samples
+matmul,rust,naive_ijk,256,16357508,2.051,2.920e-7,O(1),21
+matmul,c,naive_ijk,256,18560527,1.808,2.920e-7,O(1),21
+matmul,rust,ikj,256,1958344,17.134,2.890e-7,O(1),21
+matmul,c,ikj,256,1737350,19.314,2.920e-7,O(1),21
+matmul,rust,transposed,256,1759104,19.075,1.183e-7,n²,21
+matmul,rust,blocked64,256,2469569,13.587,2.890e-7,O(1),21
+matmul,c,blocked64,256,2014927,16.653,2.920e-7,O(1),21
+matmul,rust,recursive,256,2615108,12.831,2.890e-7,O(log n) стек,21
+matmul,rust,packed_6x16,256,771628,43.485,2.890e-7,KC·(MC+NC) ≈ 3.1 MiB,21
+matmul,rust,packed_threads,256,521247,64.373,2.890e-7,3.1 MiB × потоки,21
+matmul,rust,strassen,256,458309,73.214,2.890e-7,≈ 5n²/4 на уровень,21
+matmul,rust,matrixmultiply,256,487316,68.856,2.890e-7,буферы упаковки,21
+verify,rust,freivalds_1,256,33598,0,2.300e-7,3n f64,21
+verify,rust,freivalds_10,256,349688,0,3.948e-7,3n f64,21

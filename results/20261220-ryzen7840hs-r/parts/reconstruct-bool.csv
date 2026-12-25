@@ -1,0 +1,31 @@
+task,algo,case,n,ns,size,error
+bool_form,canonical_dnf,access_rule,8,0,186 terms/1488 literals,0
+bool_form,minimized_sop,access_rule,8,0,6 terms/15 literals,0
+bool_form,zhegalkin,access_rule,8,0,59 monomials,0
+bool_form,truth_table,access_rule,8,0,32 bytes,0
+bool_eval,nested_if,access_rule,8,4.737,-,0
+bool_eval,truth_table,access_rule,8,1.205,-,0
+bool_eval,minimized_sop,access_rule,8,5.915,-,0
+bool_eval,zhegalkin,access_rule,8,4.822,-,0
+bool_eval,canonical_dnf,access_rule,8,48.229,-,0
+bool_minimize,quine_mccluskey,random_d0.1,4,3627,8/8 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,4,3506,15/32 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,6,2836,32/60 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,6,34304,52/228 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,8,4208,90/128 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,8,394359,261/1128 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,10,49843,712/1130 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,10,15272905,1424/5130 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,12,711994,3057/4812 literals,0
+bool_minimize,quine_mccluskey,random_d0.5,12,1002705932,6155/24276 literals,0
+bool_minimize,quine_mccluskey,random_d0.1,14,41772149,14340/22792 literals,0
+zhegalkin,mobius_fast,random,10,47,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,10,36809,O(3ⁿ),0
+zhegalkin,mobius_fast,random,12,190,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,12,302227,O(3ⁿ),0
+zhegalkin,mobius_fast,random,14,962,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,14,2616093,O(3ⁿ),0
+zhegalkin,mobius_fast,random,16,4372,O(n·2ⁿ/64),0
+zhegalkin,subsets_naive,random,16,23179994,O(3ⁿ),0
+zhegalkin,mobius_fast,random,18,16922,O(n·2ⁿ/64),0
+zhegalkin,mobius_fast,random,20,79850,O(n·2ⁿ/64),0

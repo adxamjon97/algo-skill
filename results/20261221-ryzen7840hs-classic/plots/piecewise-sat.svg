@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" font-family="DejaVu Sans, sans-serif" font-size="13">
+<rect width="960" height="560" fill="#ffffff"/>
+<rect x="90.0" y="60" width="128.0" height="430" fill="#0072B2" fill-opacity="0.10"/>
+<text x="154.0" y="78" text-anchor="middle" fill="#0072B2" font-weight="bold">brute_force</text>
+<rect x="218.0" y="60" width="512.0" height="430" fill="#E69F00" fill-opacity="0.10"/>
+<text x="474.0" y="78" text-anchor="middle" fill="#E69F00" font-weight="bold">dpll</text>
+<line x1="90" x2="730" y1="490.0" y2="490.0" stroke="#e5e5e5"/>
+<text x="82" y="494.0" text-anchor="end" fill="#555">10 нс</text>
+<line x1="90" x2="730" y1="428.6" y2="428.6" stroke="#e5e5e5"/>
+<text x="82" y="432.6" text-anchor="end" fill="#555">100 нс</text>
+<line x1="90" x2="730" y1="367.1" y2="367.1" stroke="#e5e5e5"/>
+<text x="82" y="371.1" text-anchor="end" fill="#555">1 мкс</text>
+<line x1="90" x2="730" y1="305.7" y2="305.7" stroke="#e5e5e5"/>
+<text x="82" y="309.7" text-anchor="end" fill="#555">10 мкс</text>
+<line x1="90" x2="730" y1="244.3" y2="244.3" stroke="#e5e5e5"/>
+<text x="82" y="248.3" text-anchor="end" fill="#555">100 мкс</text>
+<line x1="90" x2="730" y1="182.9" y2="182.9" stroke="#e5e5e5"/>
+<text x="82" y="186.9" text-anchor="end" fill="#555">1 мс</text>
+<line x1="90" x2="730" y1="121.4" y2="121.4" stroke="#e5e5e5"/>
+<text x="82" y="125.4" text-anchor="end" fill="#555">10 мс</text>
+<line x1="90" x2="730" y1="60.0" y2="60.0" stroke="#e5e5e5"/>
+<text x="82" y="64.0" text-anchor="end" fill="#555">100 мс</text>
+<line x1="90.0" x2="90.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="90.0" y="508" text-anchor="middle" fill="#555">4</text>
+<line x1="218.0" x2="218.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="218.0" y="508" text-anchor="middle" fill="#555">8</text>
+<line x1="346.0" x2="346.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="346.0" y="508" text-anchor="middle" fill="#555">16</text>
+<line x1="474.0" x2="474.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="474.0" y="508" text-anchor="middle" fill="#555">32</text>
+<line x1="602.0" x2="602.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="602.0" y="508" text-anchor="middle" fill="#555">64</text>
+<line x1="730.0" x2="730.0" y1="60" y2="490" stroke="#f0f0f0"/>
+<text x="730.0" y="508" text-anchor="middle" fill="#555">128</text>
+<line x1="218.0" x2="218.0" y1="60" y2="490" stroke="#333" stroke-dasharray="5,4"/>
+<polyline points="90.0,434.9 131.2,415.2 164.9,402.6 193.3,377.5 218.0,355.3 259.2,315.1 276.8,301.6 307.7,266.4 346.0,207.1 377.7,143.7 413.0,63.9" fill="none" stroke="#0072B2" stroke-width="1.8"/>
+<polyline points="90.0,386.2 131.2,377.3 164.9,368.6 193.3,365.2 218.0,359.6 259.2,351.1 276.8,346.1 307.7,340.7 346.0,324.8 377.7,306.8 413.0,281.4 442.6,271.9 474.0,260.9 505.7,238.8 537.0,222.4 570.6,219.0 602.0,204.8 633.7,176.9 667.0,137.3 698.6,113.3 730.0,74.4" fill="none" stroke="#E69F00" stroke-width="1.8"/>
+<polyline points="90.0,434.9 131.2,415.2 164.9,402.6 193.3,377.5 218.0,359.6 259.2,351.1 276.8,346.1 307.7,340.7 346.0,324.8 377.7,306.8 413.0,281.4 442.6,271.9 474.0,260.9 505.7,238.8 537.0,222.4 570.6,219.0 602.0,204.8 633.7,176.9 667.0,137.3 698.6,113.3 730.0,74.4" fill="none" stroke="#111" stroke-width="4" stroke-opacity="0.55"/>
+<rect x="90" y="60" width="640" height="430" fill="none" stroke="#999"/>
+<text x="90" y="38" font-size="17" font-weight="bold" fill="#111">Случайный 3-SAT, m = 4.26·n: перебор 2ⁿ или DPLL</text>
+<text x="410.0" y="538" text-anchor="middle" fill="#333">n (переменных), логарифмическая шкала</text>
+<text transform="translate(22,275.0) rotate(-90)" text-anchor="middle" fill="#333">время на вызов</text>
+<line x1="748" x2="776" y1="70" y2="70" stroke="#0072B2" stroke-width="2.5"/>
+<text x="784" y="74" fill="#222">brute_force</text>
+<line x1="748" x2="776" y1="94" y2="94" stroke="#E69F00" stroke-width="2.5"/>
+<text x="784" y="98" fill="#222">dpll</text>
+<line x1="748" x2="776" y1="118" y2="118" stroke="#111" stroke-width="4" stroke-opacity="0.55"/>
+<text x="784" y="122" fill="#222">S(x) = min</text>
+<text x="748" y="152" fill="#0072B2">brute_force x &lt; 8</text>
+<text x="748" y="172" fill="#E69F00">dpll x ≥ 8</text>
+</svg>

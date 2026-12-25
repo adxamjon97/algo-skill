@@ -1,0 +1,758 @@
+{
+ "run": "20261219-ryzen7840hs-graphs",
+ "info": "cpu=AMD Ryzen 7 7840HS w/ Radeon 780M Graphics\nthreads=2\navx2=true\navx512f=true\nlab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512\n",
+ "graphs": {
+  "open": [
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "64",
+    "ns_per_query": "42434.6",
+    "expanded_avg": "1656.2",
+    "cost_ratio_max": "1.0890"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "64",
+    "ns_per_query": "68201.1",
+    "expanded_avg": "1621.0",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "3448.9",
+    "expanded_avg": "93.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "64",
+    "ns_per_query": "1263.6",
+    "expanded_avg": "31.1",
+    "cost_ratio_max": "1.1096"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "64",
+    "ns_per_query": "44308.1",
+    "expanded_avg": "954.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "64",
+    "ns_per_query": "3690.7",
+    "expanded_avg": "40.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "3001.2",
+    "expanded_avg": "93.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "256",
+    "ns_per_query": "747817.8",
+    "expanded_avg": "26654.2",
+    "cost_ratio_max": "1.0490"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "256",
+    "ns_per_query": "1198566.4",
+    "expanded_avg": "25408.7",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "67036.4",
+    "expanded_avg": "1017.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "256",
+    "ns_per_query": "5656.9",
+    "expanded_avg": "121.2",
+    "cost_ratio_max": "1.1016"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "256",
+    "ns_per_query": "739559.1",
+    "expanded_avg": "14105.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "256",
+    "ns_per_query": "72862.9",
+    "expanded_avg": "469.6",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "83702.0",
+    "expanded_avg": "1017.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "1024",
+    "ns_per_query": "15135554.2",
+    "expanded_avg": "415758.0",
+    "cost_ratio_max": "1.0403"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "1024",
+    "ns_per_query": "28052255.1",
+    "expanded_avg": "416739.7",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "1177177.5",
+    "expanded_avg": "15269.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "1024",
+    "ns_per_query": "30816.6",
+    "expanded_avg": "459.4",
+    "cost_ratio_max": "1.0697"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "1024",
+    "ns_per_query": "18787287.2",
+    "expanded_avg": "255589.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "1024",
+    "ns_per_query": "1537215.3",
+    "expanded_avg": "8469.8",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "1537803.9",
+    "expanded_avg": "15269.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "1653916.1",
+    "expanded_avg": "15269.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "94184.1",
+    "expanded_avg": "1017.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "3777.7",
+    "expanded_avg": "93.4",
+    "cost_ratio_max": "1.0000"
+   }
+  ],
+  "city": [
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "64",
+    "ns_per_query": "33372.6",
+    "expanded_avg": "1377.4",
+    "cost_ratio_max": "1.0271"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "64",
+    "ns_per_query": "55564.9",
+    "expanded_avg": "1366.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "7961.2",
+    "expanded_avg": "186.8",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "64",
+    "ns_per_query": "2862.9",
+    "expanded_avg": "71.2",
+    "cost_ratio_max": "1.1954"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "64",
+    "ns_per_query": "37698.8",
+    "expanded_avg": "828.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "64",
+    "ns_per_query": "3922.4",
+    "expanded_avg": "14.9",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "11206.6",
+    "expanded_avg": "186.8",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "256",
+    "ns_per_query": "519721.8",
+    "expanded_avg": "22680.5",
+    "cost_ratio_max": "1.0247"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "256",
+    "ns_per_query": "937827.9",
+    "expanded_avg": "22222.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "345642.1",
+    "expanded_avg": "4823.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "256",
+    "ns_per_query": "104636.9",
+    "expanded_avg": "1290.7",
+    "cost_ratio_max": "1.1250"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "256",
+    "ns_per_query": "761281.8",
+    "expanded_avg": "15394.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "256",
+    "ns_per_query": "80315.6",
+    "expanded_avg": "63.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "488704.2",
+    "expanded_avg": "4823.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "1024",
+    "ns_per_query": "7371864.7",
+    "expanded_avg": "250783.1",
+    "cost_ratio_max": "1.1132"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "1024",
+    "ns_per_query": "28911912.6",
+    "expanded_avg": "244038.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "2588500.4",
+    "expanded_avg": "27883.6",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "1024",
+    "ns_per_query": "730185.9",
+    "expanded_avg": "5455.4",
+    "cost_ratio_max": "1.1863"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "1024",
+    "ns_per_query": "26452011.6",
+    "expanded_avg": "159166.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "1024",
+    "ns_per_query": "1642661.9",
+    "expanded_avg": "26.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "3985341.2",
+    "expanded_avg": "27883.6",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "3795730.6",
+    "expanded_avg": "27883.6",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "598404.9",
+    "expanded_avg": "4823.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "13350.6",
+    "expanded_avg": "186.8",
+    "cost_ratio_max": "1.0000"
+   }
+  ],
+  "maze": [
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "64",
+    "ns_per_query": "32763.9",
+    "expanded_avg": "981.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "64",
+    "ns_per_query": "44793.4",
+    "expanded_avg": "982.1",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "39994.4",
+    "expanded_avg": "808.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "64",
+    "ns_per_query": "28833.5",
+    "expanded_avg": "639.1",
+    "cost_ratio_max": "1.0657"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "64",
+    "ns_per_query": "32966.2",
+    "expanded_avg": "682.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "64",
+    "ns_per_query": "12630.6",
+    "expanded_avg": "256.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "47321.2",
+    "expanded_avg": "808.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "256",
+    "ns_per_query": "484034.8",
+    "expanded_avg": "10856.4",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "256",
+    "ns_per_query": "515321.6",
+    "expanded_avg": "10854.9",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "255191.2",
+    "expanded_avg": "5227.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "256",
+    "ns_per_query": "116132.2",
+    "expanded_avg": "2000.8",
+    "cost_ratio_max": "1.0070"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "256",
+    "ns_per_query": "425691.6",
+    "expanded_avg": "5021.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "256",
+    "ns_per_query": "174471.6",
+    "expanded_avg": "1668.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "438887.1",
+    "expanded_avg": "5227.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "1024",
+    "ns_per_query": "13828177.5",
+    "expanded_avg": "262377.9",
+    "cost_ratio_max": "1.0008"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "1024",
+    "ns_per_query": "33691773.7",
+    "expanded_avg": "262296.0",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "10130187.1",
+    "expanded_avg": "148953.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "1024",
+    "ns_per_query": "4193780.4",
+    "expanded_avg": "63788.9",
+    "cost_ratio_max": "1.0416"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "1024",
+    "ns_per_query": "11798838.4",
+    "expanded_avg": "138219.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "jps",
+    "size": "1024",
+    "ns_per_query": "11295450.4",
+    "expanded_avg": "47790.0",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "28357031.9",
+    "expanded_avg": "148953.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "35698352.6",
+    "expanded_avg": "148953.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "928826.1",
+    "expanded_avg": "5227.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "297758.5",
+    "expanded_avg": "808.5",
+    "cost_ratio_max": "1.0000"
+   }
+  ],
+  "terrain": [
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "64",
+    "ns_per_query": "209697.1",
+    "expanded_avg": "1501.4",
+    "cost_ratio_max": "1.7012"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "64",
+    "ns_per_query": "234807.9",
+    "expanded_avg": "1539.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "98703.9",
+    "expanded_avg": "556.7",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "64",
+    "ns_per_query": "27048.2",
+    "expanded_avg": "146.1",
+    "cost_ratio_max": "1.1782"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "64",
+    "ns_per_query": "139806.0",
+    "expanded_avg": "802.5",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "120417.1",
+    "expanded_avg": "556.7",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "256",
+    "ns_per_query": "3223826.6",
+    "expanded_avg": "34220.0",
+    "cost_ratio_max": "1.6548"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "256",
+    "ns_per_query": "5446472.1",
+    "expanded_avg": "32468.0",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "2303397.6",
+    "expanded_avg": "12830.9",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "256",
+    "ns_per_query": "657991.8",
+    "expanded_avg": "2851.2",
+    "cost_ratio_max": "1.2104"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "256",
+    "ns_per_query": "3195999.4",
+    "expanded_avg": "16442.3",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "3187147.4",
+    "expanded_avg": "12830.9",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "bfs",
+    "size": "1024",
+    "ns_per_query": "41100706.3",
+    "expanded_avg": "462637.1",
+    "cost_ratio_max": "1.9529"
+   },
+   {
+    "lang": "rust",
+    "algo": "dijkstra",
+    "size": "1024",
+    "ns_per_query": "75448486.8",
+    "expanded_avg": "394978.2",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "9784177.4",
+    "expanded_avg": "124819.3",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "rust",
+    "algo": "weighted_astar_e2",
+    "size": "1024",
+    "ns_per_query": "3069957.9",
+    "expanded_avg": "32494.9",
+    "cost_ratio_max": "1.2827"
+   },
+   {
+    "lang": "rust",
+    "algo": "bidir_dijkstra",
+    "size": "1024",
+    "ns_per_query": "17051119.3",
+    "expanded_avg": "207067.8",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "c",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "13644928.8",
+    "expanded_avg": "124819.3",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "1024",
+    "ns_per_query": "13613539.9",
+    "expanded_avg": "124819.3",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "256",
+    "ns_per_query": "1169076.7",
+    "expanded_avg": "12830.9",
+    "cost_ratio_max": "1.0000"
+   },
+   {
+    "lang": "go",
+    "algo": "astar",
+    "size": "64",
+    "ns_per_query": "44928.6",
+    "expanded_avg": "556.7",
+    "cost_ratio_max": "1.0000"
+   }
+  ]
+ }
+}

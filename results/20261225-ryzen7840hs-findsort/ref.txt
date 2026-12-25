@@ -1,0 +1,10 @@
+threads 16
+sort 2^18 ms: std 2.64 lab 0.94 rayon 0.70 merge 1.80 sample 1.03
+sort 2^20 ms: std 12.10 lab 4.52 rayon 3.70 merge 4.83 sample 2.23
+sort 2^22 ms: std 50.36 lab 18.00 rayon 15.25 merge 18.41 sample 11.08
+sort 2^24 ms: std 219.81 lab 225.22 rayon 58.05 merge 76.24 sample 31.92
+find inn=999999999: GB/s std 7.7 memmem 25.8 ours 30.6
+find zzzz: GB/s std 9.0 memmem 41.8 ours 35.5
+find sum=99999999;: GB/s std 4.9 memmem 27.0 ours 39.6
+count d=1000 ms: dashmap 22.4 sharded 14.7 local 1.8 part 3.7
+count d=2097152 ms: dashmap 47.6 sharded 36.8 local 41.5 part 16.5

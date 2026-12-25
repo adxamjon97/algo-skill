@@ -1,0 +1,223 @@
+task,algo,case,n,ns,evals,error,mem,samples
+approx,std_exp,exp,65536,1.998,0,5.945e-8,0,1
+approx,minimax5,exp,65536,0.323,0,3.696e-7,0,1
+approx,minimax4,exp,65536,0.304,0,2.843e-6,0,1
+approx,minimax3,exp,65536,0.240,0,7.504e-5,0,1
+approx,schraudolph,exp,65536,0.255,0,3.940e-2,0,1
+approx,taylor10_no_reduction,exp,65536,0.538,0,3.321e41,0,1
+approx,std_tanh,tanh,65536,17.781,0,9.228e-8,0,1
+approx,via_fast_exp,tanh,65536,0.304,0,1.913e-7,0,1
+approx,pade,tanh,65536,0.251,0,9.612e-5,0,1
+approx,table_linear_257,tanh,65536,2.216,0,5.875e-4,1028 B,1
+approx,table_linear_4097,tanh,65536,2.090,0,2.864e-6,16388 B,1
+approx,table_hermite_257,tanh,65536,4.736,0,1.179e-6,2056 B,1
+derivative,central,h=1e-1,1,0.000,2,9.001e-4,-,1
+derivative,central,h=1e-2,2,0.000,2,9.005e-6,-,1
+derivative,central,h=1e-3,3,0.000,2,9.005e-8,-,1
+derivative,central,h=1e-4,4,0.000,2,9.004e-10,-,1
+derivative,central,h=1e-5,5,0.000,2,1.114e-11,-,1
+derivative,central,h=1e-6,6,0.000,2,2.772e-11,-,1
+derivative,central,h=1e-7,7,0.000,2,1.943e-10,-,1
+derivative,central,h=1e-8,8,0.000,2,2.581e-9,-,1
+derivative,richardson_0,h=1e-1,0,0.000,2,9.001e-4,-,1
+derivative,richardson_1,h=1e-1,1,0.000,4,1.125e-7,-,1
+derivative,richardson_2,h=1e-1,2,0.000,6,1.676e-12,-,1
+derivative,richardson_3,h=1e-1,3,0.000,8,3.331e-16,-,1
+derivative,richardson_4,h=1e-1,4,0.000,10,8.660e-15,-,1
+integral_1d,trapezoid,exp_0_1,65536,0.000,65537,3.333e-11,-,1
+integral_1d,simpson,exp_0_1,128,0.000,129,3.556e-11,-,1
+integral_1d,romberg,exp_0_1,0,0.000,33,8.882e-16,-,1
+integral_1d,trapezoid,sin_0_pi,131072,0.000,131073,9.570e-11,-,1
+integral_1d,simpson,sin_0_pi,512,0.000,513,1.575e-11,-,1
+integral_1d,romberg,sin_0_pi,0,0.000,65,4.441e-16,-,1
+series,partial_sum,leibniz_pi,10,0.000,10,9.975e-2,-,1
+series,aitken_x3,leibniz_pi,10,0.000,10,2.152e-7,-,1
+series,wynn_epsilon,leibniz_pi,10,0.000,10,1.483e-7,-,1
+series,partial_sum,leibniz_pi,20,0.000,20,4.997e-2,-,1
+series,aitken_x3,leibniz_pi,20,0.000,20,5.429e-10,-,1
+series,wynn_epsilon,leibniz_pi,20,0.000,20,1.332e-15,-,1
+series,partial_sum,leibniz_pi,40,0.000,40,2.500e-2,-,1
+series,aitken_x3,leibniz_pi,40,0.000,40,2.441e-12,-,1
+series,wynn_epsilon,leibniz_pi,40,0.000,40,1.332e-15,-,1
+contrast,max_min_over_min,uniform,2,0.000,1000,3.031e2,-,1
+contrast,max_min_over_min,uniform,8,0.000,1000,2.485e0,-,1
+contrast,max_min_over_min,uniform,32,0.000,1000,8.498e-1,-,1
+contrast,max_min_over_min,uniform,128,0.000,1000,3.740e-1,-,1
+contrast,max_min_over_min,uniform,512,0.000,1000,1.651e-1,-,1
+contrast,max_min_over_min,uniform,2048,0.000,1000,8.151e-2,-,1
+jl,random_sign_projection,2048->16,16,0.000,400,6.886e-1,0.8%,1
+jl,random_sign_projection,2048->64,64,0.000,400,3.421e-1,3.1%,1
+jl,random_sign_projection,2048->256,256,0.000,400,1.539e-1,12.5%,1
+jl,random_sign_projection,2048->1024,1024,0.000,400,7.730e-2,50.0%,1
+nearest,kd_tree,d2,200000,162.500,19,9.855e-5,-,1
+nearest,brute_force,d2,200000,296593.657,200000,1.000e0,-,1
+nearest,kd_tree,d4,200000,761.475,93,4.676e-4,-,1
+nearest,brute_force,d4,200000,407247.117,200000,1.000e0,-,1
+nearest,kd_tree,d8,200000,72166.005,2264,1.132e-2,-,1
+nearest,brute_force,d8,200000,600012.855,200000,1.000e0,-,1
+nearest,kd_tree,d16,200000,15113322.095,192743,9.637e-1,-,1
+nearest,brute_force,d16,200000,1281330.830,200000,1.000e0,-,1
+nearest,kd_tree,d32,200000,24452707.215,200000,1.000e0,-,1
+nearest,brute_force,d32,200000,2756690.265,200000,1.000e0,-,1
+nearest,kd_tree,d64,200000,61637607.440,200000,1.000e0,-,1
+nearest,brute_force,d64,200000,7108211.335,200000,1.000e0,-,1
+integral_nd,monte_carlo,d1,1000,14.938,1000,8.633e-3,-,1
+integral_nd,mc_antithetic,d1,1000,0.000,1000,1.662e-2,-,1
+integral_nd,qmc_halton,d1,1000,29.123,1000,2.399e-4,-,1
+integral_nd,qmc_r_sequence,d1,1000,9.329,1000,8.311e-5,-,1
+integral_nd,grid_midpoint,d1,1000,0.000,1000,4.112e-7,1000^1,1
+integral_nd,monte_carlo,d1,10000,14.644,10000,6.020e-3,-,1
+integral_nd,mc_antithetic,d1,10000,0.000,10000,6.631e-3,-,1
+integral_nd,qmc_halton,d1,10000,35.312,10000,9.048e-6,-,1
+integral_nd,qmc_r_sequence,d1,10000,8.209,10000,4.252e-5,-,1
+integral_nd,grid_midpoint,d1,10000,0.000,10000,4.112e-9,10000^1,1
+integral_nd,monte_carlo,d1,100000,15.412,100000,1.054e-3,-,1
+integral_nd,mc_antithetic,d1,100000,0.000,100000,1.657e-3,-,1
+integral_nd,qmc_halton,d1,100000,41.427,100000,5.690e-7,-,1
+integral_nd,qmc_r_sequence,d1,100000,7.957,100000,4.835e-6,-,1
+integral_nd,grid_midpoint,d1,100000,0.000,100000,4.113e-11,100000^1,1
+integral_nd,monte_carlo,d1,1000000,18.705,1000000,3.942e-4,-,1
+integral_nd,mc_antithetic,d1,1000000,0.000,1000000,6.689e-4,-,1
+integral_nd,qmc_halton,d1,1000000,69.398,1000000,2.044e-8,-,1
+integral_nd,qmc_r_sequence,d1,1000000,9.000,1000000,3.251e-8,-,1
+integral_nd,grid_midpoint,d1,1000000,0.000,1000000,4.305e-13,1000000^1,1
+integral_nd,monte_carlo,d2,1000,30.403,1000,9.167e-3,-,1
+integral_nd,mc_antithetic,d2,1000,0.000,1000,2.028e-2,-,1
+integral_nd,qmc_halton,d2,1000,59.630,1000,1.183e-3,-,1
+integral_nd,qmc_r_sequence,d2,1000,19.641,1000,6.125e-4,-,1
+integral_nd,grid_midpoint,d2,1000,0.000,961,8.563e-4,31^2,1
+integral_nd,monte_carlo,d2,10000,27.120,10000,8.078e-3,-,1
+integral_nd,mc_antithetic,d2,10000,0.000,10000,1.403e-2,-,1
+integral_nd,qmc_halton,d2,10000,64.243,10000,1.255e-4,-,1
+integral_nd,qmc_r_sequence,d2,10000,17.501,10000,6.668e-5,-,1
+integral_nd,grid_midpoint,d2,10000,0.000,10000,8.225e-5,100^2,1
+integral_nd,monte_carlo,d2,100000,27.488,100000,2.970e-3,-,1
+integral_nd,mc_antithetic,d2,100000,0.000,100000,3.162e-3,-,1
+integral_nd,qmc_halton,d2,100000,73.076,100000,1.250e-5,-,1
+integral_nd,qmc_r_sequence,d2,100000,19.219,100000,3.791e-6,-,1
+integral_nd,grid_midpoint,d2,100000,0.000,99856,8.237e-6,316^2,1
+integral_nd,monte_carlo,d2,1000000,29.458,1000000,7.564e-4,-,1
+integral_nd,mc_antithetic,d2,1000000,0.000,1000000,8.051e-4,-,1
+integral_nd,qmc_halton,d2,1000000,93.166,1000000,9.375e-7,-,1
+integral_nd,qmc_r_sequence,d2,1000000,17.632,1000000,6.529e-7,-,1
+integral_nd,grid_midpoint,d2,1000000,0.000,1000000,8.225e-7,1000^2,1
+integral_nd,monte_carlo,d4,1000,60.215,1000,4.046e-2,-,1
+integral_nd,mc_antithetic,d4,1000,0.000,1000,3.774e-2,-,1
+integral_nd,qmc_halton,d4,1000,97.255,1000,5.097e-3,-,1
+integral_nd,qmc_r_sequence,d4,1000,46.219,1000,4.315e-3,-,1
+integral_nd,grid_midpoint,d4,1000,0.000,625,6.824e-2,5^4,1
+integral_nd,monte_carlo,d4,10000,58.278,10000,8.547e-3,-,1
+integral_nd,mc_antithetic,d4,10000,0.000,10000,1.779e-2,-,1
+integral_nd,qmc_halton,d4,10000,104.201,10000,3.150e-4,-,1
+integral_nd,qmc_r_sequence,d4,10000,37.883,10000,2.053e-4,-,1
+integral_nd,grid_midpoint,d4,10000,0.000,10000,1.660e-2,10^4,1
+integral_nd,monte_carlo,d4,100000,53.442,100000,2.815e-3,-,1
+integral_nd,mc_antithetic,d4,100000,0.000,100000,5.238e-3,-,1
+integral_nd,qmc_halton,d4,100000,117.214,100000,3.557e-5,-,1
+integral_nd,qmc_r_sequence,d4,100000,40.500,100000,3.997e-5,-,1
+integral_nd,grid_midpoint,d4,100000,0.000,83521,5.710e-3,17^4,1
+integral_nd,monte_carlo,d4,1000000,60.512,1000000,1.040e-3,-,1
+integral_nd,mc_antithetic,d4,1000000,0.000,1000000,1.814e-3,-,1
+integral_nd,qmc_halton,d4,1000000,128.594,1000000,2.483e-6,-,1
+integral_nd,qmc_r_sequence,d4,1000000,37.532,1000000,6.681e-6,-,1
+integral_nd,grid_midpoint,d4,1000000,0.000,923521,1.713e-3,31^4,1
+integral_nd,monte_carlo,d8,1000,98.485,1000,4.446e-2,-,1
+integral_nd,mc_antithetic,d8,1000,0.000,1000,7.429e-2,-,1
+integral_nd,qmc_halton,d8,1000,137.032,1000,2.678e-2,-,1
+integral_nd,qmc_r_sequence,d8,1000,88.488,1000,2.369e-2,-,1
+integral_nd,grid_midpoint,d8,1000,0.000,256,1.317e0,2^8,1
+integral_nd,monte_carlo,d8,10000,93.066,10000,2.065e-2,-,1
+integral_nd,mc_antithetic,d8,10000,0.000,10000,2.549e-2,-,1
+integral_nd,qmc_halton,d8,10000,161.848,10000,3.785e-3,-,1
+integral_nd,qmc_r_sequence,d8,10000,91.988,10000,2.190e-3,-,1
+integral_nd,grid_midpoint,d8,10000,0.000,6561,4.462e-1,3^8,1
+integral_nd,monte_carlo,d8,100000,94.075,100000,4.847e-3,-,1
+integral_nd,mc_antithetic,d8,100000,0.000,100000,1.181e-2,-,1
+integral_nd,qmc_halton,d8,100000,178.358,100000,4.557e-4,-,1
+integral_nd,qmc_r_sequence,d8,100000,85.035,100000,5.469e-4,-,1
+integral_nd,grid_midpoint,d8,100000,0.000,65536,2.296e-1,4^8,1
+integral_nd,monte_carlo,d8,1000000,90.739,1000000,2.398e-3,-,1
+integral_nd,mc_antithetic,d8,1000000,0.000,1000000,2.698e-3,-,1
+integral_nd,qmc_halton,d8,1000000,245.353,1000000,7.314e-5,-,1
+integral_nd,qmc_r_sequence,d8,1000000,90.236,1000000,5.000e-5,-,1
+integral_nd,grid_midpoint,d8,1000000,0.000,390625,1.411e-1,5^8,1
+integral_nd,monte_carlo,d16,1000,169.904,1000,9.978e-2,-,1
+integral_nd,mc_antithetic,d16,1000,0.000,1000,1.125e-1,-,1
+integral_nd,qmc_halton,d16,1000,230.099,1000,1.872e-1,-,1
+integral_nd,qmc_r_sequence,d16,1000,169.132,1000,1.039e-1,-,1
+integral_nd,grid_midpoint,d16,1000,0.000,0,NaN,< 2 точек на ось,1
+integral_nd,monte_carlo,d16,10000,176.028,10000,3.614e-2,-,1
+integral_nd,mc_antithetic,d16,10000,0.000,10000,4.318e-2,-,1
+integral_nd,qmc_halton,d16,10000,260.210,10000,4.729e-2,-,1
+integral_nd,qmc_r_sequence,d16,10000,171.605,10000,2.618e-2,-,1
+integral_nd,grid_midpoint,d16,10000,0.000,0,NaN,< 2 точек на ось,1
+integral_nd,monte_carlo,d16,100000,172.598,100000,1.104e-2,-,1
+integral_nd,mc_antithetic,d16,100000,0.000,100000,2.233e-2,-,1
+integral_nd,qmc_halton,d16,100000,294.847,100000,6.125e-3,-,1
+integral_nd,qmc_r_sequence,d16,100000,177.844,100000,7.580e-3,-,1
+integral_nd,grid_midpoint,d16,100000,0.000,65536,4.366e0,2^16,1
+integral_nd,monte_carlo,d16,1000000,216.865,1000000,3.223e-3,-,1
+integral_nd,mc_antithetic,d16,1000000,0.000,1000000,6.893e-3,-,1
+integral_nd,qmc_halton,d16,1000000,376.010,1000000,9.396e-4,-,1
+integral_nd,qmc_r_sequence,d16,1000000,176.128,1000000,1.059e-3,-,1
+integral_nd,grid_midpoint,d16,1000000,0.000,65536,4.366e0,2^16,1
+runge,equispaced,polynomial,5,0.000,5,4.384e-1,-,1
+runge,chebyshev,polynomial,5,0.000,5,4.020e-1,-,1
+runge,cubic_spline,equispaced,5,0.000,5,2.793e-1,-,1
+runge,equispaced,polynomial,9,0.000,9,1.045e0,-,1
+runge,chebyshev,polynomial,9,0.000,9,1.708e-1,-,1
+runge,cubic_spline,equispaced,9,0.000,9,5.607e-2,-,1
+runge,equispaced,polynomial,13,0.000,13,3.663e0,-,1
+runge,chebyshev,polynomial,13,0.000,13,6.922e-2,-,1
+runge,cubic_spline,equispaced,13,0.000,13,6.909e-3,-,1
+runge,equispaced,polynomial,17,0.000,17,1.439e1,-,1
+runge,chebyshev,polynomial,17,0.000,17,3.261e-2,-,1
+runge,cubic_spline,equispaced,17,0.000,17,3.745e-3,-,1
+runge,equispaced,polynomial,21,0.000,21,5.982e1,-,1
+runge,chebyshev,polynomial,21,0.000,21,1.533e-2,-,1
+runge,cubic_spline,equispaced,21,0.000,21,3.183e-3,-,1
+runge,equispaced,polynomial,31,0.000,31,2.388e3,-,1
+runge,chebyshev,polynomial,31,0.000,31,2.062e-3,-,1
+runge,cubic_spline,equispaced,31,0.000,31,8.244e-4,-,1
+runge,equispaced,polynomial,41,0.000,41,1.046e5,-,1
+runge,chebyshev,polynomial,41,0.000,41,2.895e-4,-,1
+runge,cubic_spline,equispaced,41,0.000,41,2.780e-4,-,1
+table,linear,tanh,17,0.000,17,1.306e-1,68 B,1
+table,hermite,tanh,17,0.000,17,1.810e-2,136 B,1
+table,linear,tanh,33,0.000,33,3.269e-2,132 B,1
+table,hermite,tanh,33,0.000,33,1.382e-3,264 B,1
+table,linear,tanh,65,0.000,65,9.089e-3,260 B,1
+table,hermite,tanh,65,0.000,65,9.926e-5,520 B,1
+table,linear,tanh,129,0.000,129,2.336e-3,516 B,1
+table,hermite,tanh,129,0.000,129,6.911e-6,1032 B,1
+table,linear,tanh,257,0.000,257,5.874e-4,1028 B,1
+table,hermite,tanh,257,0.000,257,1.179e-6,2056 B,1
+table,linear,tanh,513,0.000,513,1.471e-4,2052 B,1
+table,hermite,tanh,513,0.000,513,1.190e-6,4104 B,1
+table,linear,tanh,1025,0.000,1025,3.708e-5,4100 B,1
+table,hermite,tanh,1025,0.000,1025,1.192e-6,8200 B,1
+table,linear,tanh,4097,0.000,4097,2.864e-6,16388 B,1
+table,hermite,tanh,4097,0.000,4097,1.194e-6,32776 B,1
+table,linear,tanh,16385,0.000,16385,1.190e-6,65540 B,1
+table,hermite,tanh,16385,0.000,16385,1.192e-6,131080 B,1
+min_1d,golden_section,x^4-3x^3+2,1,0.000,43,1.571e-9,-,1
+min_1d,brent,x^4-3x^3+2,1,0.000,15,3.973e-9,-,1
+min_1d,newton,x^4-3x^3+2,1,0.000,12,4.441e-16,-,1
+min_nd,random_search,rosenbrock_d2,2,1583739.000,0,7.676e-4,-,1
+min_nd,nelder_mead,rosenbrock_d2,2,5660.000,68,8.661e-7,-,1
+min_nd,evolution_strategy,rosenbrock_d2,2,1192365.000,12747,9.676e-7,-,1
+min_nd,adam_with_gradient,rosenbrock_d2,2,728065.000,9051,9.949e-7,-,1
+min_nd,random_search,rosenbrock_d10,10,4322310.000,0,2.133e3,-,1
+min_nd,nelder_mead,rosenbrock_d10,10,621014.000,2969,9.114e-7,-,1
+min_nd,evolution_strategy,rosenbrock_d10,10,55408387.000,0,2.130e-5,-,1
+min_nd,adam_with_gradient,rosenbrock_d10,10,1044197.000,9489,9.986e-7,-,1
+min_nd,random_search,ellipsoid_k1e6_d10,10,22705946.000,0,2.909e4,-,1
+min_nd,nelder_mead,ellipsoid_k1e6_d10,10,1637118.000,5443,7.355e-7,-,1
+min_nd,evolution_strategy,ellipsoid_k1e6_d10,10,74662053.000,0,5.976e0,-,1
+min_nd,adam_with_gradient,ellipsoid_k1e6_d10,10,59511.000,227,6.263e-7,-,1
+min_nd,random_search,sphere_d10,10,3624423.000,0,8.298e0,-,1
+min_nd,nelder_mead,sphere_d10,10,135694.000,704,8.827e-7,-,1
+min_nd,evolution_strategy,sphere_d10,10,370554.000,1225,8.259e-7,-,1
+min_nd,random_search,rastrigin_d10,10,38265928.000,0,5.633e1,-,1
+min_nd,nelder_mead,rastrigin_d10,10,27590611.000,0,3.980e1,-,1
+min_nd,evolution_strategy,rastrigin_d10,10,70948893.000,0,1.791e1,-,1

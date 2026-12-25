@@ -1,0 +1,9 @@
+[package]
+name = "autotune"
+description = "Autotuner for integer parameters with noisy, expensive cost: Halton start + Nelder–Mead with memo"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+numeric = { path = "../numeric" }

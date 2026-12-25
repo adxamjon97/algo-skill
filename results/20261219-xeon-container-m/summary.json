@@ -1,0 +1,1039 @@
+{
+ "run": "20261219-xeon-container-m",
+ "info": "cpu=Intel(R) Xeon(R) Processor @ 2.10GHz\nthreads=4\navx2=true\navx512f=true\nlab_hybrid RADIX_MIN_N=1024 PRESORTED_INSERTION_MAX_N=512\n",
+ "matrix": {
+  "64": [
+   {
+    "key": "rust/packed_6x16",
+    "gflops": 42.363,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "rust/packed_threads",
+    "gflops": 42.054,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "rust/matrixmultiply",
+    "gflops": 28.229,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "rust/strassen",
+    "gflops": 25.869,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "c/blocked64",
+    "gflops": 22.694,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "c/ikj",
+    "gflops": 22.638,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "rust/blocked64",
+    "gflops": 17.418,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "rust/ikj",
+    "gflops": 16.853,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "rust/transposed",
+    "gflops": 16.717,
+    "rel_err": 7.885e-08
+   },
+   {
+    "key": "rust/recursive",
+    "gflops": 13.784,
+    "rel_err": 1.384e-07
+   },
+   {
+    "key": "go/ikj",
+    "gflops": 4.307,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "go/blocked64_goroutines",
+    "gflops": 3.554,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "go/blocked64",
+    "gflops": 3.476,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "go/naive_ijk",
+    "gflops": 2.117,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "c/naive_ijk",
+    "gflops": 1.977,
+    "rel_err": 1.505e-07
+   },
+   {
+    "key": "rust/naive_ijk",
+    "gflops": 1.512,
+    "rel_err": 1.505e-07
+   }
+  ],
+  "512": [
+   {
+    "key": "rust/packed_threads",
+    "gflops": 108.509,
+    "rel_err": 2.865e-07
+   },
+   {
+    "key": "rust/packed_6x16",
+    "gflops": 72.464,
+    "rel_err": 2.865e-07
+   },
+   {
+    "key": "rust/matrixmultiply",
+    "gflops": 55.39,
+    "rel_err": 2.865e-07
+   },
+   {
+    "key": "rust/strassen",
+    "gflops": 50.679,
+    "rel_err": 2.865e-07
+   },
+   {
+    "key": "rust/ikj",
+    "gflops": 18.392,
+    "rel_err": 4.006e-07
+   },
+   {
+    "key": "c/ikj",
+    "gflops": 16.003,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "rust/transposed",
+    "gflops": 14.839,
+    "rel_err": 1.535e-07
+   },
+   {
+    "key": "c/blocked64",
+    "gflops": 13.513,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "rust/blocked64",
+    "gflops": 11.739,
+    "rel_err": 4.006e-07
+   },
+   {
+    "key": "rust/recursive",
+    "gflops": 9.807,
+    "rel_err": 4.006e-07
+   },
+   {
+    "key": "go/blocked64_goroutines",
+    "gflops": 9.636,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "go/ikj",
+    "gflops": 5.294,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "go/blocked64",
+    "gflops": 3.574,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "rust/naive_ijk",
+    "gflops": 1.816,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "go/naive_ijk",
+    "gflops": 1.811,
+    "rel_err": 4.021e-07
+   },
+   {
+    "key": "c/naive_ijk",
+    "gflops": 1.767,
+    "rel_err": 4.021e-07
+   }
+  ],
+  "1024": [
+   {
+    "key": "rust/packed_threads",
+    "gflops": 149.119,
+    "rel_err": 2.903e-07
+   },
+   {
+    "key": "rust/matrixmultiply",
+    "gflops": 49.218,
+    "rel_err": 2.903e-07
+   },
+   {
+    "key": "rust/packed_6x16",
+    "gflops": 48.015,
+    "rel_err": 2.903e-07
+   },
+   {
+    "key": "rust/strassen",
+    "gflops": 40.676,
+    "rel_err": 5.838e-07
+   },
+   {
+    "key": "c/blocked64",
+    "gflops": 14.607,
+    "rel_err": 5.786e-07
+   },
+   {
+    "key": "c/ikj",
+    "gflops": 12.325,
+    "rel_err": 5.786e-07
+   },
+   {
+    "key": "rust/recursive",
+    "gflops": 10.709,
+    "rel_err": 5.762e-07
+   },
+   {
+    "key": "rust/ikj",
+    "gflops": 10.614,
+    "rel_err": 5.762e-07
+   },
+   {
+    "key": "rust/blocked64",
+    "gflops": 10.331,
+    "rel_err": 5.762e-07
+   },
+   {
+    "key": "rust/transposed",
+    "gflops": 10.319,
+    "rel_err": 2.102e-07
+   },
+   {
+    "key": "go/blocked64_goroutines",
+    "gflops": 8.823,
+    "rel_err": 5.786e-07
+   },
+   {
+    "key": "go/ikj",
+    "gflops": 4.028,
+    "rel_err": 5.786e-07
+   },
+   {
+    "key": "go/blocked64",
+    "gflops": 2.815,
+    "rel_err": 5.786e-07
+   }
+  ],
+  "2048": [
+   {
+    "key": "rust/packed_threads",
+    "gflops": 141.886,
+    "rel_err": 2.905e-07
+   },
+   {
+    "key": "rust/matrixmultiply",
+    "gflops": 53.294,
+    "rel_err": 2.905e-07
+   },
+   {
+    "key": "rust/strassen",
+    "gflops": 42.401,
+    "rel_err": 1.171e-06
+   },
+   {
+    "key": "rust/packed_6x16",
+    "gflops": 40.351,
+    "rel_err": 2.905e-07
+   },
+   {
+    "key": "c/blocked64",
+    "gflops": 12.798,
+    "rel_err": 8.144e-07
+   },
+   {
+    "key": "rust/blocked64",
+    "gflops": 10.613,
+    "rel_err": 8.106e-07
+   },
+   {
+    "key": "go/blocked64_goroutines",
+    "gflops": 9.81,
+    "rel_err": 8.144e-07
+   },
+   {
+    "key": "rust/recursive",
+    "gflops": 8.657,
+    "rel_err": 8.106e-07
+   },
+   {
+    "key": "go/blocked64",
+    "gflops": 3.061,
+    "rel_err": 8.144e-07
+   }
+  ],
+  "4096": [
+   {
+    "key": "rust/packed_threads",
+    "gflops": 164.439,
+    "rel_err": 2.98e-07
+   },
+   {
+    "key": "rust/strassen",
+    "gflops": 54.019,
+    "rel_err": 2.331e-06
+   },
+   {
+    "key": "rust/matrixmultiply",
+    "gflops": 48.036,
+    "rel_err": 2.98e-07
+   },
+   {
+    "key": "rust/packed_6x16",
+    "gflops": 47.676,
+    "rel_err": 2.98e-07
+   }
+  ],
+  "tune_best": "kc384_mc72_nc4096"
+ },
+ "linalg": {
+  "dense": [
+   {
+    "algo": "lu",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "87683",
+    "iters": "1",
+    "error": "9.522e-16"
+   },
+   {
+    "algo": "cholesky",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "68383",
+    "iters": "1",
+    "error": "6.502e-16"
+   },
+   {
+    "algo": "cg",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "50713",
+    "iters": "32",
+    "error": "6.667e-9"
+   },
+   {
+    "algo": "pcg_jacobi",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "48957",
+    "iters": "31",
+    "error": "9.995e-9"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "226544",
+    "iters": "44",
+    "error": "1.603e-9"
+   },
+   {
+    "algo": "jacobi",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "784353",
+    "iters": "0",
+    "error": "1.846e64"
+   },
+   {
+    "algo": "kaczmarz",
+    "case": "kappa14",
+    "n": "100",
+    "ns": "3145668",
+    "iters": "524",
+    "error": "9.412e-9"
+   },
+   {
+    "algo": "lu",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "89490",
+    "iters": "1",
+    "error": "2.142e-14"
+   },
+   {
+    "algo": "cholesky",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "74682",
+    "iters": "1",
+    "error": "1.915e-14"
+   },
+   {
+    "algo": "cg",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "246535",
+    "iters": "144",
+    "error": "1.732e-9"
+   },
+   {
+    "algo": "pcg_jacobi",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "224060",
+    "iters": "143",
+    "error": "3.726e-9"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "7980295",
+    "iters": "0",
+    "error": "7.259e-7"
+   },
+   {
+    "algo": "jacobi",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "824146",
+    "iters": "0",
+    "error": "3.601e86"
+   },
+   {
+    "algo": "kaczmarz",
+    "case": "kappa1300",
+    "n": "100",
+    "ns": "11544468",
+    "iters": "0",
+    "error": "3.339e-1"
+   },
+   {
+    "algo": "lu",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "3169016",
+    "iters": "1",
+    "error": "1.725e-15"
+   },
+   {
+    "algo": "cholesky",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "2127917",
+    "iters": "1",
+    "error": "1.114e-15"
+   },
+   {
+    "algo": "cg",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "745567",
+    "iters": "34",
+    "error": "8.025e-9"
+   },
+   {
+    "algo": "pcg_jacobi",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "1061083",
+    "iters": "34",
+    "error": "8.273e-9"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "1975086",
+    "iters": "40",
+    "error": "1.633e-9"
+   },
+   {
+    "algo": "jacobi",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "5097181",
+    "iters": "0",
+    "error": "1.758e69"
+   },
+   {
+    "algo": "kaczmarz",
+    "case": "kappa14",
+    "n": "300",
+    "ns": "28902728",
+    "iters": "520",
+    "error": "9.502e-9"
+   },
+   {
+    "algo": "lu",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "2077738",
+    "iters": "1",
+    "error": "5.089e-14"
+   },
+   {
+    "algo": "cholesky",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "1181191",
+    "iters": "1",
+    "error": "3.702e-14"
+   },
+   {
+    "algo": "cg",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "5502105",
+    "iters": "293",
+    "error": "9.296e-9"
+   },
+   {
+    "algo": "pcg_jacobi",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "6355370",
+    "iters": "291",
+    "error": "8.796e-9"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "65564835",
+    "iters": "0",
+    "error": "4.488e-7"
+   },
+   {
+    "algo": "jacobi",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "5114372",
+    "iters": "0",
+    "error": "4.785e91"
+   },
+   {
+    "algo": "kaczmarz",
+    "case": "kappa1300",
+    "n": "300",
+    "ns": "109693480",
+    "iters": "0",
+    "error": "4.147e-1"
+   },
+   {
+    "algo": "lu",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "125740933",
+    "iters": "1",
+    "error": "3.077e-15"
+   },
+   {
+    "algo": "cholesky",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "76852627",
+    "iters": "1",
+    "error": "1.870e-15"
+   },
+   {
+    "algo": "cg",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "13113439",
+    "iters": "35",
+    "error": "7.795e-9"
+   },
+   {
+    "algo": "pcg_jacobi",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "13125409",
+    "iters": "35",
+    "error": "7.980e-9"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "23320426",
+    "iters": "40",
+    "error": "2.845e-9"
+   },
+   {
+    "algo": "jacobi",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "109543671",
+    "iters": "0",
+    "error": "2.496e70"
+   },
+   {
+    "algo": "kaczmarz",
+    "case": "kappa14",
+    "n": "1000",
+    "ns": "396473294",
+    "iters": "516",
+    "error": "9.139e-9"
+   },
+   {
+    "algo": "lu",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "136841952",
+    "iters": "1",
+    "error": "8.158e-14"
+   },
+   {
+    "algo": "cholesky",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "101386771",
+    "iters": "1",
+    "error": "5.748e-14"
+   },
+   {
+    "algo": "cg",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "138456517",
+    "iters": "333",
+    "error": "9.856e-9"
+   },
+   {
+    "algo": "pcg_jacobi",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "136449803",
+    "iters": "333",
+    "error": "9.006e-9"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "1047367177",
+    "iters": "0",
+    "error": "5.312e-7"
+   },
+   {
+    "algo": "jacobi",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "98600693",
+    "iters": "0",
+    "error": "8.352e92"
+   },
+   {
+    "algo": "kaczmarz",
+    "case": "kappa1300",
+    "n": "1000",
+    "ns": "1427871605",
+    "iters": "0",
+    "error": "3.878e-1"
+   }
+  ],
+  "poisson": [
+   {
+    "algo": "jacobi",
+    "case": "grid31",
+    "ns": "18002817",
+    "iters": "3772"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "grid31",
+    "ns": "22213991",
+    "iters": "1888"
+   },
+   {
+    "algo": "sor_opt",
+    "case": "grid31",
+    "ns": "1408512",
+    "iters": "120"
+   },
+   {
+    "algo": "cg",
+    "case": "grid31",
+    "ns": "327514",
+    "iters": "95"
+   },
+   {
+    "algo": "multigrid",
+    "case": "grid31",
+    "ns": "123910",
+    "iters": "7"
+   },
+   {
+    "algo": "jacobi",
+    "case": "grid63",
+    "ns": "308628862",
+    "iters": "15092"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "grid63",
+    "ns": "452412291",
+    "iters": "7548"
+   },
+   {
+    "algo": "sor_opt",
+    "case": "grid63",
+    "ns": "13465511",
+    "iters": "244"
+   },
+   {
+    "algo": "cg",
+    "case": "grid63",
+    "ns": "2846615",
+    "iters": "190"
+   },
+   {
+    "algo": "multigrid",
+    "case": "grid63",
+    "ns": "557241",
+    "iters": "7"
+   },
+   {
+    "algo": "jacobi",
+    "case": "grid127",
+    "ns": "5157449715",
+    "iters": "60352"
+   },
+   {
+    "algo": "gauss_seidel",
+    "case": "grid127",
+    "ns": "7358415793",
+    "iters": "30176"
+   },
+   {
+    "algo": "sor_opt",
+    "case": "grid127",
+    "ns": "118229625",
+    "iters": "496"
+   },
+   {
+    "algo": "cg",
+    "case": "grid127",
+    "ns": "23293297",
+    "iters": "378"
+   },
+   {
+    "algo": "multigrid",
+    "case": "grid127",
+    "ns": "2417611",
+    "iters": "7"
+   },
+   {
+    "algo": "sor_opt",
+    "case": "grid255",
+    "ns": "1005129686",
+    "iters": "1008"
+   },
+   {
+    "algo": "cg",
+    "case": "grid255",
+    "ns": "230939154",
+    "iters": "733"
+   },
+   {
+    "algo": "multigrid",
+    "case": "grid255",
+    "ns": "11260879",
+    "iters": "7"
+   },
+   {
+    "algo": "sor_opt",
+    "case": "grid511",
+    "ns": "8547816157",
+    "iters": "2040"
+   },
+   {
+    "algo": "cg",
+    "case": "grid511",
+    "ns": "2447149996",
+    "iters": "1448"
+   },
+   {
+    "algo": "multigrid",
+    "case": "grid511",
+    "ns": "56410698",
+    "iters": "7"
+   },
+   {
+    "algo": "multigrid",
+    "case": "grid1023",
+    "ns": "277206817",
+    "iters": "7"
+   }
+  ],
+  "rsvd": [
+   {
+    "algo": "l10_q0",
+    "case": "fast_decay",
+    "ns": "7408453",
+    "error": "1.487e0",
+    "mem": "2.2%"
+   },
+   {
+    "algo": "l10_q1",
+    "case": "fast_decay",
+    "ns": "13106809",
+    "error": "1.087e0",
+    "mem": "2.2%"
+   },
+   {
+    "algo": "l10_q2",
+    "case": "fast_decay",
+    "ns": "19169202",
+    "error": "1.037e0",
+    "mem": "2.2%"
+   },
+   {
+    "algo": "l20_q0",
+    "case": "fast_decay",
+    "ns": "13059245",
+    "error": "2.149e0",
+    "mem": "4.5%"
+   },
+   {
+    "algo": "l20_q1",
+    "case": "fast_decay",
+    "ns": "24323633",
+    "error": "1.088e0",
+    "mem": "4.5%"
+   },
+   {
+    "algo": "l20_q2",
+    "case": "fast_decay",
+    "ns": "37495447",
+    "error": "1.040e0",
+    "mem": "4.5%"
+   },
+   {
+    "algo": "l50_q0",
+    "case": "fast_decay",
+    "ns": "35317988",
+    "error": "3.322e0",
+    "mem": "11.2%"
+   },
+   {
+    "algo": "l50_q1",
+    "case": "fast_decay",
+    "ns": "74656359",
+    "error": "1.150e0",
+    "mem": "11.2%"
+   },
+   {
+    "algo": "l50_q2",
+    "case": "fast_decay",
+    "ns": "85793276",
+    "error": "1.046e0",
+    "mem": "11.2%"
+   },
+   {
+    "algo": "l10_q0",
+    "case": "slow_decay",
+    "ns": "7961445",
+    "error": "1.193e0",
+    "mem": "2.2%"
+   },
+   {
+    "algo": "l10_q1",
+    "case": "slow_decay",
+    "ns": "12497653",
+    "error": "1.025e0",
+    "mem": "2.2%"
+   },
+   {
+    "algo": "l10_q2",
+    "case": "slow_decay",
+    "ns": "17514267",
+    "error": "1.009e0",
+    "mem": "2.2%"
+   },
+   {
+    "algo": "l20_q0",
+    "case": "slow_decay",
+    "ns": "12839162",
+    "error": "1.245e0",
+    "mem": "4.5%"
+   },
+   {
+    "algo": "l20_q1",
+    "case": "slow_decay",
+    "ns": "23892588",
+    "error": "1.037e0",
+    "mem": "4.5%"
+   },
+   {
+    "algo": "l20_q2",
+    "case": "slow_decay",
+    "ns": "34029589",
+    "error": "1.011e0",
+    "mem": "4.5%"
+   },
+   {
+    "algo": "l50_q0",
+    "case": "slow_decay",
+    "ns": "30661412",
+    "error": "1.278e0",
+    "mem": "11.2%"
+   },
+   {
+    "algo": "l50_q1",
+    "case": "slow_decay",
+    "ns": "60149936",
+    "error": "1.051e0",
+    "mem": "11.2%"
+   },
+   {
+    "algo": "l50_q2",
+    "case": "slow_decay",
+    "ns": "89154710",
+    "error": "1.020e0",
+    "mem": "11.2%"
+   }
+  ],
+  "sketch": [
+   {
+    "task": "count_distinct",
+    "algo": "hll_p10",
+    "n": "1000",
+    "ns": "6",
+    "error": "1.753e-2",
+    "mem": "1024 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p14",
+    "n": "1000",
+    "ns": "5",
+    "error": "4.392e-3",
+    "mem": "16384 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hashset",
+    "n": "1000",
+    "ns": "37",
+    "error": "0.000e0",
+    "mem": "18432 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p10",
+    "n": "100000",
+    "ns": "4",
+    "error": "2.040e-2",
+    "mem": "1024 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p14",
+    "n": "100000",
+    "ns": "5",
+    "error": "9.782e-3",
+    "mem": "16384 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hashset",
+    "n": "100000",
+    "ns": "22",
+    "error": "0.000e0",
+    "mem": "1179648 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p10",
+    "n": "1000000",
+    "ns": "3",
+    "error": "3.614e-2",
+    "mem": "1024 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p14",
+    "n": "1000000",
+    "ns": "3",
+    "error": "1.095e-2",
+    "mem": "16384 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hashset",
+    "n": "1000000",
+    "ns": "72",
+    "error": "0.000e0",
+    "mem": "18874368 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p10",
+    "n": "10000000",
+    "ns": "3",
+    "error": "1.596e-2",
+    "mem": "1024 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hll_p14",
+    "n": "10000000",
+    "ns": "3",
+    "error": "5.708e-3",
+    "mem": "16384 B"
+   },
+   {
+    "task": "count_distinct",
+    "algo": "hashset",
+    "n": "10000000",
+    "ns": "115",
+    "error": "0.000e0",
+    "mem": "150994944 B"
+   },
+   {
+    "task": "membership",
+    "algo": "bloom_4bit_k3",
+    "n": "1000000",
+    "ns": "10",
+    "error": "1.473e-1",
+    "mem": "500000 B"
+   },
+   {
+    "task": "membership",
+    "algo": "bloom_8bit_k6",
+    "n": "1000000",
+    "ns": "19",
+    "error": "2.148e-2",
+    "mem": "1000000 B"
+   },
+   {
+    "task": "membership",
+    "algo": "bloom_10bit_k7",
+    "n": "1000000",
+    "ns": "23",
+    "error": "8.152e-3",
+    "mem": "1250000 B"
+   },
+   {
+    "task": "membership",
+    "algo": "bloom_16bit_k11",
+    "n": "1000000",
+    "ns": "53",
+    "error": "4.560e-4",
+    "mem": "2000000 B"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+[package]
+name = "lab"
+description = "algo-skill bench runner: writes one CSV per task (same columns for Rust, C, C++, asm and Go)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+sorting = { path = "../sorting" }
+search = { path = "../search" }
+graphs = { path = "../graphs" }
+matrix = { path = "../matrix" }
+linalg = { path = "../linalg" }
+numeric = { path = "../numeric" }
+complexity = { path = "../complexity" }
+autotune = { path = "../autotune" }
+reconstruct = { path = "../reconstruct" }
+numtheory = { path = "../numtheory" }
+closedform = { path = "../closedform" }
+classic = { path = "../classic" }
+lookup = { path = "../lookup" }
+num-bigint = "0.4"
+num-traits = "0.2"

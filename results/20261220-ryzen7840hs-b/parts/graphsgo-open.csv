@@ -1,0 +1,10 @@
+task,lang,algo,map,size,ns_per_query,expanded_avg,peak_open_max,cost_ratio_max,mem,samples
+graphs,go,astar,open,1024,2330372.0,15269.2,0,1.0000,12 B/cell + heap,11
+graphs,go,astar,open,256,117303.0,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar,open,64,4581.1,93.4,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,open,1024,1876674.2,15269.2,0,1.0000,12 B/cell + heap,14
+graphs,go,astar_bu,open,256,92710.0,1017.5,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_bu,open,64,4896.1,93.4,0,1.0000,12 B/cell + heap,15
+graphs,go,astar_padded,open,1024,1700403.8,15269.2,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,open,256,88761.4,1017.5,0,1.0000,8 B/cell + bordered map copy + heap,15
+graphs,go,astar_padded,open,64,4485.2,93.4,0,1.0000,8 B/cell + bordered map copy + heap,15

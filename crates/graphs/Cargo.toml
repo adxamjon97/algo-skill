@@ -1,0 +1,12 @@
+[package]
+name = "graphs"
+description = "algo-skill stage 2: grid path finding (BFS, Dijkstra, A*, weighted A*, bidirectional, JPS, D* Lite) in Rust and C"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+lab-core = { path = "../lab-core" }
+
+[build-dependencies]
+cc = "1"

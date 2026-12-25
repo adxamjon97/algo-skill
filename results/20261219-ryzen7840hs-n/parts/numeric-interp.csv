@@ -1,0 +1,40 @@
+task,algo,case,n,ns,evals,error,mem,samples
+runge,equispaced,polynomial,5,0.000,5,4.384e-1,-,1
+runge,chebyshev,polynomial,5,0.000,5,4.020e-1,-,1
+runge,cubic_spline,equispaced,5,0.000,5,2.793e-1,-,1
+runge,equispaced,polynomial,9,0.000,9,1.045e0,-,1
+runge,chebyshev,polynomial,9,0.000,9,1.708e-1,-,1
+runge,cubic_spline,equispaced,9,0.000,9,5.607e-2,-,1
+runge,equispaced,polynomial,13,0.000,13,3.663e0,-,1
+runge,chebyshev,polynomial,13,0.000,13,6.922e-2,-,1
+runge,cubic_spline,equispaced,13,0.000,13,6.909e-3,-,1
+runge,equispaced,polynomial,17,0.000,17,1.439e1,-,1
+runge,chebyshev,polynomial,17,0.000,17,3.261e-2,-,1
+runge,cubic_spline,equispaced,17,0.000,17,3.745e-3,-,1
+runge,equispaced,polynomial,21,0.000,21,5.982e1,-,1
+runge,chebyshev,polynomial,21,0.000,21,1.533e-2,-,1
+runge,cubic_spline,equispaced,21,0.000,21,3.183e-3,-,1
+runge,equispaced,polynomial,31,0.000,31,2.388e3,-,1
+runge,chebyshev,polynomial,31,0.000,31,2.062e-3,-,1
+runge,cubic_spline,equispaced,31,0.000,31,8.244e-4,-,1
+runge,equispaced,polynomial,41,0.000,41,1.046e5,-,1
+runge,chebyshev,polynomial,41,0.000,41,2.895e-4,-,1
+runge,cubic_spline,equispaced,41,0.000,41,2.780e-4,-,1
+table,linear,tanh,17,0.000,17,1.306e-1,68 B,1
+table,hermite,tanh,17,0.000,17,1.810e-2,136 B,1
+table,linear,tanh,33,0.000,33,3.269e-2,132 B,1
+table,hermite,tanh,33,0.000,33,1.382e-3,264 B,1
+table,linear,tanh,65,0.000,65,9.089e-3,260 B,1
+table,hermite,tanh,65,0.000,65,9.926e-5,520 B,1
+table,linear,tanh,129,0.000,129,2.336e-3,516 B,1
+table,hermite,tanh,129,0.000,129,6.911e-6,1032 B,1
+table,linear,tanh,257,0.000,257,5.874e-4,1028 B,1
+table,hermite,tanh,257,0.000,257,1.179e-6,2056 B,1
+table,linear,tanh,513,0.000,513,1.471e-4,2052 B,1
+table,hermite,tanh,513,0.000,513,1.190e-6,4104 B,1
+table,linear,tanh,1025,0.000,1025,3.708e-5,4100 B,1
+table,hermite,tanh,1025,0.000,1025,1.192e-6,8200 B,1
+table,linear,tanh,4097,0.000,4097,2.864e-6,16388 B,1
+table,hermite,tanh,4097,0.000,4097,1.194e-6,32776 B,1
+table,linear,tanh,16385,0.000,16385,1.190e-6,65540 B,1
+table,hermite,tanh,16385,0.000,16385,1.192e-6,131080 B,1

@@ -20,5 +20,5 @@ numtheory = { path = "../numtheory" }
 closedform = { path = "../closedform" }
 classic = { path = "../classic" }
 lookup = { path = "../lookup" }
-num-bigint = "0.4"
+num-bigint = "0.5"
 num-traits = "0.2"

@@ -1,0 +1,15 @@
+way,rows,ms,start_mb,peak_mb,foreign_cores
+selection only,200000,525,553,614,0.44
+value table filled in a loop,200000,811,550,682,0.33
+array of structures,200000,822,551,835,0.34
+Выгрузить,200000,14837,590,697,0.38
+selection only,1000000,2613,553,777,0.31
+value table filled in a loop,1000000,5035,555,1078,0.41
+array of structures,1000000,4165,554,1840,1.25
+Выгрузить,1000000,151424,592,909,8.83
+table by a common function (ЗаполнитьЗначенияСвойств),1000,5,542,544,2.35
+table by a common function (ЗаполнитьЗначенияСвойств),5000,125,541,546,15.87
+Выгрузить,5000,122,578,582,15.04
+table by a common function (ЗаполнитьЗначенияСвойств),20000,186,540,556,10.79
+Выгрузить,20000,1767,576,585,15.12
+table by a common function (ЗаполнитьЗначенияСвойств),1000000,5437,542,1064,2.29

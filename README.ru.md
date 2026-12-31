@@ -112,6 +112,7 @@ crates/lab        `lab` — запуск бенчмарков (CSV)
 go/sortlab        сторона Go, те же столбцы CSV
 tools/report.py   CSV → report.html (SVG-графики, точки пересечения) + summary.json
 tools/piecewise_plot.py  CSV `lab piecewise` → графики S(x) (SVG, PNG)
+tools/steps/      таблица «шаг, время, доля» всего пути: Python, Rust, 1С
 scripts/          test.sh, bench.sh, build-dist.sh
 docs/             объяснение каждого этапа (для обучения)
 kb/               база знаний: 99 коротких заметок по темам с тегами, ссылками, формулами и замерами (Obsidian/GitHub)

@@ -31,6 +31,7 @@
   <commonModules>CommonModule.Порции</commonModules>
   <commonModules>CommonModule.ЦеныСервер</commonModules>
   <commonModules>CommonModule.Показатели</commonModules>
+  <commonModules>CommonModule.ДваСпособа</commonModules>
   <commonModules>CommonModule.ПараВариант1</commonModules>
   <commonModules>CommonModule.ПараВариант2</commonModules>
   <commonModules>CommonModule.ДлительныеОперации</commonModules>

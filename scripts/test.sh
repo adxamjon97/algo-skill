@@ -7,4 +7,5 @@ cargo test --release --workspace
 cargo clippy --release --workspace -- -D warnings -A unknown_lints -A clippy::chunks_exact_to_as_chunks
 (cd go/sortlab && gofmt -l . | (! grep .) && go vet ./... && go test ./...)
 python3 -m py_compile tools/report.py
+tools/steps/test.sh
 echo "algo-skill: all tests passed"

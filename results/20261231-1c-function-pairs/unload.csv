@@ -1,0 +1,9 @@
+base_records,rows,column,distinct_values,unload_ms_first,unload_ms_second
+1000000,50000,number,,51,52
+1000000,50000,reference product,31689,5656,6355
+1000000,50000,reference store,few,25,22
+1000000,50000,string article of the product,31689,31,22
+50000,50000,number,,32,37
+50000,50000,reference product,2500 at most,218,231
+50000,50000,reference store,few,27,22
+50000,20000,reference product,2500 at most,76,66

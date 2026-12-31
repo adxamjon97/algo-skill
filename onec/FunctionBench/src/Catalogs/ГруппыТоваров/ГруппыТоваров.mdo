@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd90ed6a-b587-4d28-8417-38c892483ced">
+  <producedTypes>
+    <objectType typeId="6747e137-b061-43bd-87b3-c592ba086e77" valueTypeId="0a738b4a-c7ed-4910-b821-8982c24e8b12"/>
+    <refType typeId="8047cddc-b4bf-46cf-9ed1-5bbb77ef45b1" valueTypeId="dee7fbb0-7d65-45f5-b2f4-a338f99127ab"/>
+    <selectionType typeId="ec59d7b9-3b44-483b-bd17-81ebdbb74f04" valueTypeId="7135137e-1a58-4c38-93c9-c38fb9dd964b"/>
+    <listType typeId="65f70a3e-d634-4828-ac60-490fc400b5d2" valueTypeId="f6c62887-7d03-4e19-bcff-f952e783b324"/>
+    <managerType typeId="51dbaef5-3aa5-4a24-b4f8-ed119719eaa0" valueTypeId="215fd05a-5577-4177-a0d5-b6c48d406d05"/>
+  </producedTypes>
+  <name>ГруппыТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Группы товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ГруппыТоваров.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ГруппыТоваров.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Группа товаров</value>
+  </objectPresentation>
+</mdclass:Catalog>

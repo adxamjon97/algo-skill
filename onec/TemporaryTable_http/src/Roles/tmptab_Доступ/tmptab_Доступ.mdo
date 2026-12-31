@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc859b52-1c4d-46fd-b3b2-1de8cec23954">
+  <name>tmptab_Доступ</name>
+  <synonym>
+    <key>ru</key>
+    <value>AL-31: доступ к HTTP-сервису tmptab</value>
+  </synonym>
+</mdclass:Role>

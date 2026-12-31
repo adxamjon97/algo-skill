@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d8d700f7-c9ed-4df8-b85f-f139773230d9">
+  <producedTypes>
+    <objectType typeId="5e4b0e26-13bf-4970-90ec-baf6b239d036" valueTypeId="688d5e3c-7468-48f6-a78c-b673f7ee57e1"/>
+    <refType typeId="35e974d5-f9b3-4ece-a788-49da70ba67d4" valueTypeId="f6152c6e-9eb4-423d-80c2-4150fd62d8ed"/>
+    <selectionType typeId="51a1aa77-8aeb-43be-a79f-f8bba928089d" valueTypeId="9ff6bbcf-e162-4b73-8c87-fb43be37e788"/>
+    <listType typeId="4d48889f-e646-4d70-a4b8-335eb2b842cc" valueTypeId="f380a051-ec0c-4004-8856-0b8d264761bf"/>
+    <managerType typeId="32eb53be-a215-4103-8ca3-967e60be237c" valueTypeId="d2a12f89-eec2-421f-8b36-9bc23897e8d4"/>
+  </producedTypes>
+  <name>Товары</name>
+  <synonym>
+    <key>ru</key>
+    <value>Товары</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Товары.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Товары.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="36ee87bc-e5f7-44d2-a47a-8a496f99b6a7">
+    <name>Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ГруппыТоваров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </attributes>
+  <attributes uuid="5d4b0ecc-a6b6-4d81-88e4-a9d81995ad42">
+    <name>Артикул</name>
+    <synonym>
+      <key>ru</key>
+      <value>Артикул</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </attributes>
+  <attributes uuid="0404fe03-6281-4430-a86c-f152380a46f6">
+    <name>РозничнаяЦена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Розничная цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Товар</value>
+  </objectPresentation>
+</mdclass:Catalog>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6c201a4-9a42-4ef4-afb3-81c9599d6a73">
+  <name>tmptab</name>
+  <synonym>
+    <key>ru</key>
+    <value>Замер временной таблицы</value>
+  </synonym>
+  <rootURL>tmptab</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="7ae898f2-8a84-4452-bee2-f8dd10727c98">
+    <name>Run</name>
+    <template>/run</template>
+    <methods uuid="bc8e94dc-2938-4cf8-ab6c-65418cc68e9d">
+      <name>Run_GET</name>
+      <handler>Run</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

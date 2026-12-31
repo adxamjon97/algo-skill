@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f2f2a2b-d321-49ad-94f4-3c66da2550d1">
+  <name>bench</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заполнение и сравнение функций</value>
+  </synonym>
+  <rootURL>bench</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="de0f37b4-d53a-493f-ad47-ed5fe8060dd3">
+    <name>Info</name>
+    <template>/info</template>
+    <methods uuid="cc40b310-053e-49f3-b799-09f2cecfa3fe">
+      <name>Info_GET</name>
+      <handler>Info</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="271194b4-0f71-4b29-a5a1-abb0d3ddd221">
+    <name>Fill</name>
+    <template>/fill</template>
+    <methods uuid="93401e85-17c7-49b0-88fd-1b365356d540">
+      <name>Fill_GET</name>
+      <handler>Fill</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="742e9e80-3cf8-4b07-a2d9-a27086be580a">
+    <name>Run</name>
+    <template>/run</template>
+    <methods uuid="51a6aba4-0547-461e-a23b-0177e17537a0">
+      <name>Run_GET</name>
+      <handler>Run</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

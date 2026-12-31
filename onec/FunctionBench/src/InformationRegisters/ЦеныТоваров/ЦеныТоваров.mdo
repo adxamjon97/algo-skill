@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6212d622-d374-44be-8fe8-fb834ec5ae30">
+  <producedTypes>
+    <selectionType typeId="2936b40e-fa14-45b1-b1fd-1635fc4fbcf4" valueTypeId="fc70a966-9d97-4217-81ac-8a08f427c498"/>
+    <listType typeId="2da63485-0b5d-41d6-95e2-afcb79ce3bae" valueTypeId="f97f1a85-f867-4f6b-b9b6-2aa4d83a167d"/>
+    <managerType typeId="bf174172-65ac-4d3e-a1ca-a2ee4297bc6f" valueTypeId="431953e7-9cc6-4f12-8d39-b577116f9768"/>
+    <recordSetType typeId="88398d8d-e4a1-4b31-9f6a-b7f8b008939f" valueTypeId="7a12bb6f-235c-4145-b163-6b7468dc849e"/>
+    <recordKeyType typeId="112186bf-f648-453c-a283-74c152663683" valueTypeId="f1d937f6-9820-4e4d-97ce-4ef253175a65"/>
+    <recordType typeId="4ad19db7-f5d1-4c2e-88b3-0ab00ad85648" valueTypeId="43f88cd0-8947-4dc6-9638-7d515d1dd1ba"/>
+    <recordManagerType typeId="30364c12-9a10-444d-87a5-9f6d31c81ecd" valueTypeId="c2c55be0-d73f-4cd3-8767-ade0a0621aac"/>
+  </producedTypes>
+  <name>ЦеныТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <resources uuid="00f6f635-7d64-40f3-9708-2e3ab3f97e49">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="243ba5b4-636e-4e4c-b706-5739650f13d1">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Товары</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+    <denyIncompleteValues>true</denyIncompleteValues>
+  </dimensions>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Цена товара</value>
+  </recordPresentation>
+</mdclass:InformationRegister>

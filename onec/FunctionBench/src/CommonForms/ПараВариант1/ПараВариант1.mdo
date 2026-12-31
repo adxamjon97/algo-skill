@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c713dd73-27e7-48c1-9cab-c8a0274c6ec5">
+  <name>ПараВариант1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пары для клиента, вариант 1</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+</mdclass:CommonForm>
